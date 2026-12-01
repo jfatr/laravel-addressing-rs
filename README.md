@@ -12,6 +12,23 @@ the libaddressinput formats and subdivision trees, so the data is embedded in th
 about 3 MB) and parsed on first use, one country or locale at a time. See
 [data/LICENSE.md](data/LICENSE.md) for its licenses.
 
+## Why a crate (and not an existing one)
+
+Neither laravel-rust nor the Rust ecosystem covers what the PHP package does (checked on
+crates.io, December 2026):
+
+| Need | laravel-rust 0.1 | Existing crates | Gap |
+|---|---|---|---|
+| Country / subdivision / postal code validation rules | No such rules, no country data | — | Everything |
+| libaddressinput address formats (layout, required fields, labels) | — | None (`address-formatter` uses OpenCage templates and is AGPL-3.0; `simple-address-formatter` only formats) | Everything |
+| Subdivision trees with per-subdivision postal patterns | — | `keshvar`, `celes`, `rust_iso3166` list ISO 3166-2 codes only, without libaddressinput's local names, children or postal patterns | Everything |
+| Postal code patterns | — | `postal-code` checks a country-level pattern only | Subdivision patterns |
+| Whole-address validation and formatting (commerceguys) | — | None | Everything |
+| CLDR country names | — | `i18n-country-translations` | Covered, but kept from commerceguys so names, locale fallback and ordering stay identical to the PHP package |
+
+So the crate embeds commerceguys/addressing's data and adds a thin integration with
+laravel-rust's validation, container, config and routing.
+
 ## Installation
 
 ```toml
