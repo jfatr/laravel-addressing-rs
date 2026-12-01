@@ -27,6 +27,7 @@ $addresses = [
  'ch_no_postal_code' => (new Address('CH'))->withGivenName('Heidi')->withFamilyName('Müller')->withAddressLine1('Bundesplatz 3')->withLocality('Bern'),
  'tab' => (new Address('US'))->withGivenName("Jane\t Doe")->withAddressLine1("12\tMain St")->withLocality('Springfield')->withAdministrativeArea('IL')->withPostalCode('62701'),
  'carriage_return' => (new Address('US'))->withAddressLine1("1 Main St\rSuite 2")->withLocality('Springfield')->withAdministrativeArea('IL')->withPostalCode('62701'),
+ 'zero' => (new Address('US'))->withGivenName('0')->withFamilyName('Doe')->withAddressLine1('1 Main St')->withAddressLine2('0')->withLocality('Springfield')->withAdministrativeArea('IL')->withPostalCode('62701'),
  'xss' => (new Address('US'))->withGivenName('<b>Jane</b>')->withFamilyName('O\'Brien & Co')->withAddressLine1('1 Main St')->withLocality('Springfield')->withAdministrativeArea('IL')->withPostalCode('62701'),
 ];
 $out = [];

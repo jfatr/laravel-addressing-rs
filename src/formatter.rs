@@ -1,6 +1,7 @@
 //! Address formatting, as commerceguys/addressing's `DefaultFormatter` and
 //! `PostalLabelFormatter`.
 
+use crate::address;
 use crate::subdivision::{self, Subdivision};
 use crate::{Address, AddressField, AddressFormat, Country, locale};
 use std::fmt::Write as _;
@@ -159,7 +160,7 @@ impl Formatter {
     }
 
     fn element(&self, class: &str, value: &str) -> String {
-        if value.is_empty() {
+        if address::is_empty(value) {
             String::new()
         } else if self.html {
             format!("<span class=\"{}\">{}</span>", escape(class), escape(value))
@@ -268,7 +269,7 @@ fn subdivision_values(address: &Address, format: &AddressFormat) -> Vec<(Address
     let mut parent: Option<Subdivision> = None;
     for field in format.used_subdivision_fields() {
         let value = address.get(field);
-        if value.is_empty() {
+        if address::is_empty(value) {
             break;
         }
         let candidates = match &parent {
@@ -331,7 +332,7 @@ fn cleanup(output: &str) -> String {
     output
         .split('\n')
         .map(|line| collapse_spaces(line.trim_start_matches(['-', ',']).trim_matches(PHP_TRIM)))
-        .filter(|line| !line.is_empty() && line != "0")
+        .filter(|line| !address::is_empty(line))
         .collect::<Vec<_>>()
         .join("\n")
 }

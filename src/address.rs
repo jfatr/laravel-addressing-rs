@@ -88,6 +88,12 @@ macro_rules! setters {
     };
 }
 
+/// Whether a field value counts as empty for commerceguys' formatter and validator, which test
+/// it with PHP's `empty()`: `""` and `"0"` both do.
+pub(crate) fn is_empty(value: &str) -> bool {
+    value.is_empty() || value == "0"
+}
+
 impl Address {
     /// An empty address in the country with `country_code`.
     #[must_use]

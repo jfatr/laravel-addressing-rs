@@ -458,3 +458,37 @@ fn an_address_reads_strings_and_bytes_handed_over_directly() {
     let fields = [("country_code", invalid)];
     assert!(Address::deserialize(MapDeserializer::<_, Error>::new(fields.into_iter())).is_err());
 }
+
+/// The rules take a message of their own through the framework's `.message("…")`, on
+/// `Rule::custom(…)` or chained in `#[validate(…)]` (the rule types have no such method).
+#[tokio::test]
+async fn messages_are_replaced_through_the_framework() {
+    #[derive(Deserialize, Validate)]
+    struct Form {
+        #[validate(Country.message("Pick a country."))]
+        country: String,
+    }
+    let rules = Rules::new().field(
+        "zip",
+        [Rule::custom(PostalCode::new()).message("Check the postal code.")],
+    );
+    let Err(ValidationError::Invalid(errors)) = rules
+        .validate(
+            json!({"country": "US", "zip": "ABCDE"})
+                .as_object()
+                .unwrap(),
+        )
+        .await
+    else {
+        panic!("the postal code passed");
+    };
+    assert_eq!(errors.errors()["zip"], ["Check the postal code."]);
+
+    let form = Form {
+        country: "ZZ".to_owned(),
+    };
+    let Err(ValidationError::Invalid(errors)) = form.validate().await else {
+        panic!("the country passed");
+    };
+    assert_eq!(errors.errors()["country"], ["Pick a country."]);
+}

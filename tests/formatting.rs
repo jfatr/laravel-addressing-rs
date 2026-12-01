@@ -147,6 +147,17 @@ fn addresses() -> Vec<(&'static str, Address)> {
                 .with_postal_code("62701"),
         ),
         (
+            "zero",
+            Address::new("US")
+                .with_given_name("0")
+                .with_family_name("Doe")
+                .with_address_line1("1 Main St")
+                .with_address_line2("0")
+                .with_locality("Springfield")
+                .with_administrative_area("IL")
+                .with_postal_code("62701"),
+        ),
+        (
             "xss",
             Address::new("US")
                 .with_given_name("<b>Jane</b>")

@@ -336,3 +336,27 @@ fn a_field_keeps_its_last_override() {
         [Violation::Required(AddressField::Organization)]
     );
 }
+
+/// commerceguys tests every field with PHP's `empty()`, which holds for `"0"`: a required `"0"`
+/// is missing, an unused `"0"` is no violation, and a `"0"` subdivision or postal code is not
+/// checked against the data.
+#[test]
+fn zero_counts_as_empty() {
+    let address = Address::new("US")
+        .with_given_name("Jane")
+        .with_family_name("Doe")
+        .with_address_line1("0")
+        .with_locality("Mountain View")
+        .with_administrative_area("0")
+        .with_postal_code("0")
+        .with_sorting_code("0")
+        .with_dependent_locality("0");
+    assert_eq!(
+        valid(&address),
+        [
+            Violation::Required(AddressField::AddressLine1),
+            Violation::Required(AddressField::AdministrativeArea),
+            Violation::Required(AddressField::PostalCode),
+        ],
+    );
+}

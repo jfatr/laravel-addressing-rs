@@ -111,6 +111,14 @@
         "label_us": "1 Main St\rSuite 2\nSPRINGFIELD, IL 62701",
         "label_fr": "1 Main St\rSuite 2\nSPRINGFIELD, IL 62701\nÉTATS-UNIS - UNITED STATES"
     },
+    "zero": {
+        "text": "Doe\n1 Main St\nSpringfield, IL 62701\nUnited States",
+        "text_es": "Doe\n1 Main St\nSpringfield, IL 62701\nEstados Unidos",
+        "html": "<p translate=\"no\">\n<span class=\"family-name\">Doe</span><br>\n<span class=\"address-line1\">1 Main St</span><br>\n<span class=\"locality\">Springfield</span>, <span class=\"administrative-area\">IL</span> <span class=\"postal-code\">62701</span><br>\n<span class=\"country\">United States</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"family-name\">Doe</span><br>\n<span class=\"address-line1\">1 Main St</span><br>\n<span class=\"locality\">Springfield</span>, <span class=\"administrative-area\">IL</span> <span class=\"postal-code\">62701</span><br>\n<span class=\"country\">United States</span>\n</p>",
+        "label_us": "Doe\n1 Main St\nSPRINGFIELD, IL 62701",
+        "label_fr": "Doe\n1 Main St\nSPRINGFIELD, IL 62701\nÉTATS-UNIS - UNITED STATES"
+    },
     "xss": {
         "text": "Jane O'Brien & Co\n1 Main St\nSpringfield, IL 62701\nUnited States",
         "text_es": "Jane O'Brien & Co\n1 Main St\nSpringfield, IL 62701\nEstados Unidos",

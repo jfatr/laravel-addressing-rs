@@ -175,7 +175,7 @@ GET /galahad/addressing/countries/US/administrative-areas
 | — (commerceguys `Address`) | `Address` (serde, `snake_case` and `camelCase`) |
 | `/galahad/addressing/countries[/{code}/administrative-areas]` | same routes, same JSON |
 | `config/addressing.php` | `AddressingConfig` |
-| Translations (`laravel-addressing::validation.*`) | English messages; override them with `.message("…")` on the rule |
+| Translations (`laravel-addressing::validation.*`) | English messages; replace one with the framework's `.message("…")` |
 | `Macroable` entities | — (use extension traits) |
 
 ### Differences
@@ -199,7 +199,9 @@ GET /galahad/addressing/countries/US/administrative-areas
   laravel-rust's default `ConvertEmptyStringsToNull` sends as `null`) pass. RON reads an
   `Address` back only with its `IMPLICIT_SOME` extension
   (`ron::Options::default().with_default_extension(ron::extensions::Extensions::IMPLICIT_SOME)`).
-- Messages are in English; a rule's message can be replaced with `.message("…")`.
+- Messages are in English. Replace one with the framework's `.message("…")`, chained in the
+  derive (`#[validate(Country.message("…"))]`) or on `Rule::custom(PostalCode::new())`; the rule
+  types themselves have no such method.
 - `Country::getTimezones()` isn't ported (it needs ICU).
 
 ## Updating the data

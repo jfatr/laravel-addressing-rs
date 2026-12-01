@@ -1,6 +1,7 @@
 //! Whole-address validation against the country's address format, as commerceguys/addressing's
 //! `AddressFormatConstraintValidator`.
 
+use crate::address;
 use crate::subdivision::{self, Subdivision};
 use crate::{Address, AddressField, AddressFormat, Country, PatternType};
 use std::collections::BTreeMap;
@@ -225,12 +226,12 @@ impl AddressValidator {
 
         let mut violations = Vec::new();
         for field in self.overrides.required_fields(&format) {
-            if address.get(field).is_empty() {
+            if address::is_empty(address.get(field)) {
                 violations.push(Violation::Required(field));
             }
         }
         for field in AddressField::ALL {
-            if !used.contains(&field) && !address.get(field).is_empty() {
+            if !used.contains(&field) && !address::is_empty(address.get(field)) {
                 violations.push(Violation::Unused(field));
             }
         }
@@ -263,7 +264,7 @@ impl AddressValidator {
         let mut subdivisions: Vec<Subdivision> = Vec::new();
         for field in format.used_subdivision_fields() {
             let value = address.get(field);
-            if value.is_empty() || self.overrides.is_hidden(field) {
+            if address::is_empty(value) || self.overrides.is_hidden(field) {
                 break;
             }
             let candidates = match subdivisions.last() {
@@ -289,7 +290,7 @@ impl AddressValidator {
         subdivisions: &[Subdivision],
         format: &AddressFormat,
     ) -> bool {
-        if postal_code.is_empty() {
+        if address::is_empty(postal_code) {
             return true;
         }
         let mut full = format.postal_code_regex();
