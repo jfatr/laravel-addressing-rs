@@ -1,0 +1,81 @@
+{
+    "subdivisions": [
+        {
+            "code": "Ahuachapan",
+            "name": "Ahuachapán",
+            "iso_code": "SV-AH",
+            "postal_code_pattern": "CP 21"
+        },
+        {
+            "code": "Cabanas",
+            "name": "Cabañas",
+            "iso_code": "SV-CA",
+            "postal_code_pattern": "CP 12"
+        },
+        {
+            "code": "Calatenango",
+            "name": "Chalatenango",
+            "iso_code": "SV-CH",
+            "postal_code_pattern": "CP 13"
+        },
+        {
+            "code": "Cuscatlan",
+            "name": "Cuscatlán",
+            "iso_code": "SV-CU",
+            "postal_code_pattern": "CP 14"
+        },
+        {
+            "code": "La Libertad",
+            "iso_code": "SV-LI",
+            "postal_code_pattern": "CP 15"
+        },
+        {
+            "code": "La Paz",
+            "iso_code": "SV-PA",
+            "postal_code_pattern": "CP 16"
+        },
+        {
+            "code": "La Union",
+            "name": "La Unión",
+            "iso_code": "SV-UN",
+            "postal_code_pattern": "CP 31"
+        },
+        {
+            "code": "Morazan",
+            "name": "Morazán",
+            "iso_code": "SV-MO",
+            "postal_code_pattern": "CP 32"
+        },
+        {
+            "code": "San Miguel",
+            "iso_code": "SV-SM",
+            "postal_code_pattern": "CP 33"
+        },
+        {
+            "code": "San Salvador",
+            "iso_code": "SV-SS",
+            "postal_code_pattern": "CP 11"
+        },
+        {
+            "code": "San Vicente",
+            "iso_code": "SV-SV",
+            "postal_code_pattern": "CP 17"
+        },
+        {
+            "code": "Santa Ana",
+            "iso_code": "SV-SA",
+            "postal_code_pattern": "CP 22"
+        },
+        {
+            "code": "Sonsonate",
+            "iso_code": "SV-SO",
+            "postal_code_pattern": "CP 23"
+        },
+        {
+            "code": "Usulutan",
+            "name": "Usulután",
+            "iso_code": "SV-US",
+            "postal_code_pattern": "CP 34"
+        }
+    ]
+}

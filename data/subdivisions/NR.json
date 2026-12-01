@@ -1,0 +1,60 @@
+{
+    "subdivisions": [
+        {
+            "code": "Aiwo District",
+            "iso_code": "NR-01"
+        },
+        {
+            "code": "Anabar District",
+            "iso_code": "NR-02"
+        },
+        {
+            "code": "Anetan District",
+            "iso_code": "NR-03"
+        },
+        {
+            "code": "Anibare District",
+            "iso_code": "NR-04"
+        },
+        {
+            "code": "Baiti District",
+            "iso_code": "NR-05"
+        },
+        {
+            "code": "Boe District",
+            "iso_code": "NR-06"
+        },
+        {
+            "code": "Buada District",
+            "iso_code": "NR-07"
+        },
+        {
+            "code": "Denigomodu District",
+            "iso_code": "NR-08"
+        },
+        {
+            "code": "Ewa District",
+            "iso_code": "NR-09"
+        },
+        {
+            "code": "Ijuw District",
+            "iso_code": "NR-10"
+        },
+        {
+            "code": "Meneng District",
+            "iso_code": "NR-11"
+        },
+        {
+            "code": "Nibok District",
+            "iso_code": "NR-12"
+        },
+        {
+            "code": "Uaboe District",
+            "iso_code": "NR-13"
+        },
+        {
+            "code": "Yaren District",
+            "iso_code": "NR-14"
+        }
+    ]
+}

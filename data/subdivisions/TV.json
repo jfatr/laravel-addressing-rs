@@ -1,0 +1,39 @@
+{
+    "subdivisions": [
+        {
+            "code": "Funafuti",
+            "iso_code": "TV-FUN"
+        },
+        {
+            "code": "Nanumanga",
+            "iso_code": "TV-NMG"
+        },
+        {
+            "code": "Nanumea",
+            "iso_code": "TV-NMA"
+        },
+        {
+            "code": "Niulakita"
+        },
+        {
+            "code": "Niutao",
+            "iso_code": "TV-NIT"
+        },
+        {
+            "code": "Nui",
+            "iso_code": "TV-NUI"
+        },
+        {
+            "code": "Nukufetau",
+            "iso_code": "TV-NKF"
+        },
+        {
+            "code": "Nukulaelae",
+            "iso_code": "TV-NKL"
+        },
+        {
+            "code": "Vaitupu",
+            "iso_code": "TV-VAI"
+        }
+    ]
+}

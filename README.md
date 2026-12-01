@@ -1,0 +1,194 @@
+# laravel-addressing
+
+Countries, subdivisions (states, provinces, prefectures…), postal address formats and address
+validation for [Laravel for Rust](https://docs.rs/laravel-rust), ported from
+[galahad/laravel-addressing](https://github.com/glhd/laravel-addressing) 4.x.
+
+The data is the same as the PHP package's: [CLDR](https://cldr.unicode.org/) country names in
+138 locales and [Google's libaddressinput](https://github.com/google/libaddressinput) address
+formats and subdivisions, as curated by
+[commerceguys/addressing](https://github.com/commerceguys/addressing) v1.4.2. No Rust crate covers
+the libaddressinput formats and subdivision trees, so the data is embedded in the crate (`data/`,
+about 3 MB) and parsed on first use, one country or locale at a time. See
+[data/LICENSE.md](data/LICENSE.md) for its licenses.
+
+## Installation
+
+```toml
+[dependencies]
+laravel = { package = "laravel-rust", version = "0.1" }
+laravel-addressing = { git = "…" }
+```
+
+Register the service provider:
+
+```rust,ignore
+Application::configure()
+    .with_providers(|providers| {
+        providers.add(laravel_addressing::service_provider());
+    })
+```
+
+## Usage
+
+```rust
+use laravel_addressing::{Address, Addressing, AddressValidator, Formatter};
+
+let addressing = Addressing::new(); // or `Inject<Addressing>` / `laravel_addressing::addressing().await`
+
+// Countries
+let us = addressing.country("us").unwrap();
+assert_eq!(us.name(), "United States");
+assert_eq!(us.three_letter_code(), Some("USA"));
+assert_eq!(us.currency_code(), Some("USD"));
+assert_eq!(addressing.find_country("Brazil").unwrap().code(), "BR");
+assert_eq!(Addressing::new().locale("es").country("DE").unwrap().name(), "Alemania");
+let options = addressing.country_list(); // [("AF", "Afghanistan"), ("AX", "Åland Islands"), …]
+assert_eq!(options[0], ("AF", "Afghanistan"));
+
+// Administrative areas and their children
+let pennsylvania = us.find_administrative_area("Pennsylvania").unwrap();
+assert_eq!(pennsylvania.code(), "PA");
+assert_eq!(us.administrative_area_label(), Some("state"));
+let minas = addressing.country("BR").unwrap().administrative_area("MG").unwrap();
+let belo_horizonte = minas.find_child("Belo Horizonte").unwrap();
+assert_eq!(belo_horizonte.parent(), Some(&minas));
+
+// Address formats
+let format = us.address_format();
+assert_eq!(format.postal_code_type(), Some("zip"));
+
+// Formatting
+let address = Address::new("US")
+    .with_given_name("Jane")
+    .with_family_name("Doe")
+    .with_address_line1("1600 Amphitheatre Parkway")
+    .with_locality("Mountain View")
+    .with_administrative_area("California")
+    .with_postal_code("94043");
+assert_eq!(
+    Formatter::new().html(false).format(&address),
+    "Jane Doe\n1600 Amphitheatre Parkway\nMountain View, CA 94043\nUnited States",
+);
+let html = Formatter::new().format(&address); // <p translate="no"><span class="given-name">…
+assert!(html.starts_with("<p translate=\"no\">"));
+let label = Formatter::postal_label().format_label(&address, "FR"); // …\nUNITED STATES
+assert!(label.ends_with("MOUNTAIN VIEW, CA 94043\nUNITED STATES"));
+
+// Whole-address validation
+assert!(AddressValidator::new().passes(&address));
+```
+
+### Validation rules
+
+```rust
+use laravel::validation::{Valid, Validate};
+use laravel_addressing::{Address, rules::{AdministrativeArea, Country, PostalCode, ValidAddress}};
+
+#[derive(serde::Deserialize, Validate)]
+#[validate(anyone)]
+struct StoreAddress {
+    #[validate(required, Country)]                  // 'country'
+    country: String,
+    #[validate(required, AdministrativeArea::new())] // 'administrative_area:country'
+    state: String,
+    #[validate(required, PostalCode::new())]         // 'postal_code:country,state'
+    postal_code: String,
+    #[validate(ValidAddress::new())]                 // a whole address object
+    shipping: Option<Address>,
+}
+
+async fn store(Valid(address): Valid<StoreAddress>) { /* … */ }
+```
+
+`AdministrativeArea*` and `PostalCode` read the country (code or name) from the `country` field
+and the administrative area from `administrative_area`, `state` or `province`, relative to the
+object that declares the rule; change them with `.country_field("…")` and
+`.administrative_area_field("…")`. They can also go in a `Rules` builder with `Rule::custom`.
+
+### Routes
+
+Unless `ADDRESSING_ROUTES=false`, the provider registers the PHP package's JSON endpoints for
+dropdowns (both accept `?locale=`):
+
+```text
+GET /galahad/addressing/countries
+    {"label": "Countries", "options": {"AF": "Afghanistan", …}}
+GET /galahad/addressing/countries/US/administrative-areas
+    {"label": "States", "country_code": "US", "options": {"AL": "Alabama", …}}
+```
+
+### Configuration
+
+`AddressingConfig`, read from the environment and replaceable in the application's config:
+
+| Setting | Environment | Default | PHP |
+|---|---|---|---|
+| `locale` | `ADDRESSING_LOCALE`, then `APP_LOCALE` | `en` | `app.locale` |
+| `fallback_locale` | `APP_FALLBACK_LOCALE` | `en` | `app.fallback_locale` |
+| `routes` | `ADDRESSING_ROUTES` | `true` | `addressing.routes.enabled` |
+| `prefix` | `ADDRESSING_PREFIX` | `galahad/addressing` | `addressing.routes.prefix` |
+
+## Comparison with the PHP package
+
+| galahad/laravel-addressing (PHP) | laravel-addressing (Rust) |
+|---|---|
+| `AddressingServiceProvider` | `service_provider()` |
+| `Addressing` facade / `LaravelAddressing` singleton | `Inject<Addressing>`, `addressing().await`, `Addressing::new()` |
+| `country($code, $locale)` | `country(code)`, `country_in(code, locale)` |
+| `countryOrFail()` → `CountryNotFoundException` | `country_or_fail()` → `Error::CountryNotFound` |
+| `countries($locale)`, `->toSelectArray()` | `countries()`, `countries_in(locale)`, `country_list()` |
+| `countryByName()`, `findCountry()` | `country_by_name()`, `find_country()` |
+| `Country::getCountryCode/Name/ThreeLetterCode/NumericCode/CurrencyCode/Locale()` | `code()`, `name()`, `three_letter_code()`, `numeric_code()`, `currency_code()`, `locale()` |
+| `Country::getTimezones()` (PHP intl) | — (not ported) |
+| `Country::addressFormat()` | `address_format()` → `AddressFormat` |
+| `getAdministrativeAreaLabel()`, `getLocalityLabel()` | `administrative_area_label()`, `locality_label()` |
+| `administrativeAreas()`, `->toSelectArray()` | `administrative_areas()`, `administrative_area_list()` |
+| `administrativeArea()`, `administrativeAreaOrFail()` | `administrative_area()`, `administrative_area_or_fail()` |
+| `administrativeAreaByName()`, `findAdministrativeArea()` | `administrative_area_by_name()`, `find_administrative_area()` (also matches local names) |
+| `Subdivision::getCode/LocalCode/Name/LocalName/IsoCode()` | `code()`, `local_code()`, `name()`, `local_name()`, `iso_code()` |
+| `getPostalCodePattern()`, `getPostalCodePatternType()` | `postal_code_pattern()`, `postal_code_pattern_type()` |
+| `getParent()`, `getChildren()` | `parent()`, `children()`, `child()`, `find_child()` |
+| `is()` | `is()`, `==` |
+| `country`, `country_code`, `country_name` rules | `rules::Country`, `rules::CountryCode`, `rules::CountryName` |
+| `administrative_area[_code\|_name]:country` rules | `rules::AdministrativeArea[Code\|Name]::new().country_field(…)` |
+| `postal_code:country,state` rule | `rules::PostalCode::new().country_field(…).administrative_area_field(…)` |
+| — (commerceguys `AddressFormatConstraint`) | `AddressValidator`, `FieldOverrides`, `rules::ValidAddress` |
+| — (commerceguys `DefaultFormatter`, `PostalLabelFormatter`) | `Formatter::new().format()`, `Formatter::postal_label().format_label()` |
+| — (commerceguys `Address`) | `Address` (serde, `snake_case` and `camelCase`) |
+| `/galahad/addressing/countries[/{code}/administrative-areas]` | same routes, same JSON |
+| `config/addressing.php` | `AddressingConfig` |
+| Translations (`laravel-addressing::validation.*`) | English messages; override them with `.message("…")` on the rule |
+| `Macroable` entities | — (use extension traits) |
+
+### Differences
+
+- **Postal codes are anchored.** The PHP `PostalCodeRule` runs a country's pattern unanchored
+  (`/\d{5}/i` accepts `x12345y`); this port requires the pattern to match the whole value, and
+  an administrative area's `start` pattern to match its beginning, as commerceguys' own
+  validator does. When the administrative area is known, the country's pattern still applies
+  (PHP replaces it with the area's).
+- **Local names.** `find_administrative_area`, `rules::AdministrativeArea` and the whole-address
+  validator also match local codes and names (`東京都`, `서울특별시`).
+- **Rules skip blank values**, as every laravel-rust custom rule; add `required` where needed.
+  (The PHP rules' own "blank but required by the format" branch is unreachable for the same
+  reason in Laravel.)
+- Messages are in English; a rule's message can be replaced with `.message("…")`.
+- `Country::getTimezones()` isn't ported (it needs ICU).
+
+## Updating the data
+
+```sh
+php scripts/export-data.php path/to/commerceguys/addressing v1.x.y
+php tests/fixtures/php_formatter.php path/to/vendor/autoload.php > tests/fixtures/php_formatter.json
+./scripts/check
+```
+
+The first command regenerates `data/` and `src/data/embedded.rs`; the second regenerates the
+PHP formatter output the formatting tests compare against.
+
+## License
+
+MIT, like the PHP package. The embedded data keeps its own licenses (Unicode License v3 for
+CLDR, Apache 2.0 for libaddressinput, MIT for commerceguys/addressing): see
+[data/LICENSE.md](data/LICENSE.md).

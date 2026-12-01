@@ -1,0 +1,68 @@
+{
+    "subdivisions": [
+        {
+            "code": "Artemisa",
+            "iso_code": "CU-15"
+        },
+        {
+            "code": "Camagüey",
+            "iso_code": "CU-09"
+        },
+        {
+            "code": "Ciego de Ávila",
+            "iso_code": "CU-08"
+        },
+        {
+            "code": "Cienfuegos",
+            "iso_code": "CU-06"
+        },
+        {
+            "code": "Granma",
+            "iso_code": "CU-12"
+        },
+        {
+            "code": "Guantánamo",
+            "iso_code": "CU-14"
+        },
+        {
+            "code": "Holguín",
+            "iso_code": "CU-11"
+        },
+        {
+            "code": "Isla de la Juventud",
+            "iso_code": "CU-99"
+        },
+        {
+            "code": "La Habana",
+            "iso_code": "CU-03"
+        },
+        {
+            "code": "Las Tunas",
+            "iso_code": "CU-10"
+        },
+        {
+            "code": "Matanzas",
+            "iso_code": "CU-04"
+        },
+        {
+            "code": "Mayabeque",
+            "iso_code": "CU-16"
+        },
+        {
+            "code": "Pinar del Río",
+            "iso_code": "CU-01"
+        },
+        {
+            "code": "Sancti Spíritus",
+            "iso_code": "CU-07"
+        },
+        {
+            "code": "Santiago de Cuba",
+            "iso_code": "CU-13"
+        },
+        {
+            "code": "Villa Clara",
+            "iso_code": "CU-05"
+        }
+    ]
+}

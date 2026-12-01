@@ -1,0 +1,48 @@
+{
+    "subdivisions": [
+        {
+            "code": "Cabo Delgado",
+            "iso_code": "MZ-P"
+        },
+        {
+            "code": "Cidade de Maputo",
+            "iso_code": "MZ-MPM"
+        },
+        {
+            "code": "Gaza",
+            "iso_code": "MZ-G"
+        },
+        {
+            "code": "Inhambane",
+            "iso_code": "MZ-I"
+        },
+        {
+            "code": "Manica",
+            "iso_code": "MZ-B"
+        },
+        {
+            "code": "Maputo",
+            "iso_code": "MZ-L"
+        },
+        {
+            "code": "Nampula",
+            "iso_code": "MZ-N"
+        },
+        {
+            "code": "Niassa",
+            "iso_code": "MZ-A"
+        },
+        {
+            "code": "Sofala",
+            "iso_code": "MZ-S"
+        },
+        {
+            "code": "Tete",
+            "iso_code": "MZ-T"
+        },
+        {
+            "code": "Zambezia",
+            "iso_code": "MZ-Q"
+        }
+    ]
+}

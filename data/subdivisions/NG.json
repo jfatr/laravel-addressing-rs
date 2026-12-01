@@ -1,0 +1,152 @@
+{
+    "subdivisions": [
+        {
+            "code": "Abia",
+            "iso_code": "NG-AB"
+        },
+        {
+            "code": "Adamawa",
+            "iso_code": "NG-AD"
+        },
+        {
+            "code": "Akwa Ibom",
+            "iso_code": "NG-AK"
+        },
+        {
+            "code": "Anambra",
+            "iso_code": "NG-AN"
+        },
+        {
+            "code": "Bauchi",
+            "iso_code": "NG-BA"
+        },
+        {
+            "code": "Bayelsa",
+            "iso_code": "NG-BY"
+        },
+        {
+            "code": "Benue",
+            "iso_code": "NG-BE"
+        },
+        {
+            "code": "Borno",
+            "iso_code": "NG-BO"
+        },
+        {
+            "code": "Cross River",
+            "iso_code": "NG-CR"
+        },
+        {
+            "code": "Delta",
+            "iso_code": "NG-DE"
+        },
+        {
+            "code": "Ebonyi",
+            "iso_code": "NG-EB"
+        },
+        {
+            "code": "Edo",
+            "iso_code": "NG-ED"
+        },
+        {
+            "code": "Ekiti",
+            "iso_code": "NG-EK"
+        },
+        {
+            "code": "Enugu",
+            "iso_code": "NG-EN"
+        },
+        {
+            "code": "Federal Capital Territory",
+            "iso_code": "NG-FC"
+        },
+        {
+            "code": "Gombe",
+            "iso_code": "NG-GO"
+        },
+        {
+            "code": "Imo",
+            "iso_code": "NG-IM"
+        },
+        {
+            "code": "Jigawa",
+            "iso_code": "NG-JI"
+        },
+        {
+            "code": "Kaduna",
+            "iso_code": "NG-KD"
+        },
+        {
+            "code": "Kano",
+            "iso_code": "NG-KN"
+        },
+        {
+            "code": "Katsina",
+            "iso_code": "NG-KT"
+        },
+        {
+            "code": "Kebbi",
+            "iso_code": "NG-KE"
+        },
+        {
+            "code": "Kogi",
+            "iso_code": "NG-KO"
+        },
+        {
+            "code": "Kwara",
+            "iso_code": "NG-KW"
+        },
+        {
+            "code": "Lagos",
+            "iso_code": "NG-LA"
+        },
+        {
+            "code": "Nasarawa",
+            "iso_code": "NG-NA"
+        },
+        {
+            "code": "Niger",
+            "iso_code": "NG-NI"
+        },
+        {
+            "code": "Ogun State",
+            "iso_code": "NG-OG"
+        },
+        {
+            "code": "Ondo",
+            "iso_code": "NG-ON"
+        },
+        {
+            "code": "Osun",
+            "iso_code": "NG-OS"
+        },
+        {
+            "code": "Oyo",
+            "iso_code": "NG-OY"
+        },
+        {
+            "code": "Plateau",
+            "iso_code": "NG-PL"
+        },
+        {
+            "code": "Rivers",
+            "iso_code": "NG-RI"
+        },
+        {
+            "code": "Sokoto",
+            "iso_code": "NG-SO"
+        },
+        {
+            "code": "Taraba",
+            "iso_code": "NG-TA"
+        },
+        {
+            "code": "Yobe",
+            "iso_code": "NG-YO"
+        },
+        {
+            "code": "Zamfara",
+            "iso_code": "NG-ZA"
+        }
+    ]
+}

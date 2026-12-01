@@ -1,0 +1,37 @@
+[package]
+name = "laravel-addressing"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT AND Apache-2.0 AND Unicode-3.0"
+description = "Countries, subdivisions, postal address formats and address validation for Laravel for Rust, ported from galahad/laravel-addressing"
+readme = "README.md"
+keywords = ["laravel", "address", "addressing", "validation", "countries"]
+categories = ["web-programming", "internationalization", "localization"]
+publish = false
+include = ["src/**", "data/**", "scripts/**", "Cargo.toml", "README.md", "LICENSE"]
+
+[lib]
+name = "laravel_addressing"
+
+[dependencies]
+# Caret requirement on purpose: an exact pin (`=0.1.x`) can't be combined with apps on newer patches.
+laravel = { package = "laravel-rust", version = "0.1.1", default-features = false }
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+missing_debug_implementations = "warn"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+redundant_clone = "warn"
+needless_collect = "warn"

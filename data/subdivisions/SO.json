@@ -1,0 +1,94 @@
+{
+    "subdivisions": [
+        {
+            "code": "AD",
+            "name": "Awdal",
+            "iso_code": "SO-AW"
+        },
+        {
+            "code": "BK",
+            "name": "Bakool",
+            "iso_code": "SO-BK"
+        },
+        {
+            "code": "BN",
+            "name": "Banaadir",
+            "iso_code": "SO-BN"
+        },
+        {
+            "code": "BR",
+            "name": "Bari",
+            "iso_code": "SO-BR"
+        },
+        {
+            "code": "BY",
+            "name": "Bay",
+            "iso_code": "SO-BY"
+        },
+        {
+            "code": "GG",
+            "name": "Galguduud",
+            "iso_code": "SO-GA"
+        },
+        {
+            "code": "GD",
+            "name": "Gedo",
+            "iso_code": "SO-GE"
+        },
+        {
+            "code": "HR",
+            "name": "Hiiraan",
+            "iso_code": "SO-HI"
+        },
+        {
+            "code": "JD",
+            "name": "Jubbada Dhexe",
+            "iso_code": "SO-JD"
+        },
+        {
+            "code": "JH",
+            "name": "Jubbada Hoose",
+            "iso_code": "SO-JH"
+        },
+        {
+            "code": "MD",
+            "name": "Mudug",
+            "iso_code": "SO-MU"
+        },
+        {
+            "code": "NG",
+            "name": "Nugaal",
+            "iso_code": "SO-NU"
+        },
+        {
+            "code": "SG",
+            "name": "Sanaag",
+            "iso_code": "SO-SA"
+        },
+        {
+            "code": "SD",
+            "name": "Shabeellaha Dhexe",
+            "iso_code": "SO-SD"
+        },
+        {
+            "code": "SH",
+            "name": "Shabeellaha Hoose",
+            "iso_code": "SO-SH"
+        },
+        {
+            "code": "SL",
+            "name": "Sool",
+            "iso_code": "SO-SO"
+        },
+        {
+            "code": "TG",
+            "name": "Togdheer",
+            "iso_code": "SO-TO"
+        },
+        {
+            "code": "WG",
+            "name": "Woqooyi Galbeed",
+            "iso_code": "SO-WO"
+        }
+    ]
+}

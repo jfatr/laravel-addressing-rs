@@ -1,0 +1,175 @@
+{
+    "locale": "id",
+    "subdivisions": [
+        {
+            "code": "Aceh",
+            "local_code": "Aceh",
+            "iso_code": "ID-AC"
+        },
+        {
+            "code": "Bali",
+            "local_code": "Bali",
+            "iso_code": "ID-BA"
+        },
+        {
+            "code": "Banten",
+            "local_code": "Banten",
+            "iso_code": "ID-BT"
+        },
+        {
+            "code": "Bengkulu",
+            "local_code": "Bengkulu",
+            "iso_code": "ID-BE"
+        },
+        {
+            "code": "Special Region of Yogyakarta",
+            "local_code": "Daerah Istimewa Yogyakarta",
+            "iso_code": "ID-YO"
+        },
+        {
+            "code": "Jakarta",
+            "local_code": "DKI Jakarta",
+            "iso_code": "ID-JK"
+        },
+        {
+            "code": "Gorontalo",
+            "local_code": "Gorontalo",
+            "iso_code": "ID-GO"
+        },
+        {
+            "code": "Jambi",
+            "local_code": "Jambi",
+            "iso_code": "ID-JA"
+        },
+        {
+            "code": "West Java",
+            "local_code": "Jawa Barat",
+            "iso_code": "ID-JB"
+        },
+        {
+            "code": "Central Java",
+            "local_code": "Jawa Tengah",
+            "iso_code": "ID-JT"
+        },
+        {
+            "code": "East Java",
+            "local_code": "Jawa Timur",
+            "iso_code": "ID-JI"
+        },
+        {
+            "code": "West Kalimantan",
+            "local_code": "Kalimantan Barat",
+            "iso_code": "ID-KB"
+        },
+        {
+            "code": "South Kalimantan",
+            "local_code": "Kalimantan Selatan",
+            "iso_code": "ID-KS"
+        },
+        {
+            "code": "Central Kalimantan",
+            "local_code": "Kalimantan Tengah",
+            "iso_code": "ID-KT"
+        },
+        {
+            "code": "East Kalimantan",
+            "local_code": "Kalimantan Timur",
+            "iso_code": "ID-KI"
+        },
+        {
+            "code": "North Kalimantan",
+            "local_code": "Kalimantan Utara",
+            "iso_code": "ID-KU"
+        },
+        {
+            "code": "Bangka Belitung Islands",
+            "local_code": "Kepulauan Bangka Belitung",
+            "iso_code": "ID-BB"
+        },
+        {
+            "code": "Riau Islands",
+            "local_code": "Kepulauan Riau",
+            "iso_code": "ID-KR"
+        },
+        {
+            "code": "Lampung",
+            "local_code": "Lampung",
+            "iso_code": "ID-LA"
+        },
+        {
+            "code": "Maluku",
+            "local_code": "Maluku",
+            "iso_code": "ID-MA"
+        },
+        {
+            "code": "North Maluku",
+            "local_code": "Maluku Utara",
+            "iso_code": "ID-MU"
+        },
+        {
+            "code": "West Nusa Tenggara",
+            "local_code": "Nusa Tenggara Barat",
+            "iso_code": "ID-NB"
+        },
+        {
+            "code": "East Nusa Tenggara",
+            "local_code": "Nusa Tenggara Timur",
+            "iso_code": "ID-NT"
+        },
+        {
+            "code": "Papua",
+            "local_code": "Papua",
+            "iso_code": "ID-PA"
+        },
+        {
+            "code": "West Papua",
+            "local_code": "Papua Barat",
+            "iso_code": "ID-PB"
+        },
+        {
+            "code": "Riau",
+            "local_code": "Riau",
+            "iso_code": "ID-RI"
+        },
+        {
+            "code": "West Sulawesi",
+            "local_code": "Sulawesi Barat",
+            "iso_code": "ID-SR"
+        },
+        {
+            "code": "South Sulawesi",
+            "local_code": "Sulawesi Selatan",
+            "iso_code": "ID-SN"
+        },
+        {
+            "code": "Central Sulawesi",
+            "local_code": "Sulawesi Tengah",
+            "iso_code": "ID-ST"
+        },
+        {
+            "code": "South East Sulawesi",
+            "local_code": "Sulawesi Tenggara",
+            "iso_code": "ID-SG"
+        },
+        {
+            "code": "North Sulawesi",
+            "local_code": "Sulawesi Utara",
+            "iso_code": "ID-SA"
+        },
+        {
+            "code": "West Sumatra",
+            "local_code": "Sumatera Barat",
+            "iso_code": "ID-SB"
+        },
+        {
+            "code": "South Sumatra",
+            "local_code": "Sumatera Selatan",
+            "iso_code": "ID-SS"
+        },
+        {
+            "code": "North Sumatra",
+            "local_code": "Sumatera Utara",
+            "iso_code": "ID-SU"
+        }
+    ]
+}

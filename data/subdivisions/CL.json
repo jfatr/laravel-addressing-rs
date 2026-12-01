@@ -1,0 +1,1170 @@
+{
+    "subdivisions": [
+        {
+            "code": "Antofagasta",
+            "iso_code": "CL-AN",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Antofagasta"
+                    },
+                    {
+                        "code": "Calama"
+                    },
+                    {
+                        "code": "María Elena"
+                    },
+                    {
+                        "code": "Mejillones"
+                    },
+                    {
+                        "code": "Ollagüe"
+                    },
+                    {
+                        "code": "San Pedro de Atacama"
+                    },
+                    {
+                        "code": "Sierra Gorda"
+                    },
+                    {
+                        "code": "Taltal"
+                    },
+                    {
+                        "code": "Tocopilla"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Araucanía",
+            "iso_code": "CL-AR",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Angol"
+                    },
+                    {
+                        "code": "Carahue"
+                    },
+                    {
+                        "code": "Cholchol"
+                    },
+                    {
+                        "code": "Collipulli"
+                    },
+                    {
+                        "code": "Cunco"
+                    },
+                    {
+                        "code": "Curacautín"
+                    },
+                    {
+                        "code": "Curarrehue"
+                    },
+                    {
+                        "code": "Ercilla"
+                    },
+                    {
+                        "code": "Freire"
+                    },
+                    {
+                        "code": "Galvarino"
+                    },
+                    {
+                        "code": "Gorbea"
+                    },
+                    {
+                        "code": "Lautaro"
+                    },
+                    {
+                        "code": "Loncoche"
+                    },
+                    {
+                        "code": "Lonquimay"
+                    },
+                    {
+                        "code": "Los Sauces"
+                    },
+                    {
+                        "code": "Lumaco"
+                    },
+                    {
+                        "code": "Melipeuco"
+                    },
+                    {
+                        "code": "Nueva Imperial"
+                    },
+                    {
+                        "code": "Padre Las Casas"
+                    },
+                    {
+                        "code": "Perquenco"
+                    },
+                    {
+                        "code": "Pitrufquén"
+                    },
+                    {
+                        "code": "Pucón"
+                    },
+                    {
+                        "code": "Purén"
+                    },
+                    {
+                        "code": "Renaico"
+                    },
+                    {
+                        "code": "Saavedra"
+                    },
+                    {
+                        "code": "Temuco"
+                    },
+                    {
+                        "code": "Teodoro Schmidt"
+                    },
+                    {
+                        "code": "Toltén"
+                    },
+                    {
+                        "code": "Traiguén"
+                    },
+                    {
+                        "code": "Victoria"
+                    },
+                    {
+                        "code": "Vilcún"
+                    },
+                    {
+                        "code": "Villarrica"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Arica y Parinacota",
+            "iso_code": "CL-AP",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Arica"
+                    },
+                    {
+                        "code": "Camarones"
+                    },
+                    {
+                        "code": "General Lagos"
+                    },
+                    {
+                        "code": "Putre"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Atacama",
+            "iso_code": "CL-AT",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Alto del Carmen"
+                    },
+                    {
+                        "code": "Caldera"
+                    },
+                    {
+                        "code": "Chañaral"
+                    },
+                    {
+                        "code": "Copiapó"
+                    },
+                    {
+                        "code": "Diego de Almagro"
+                    },
+                    {
+                        "code": "Freirina"
+                    },
+                    {
+                        "code": "Huasco"
+                    },
+                    {
+                        "code": "Tierra Amarilla"
+                    },
+                    {
+                        "code": "Vallenar"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Aysén",
+            "name": "Aysén del General Carlos Ibáñez del Campo",
+            "iso_code": "CL-AI",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Aysén"
+                    },
+                    {
+                        "code": "Chile Chico"
+                    },
+                    {
+                        "code": "Cisnes"
+                    },
+                    {
+                        "code": "Cochrane"
+                    },
+                    {
+                        "code": "Coyhaique"
+                    },
+                    {
+                        "code": "Guaitecas"
+                    },
+                    {
+                        "code": "Lago Verde"
+                    },
+                    {
+                        "code": "O'Higgins"
+                    },
+                    {
+                        "code": "Río Ibáñez"
+                    },
+                    {
+                        "code": "Tortel"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Biobío",
+            "iso_code": "CL-BI",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Alto Biobío"
+                    },
+                    {
+                        "code": "Antuco"
+                    },
+                    {
+                        "code": "Arauco"
+                    },
+                    {
+                        "code": "Bulnes"
+                    },
+                    {
+                        "code": "Cabrero"
+                    },
+                    {
+                        "code": "Cañete"
+                    },
+                    {
+                        "code": "Chiguayante"
+                    },
+                    {
+                        "code": "Chillán"
+                    },
+                    {
+                        "code": "Chillán Viejo"
+                    },
+                    {
+                        "code": "Cobquecura"
+                    },
+                    {
+                        "code": "Coelemu"
+                    },
+                    {
+                        "code": "Coihueco"
+                    },
+                    {
+                        "code": "Concepción"
+                    },
+                    {
+                        "code": "Contulmo"
+                    },
+                    {
+                        "code": "Coronel"
+                    },
+                    {
+                        "code": "Curanilahue"
+                    },
+                    {
+                        "code": "El Carmen"
+                    },
+                    {
+                        "code": "Florida"
+                    },
+                    {
+                        "code": "Hualpén"
+                    },
+                    {
+                        "code": "Hualqui"
+                    },
+                    {
+                        "code": "Laja"
+                    },
+                    {
+                        "code": "Lebu"
+                    },
+                    {
+                        "code": "Los Álamos"
+                    },
+                    {
+                        "code": "Los Ángeles"
+                    },
+                    {
+                        "code": "Lota"
+                    },
+                    {
+                        "code": "Mulchén"
+                    },
+                    {
+                        "code": "Nacimiento"
+                    },
+                    {
+                        "code": "Negrete"
+                    },
+                    {
+                        "code": "Ninhue"
+                    },
+                    {
+                        "code": "Ñiquén"
+                    },
+                    {
+                        "code": "Pemuco"
+                    },
+                    {
+                        "code": "Penco"
+                    },
+                    {
+                        "code": "Pinto"
+                    },
+                    {
+                        "code": "Portezuelo"
+                    },
+                    {
+                        "code": "Quilaco"
+                    },
+                    {
+                        "code": "Quilleco"
+                    },
+                    {
+                        "code": "Quillón"
+                    },
+                    {
+                        "code": "Quirihue"
+                    },
+                    {
+                        "code": "Ránquil"
+                    },
+                    {
+                        "code": "San Carlos"
+                    },
+                    {
+                        "code": "San Fabián"
+                    },
+                    {
+                        "code": "San Ignacio"
+                    },
+                    {
+                        "code": "San Nicolás"
+                    },
+                    {
+                        "code": "San Pedro de la Paz"
+                    },
+                    {
+                        "code": "San Rosendo"
+                    },
+                    {
+                        "code": "Santa Bárbara"
+                    },
+                    {
+                        "code": "Santa Juana"
+                    },
+                    {
+                        "code": "Talcahuano"
+                    },
+                    {
+                        "code": "Tirúa"
+                    },
+                    {
+                        "code": "Tomé"
+                    },
+                    {
+                        "code": "Treguaco"
+                    },
+                    {
+                        "code": "Tucapel"
+                    },
+                    {
+                        "code": "Yumbel"
+                    },
+                    {
+                        "code": "Yungay"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Coquimbo",
+            "iso_code": "CL-CO",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Andacollo"
+                    },
+                    {
+                        "code": "Canela"
+                    },
+                    {
+                        "code": "Combarbalá"
+                    },
+                    {
+                        "code": "Coquimbo"
+                    },
+                    {
+                        "code": "Illapel"
+                    },
+                    {
+                        "code": "La Higuera"
+                    },
+                    {
+                        "code": "La Serena"
+                    },
+                    {
+                        "code": "Los Vilos"
+                    },
+                    {
+                        "code": "Monte Patria"
+                    },
+                    {
+                        "code": "Ovalle"
+                    },
+                    {
+                        "code": "Paihuano"
+                    },
+                    {
+                        "code": "Punitaqui"
+                    },
+                    {
+                        "code": "Río Hurtado"
+                    },
+                    {
+                        "code": "Salamanca"
+                    },
+                    {
+                        "code": "Vicuña"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "O'Higgins",
+            "name": "Libertador General Bernardo O'Higgins",
+            "iso_code": "CL-LI",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Chépica"
+                    },
+                    {
+                        "code": "Chimbarongo"
+                    },
+                    {
+                        "code": "Codegua"
+                    },
+                    {
+                        "code": "Coínco"
+                    },
+                    {
+                        "code": "Coltauco"
+                    },
+                    {
+                        "code": "Doñihue"
+                    },
+                    {
+                        "code": "Graneros"
+                    },
+                    {
+                        "code": "La Estrella"
+                    },
+                    {
+                        "code": "Las Cabras"
+                    },
+                    {
+                        "code": "Litueche"
+                    },
+                    {
+                        "code": "Lolol"
+                    },
+                    {
+                        "code": "Machalí"
+                    },
+                    {
+                        "code": "Malloa"
+                    },
+                    {
+                        "code": "Marchigüe"
+                    },
+                    {
+                        "code": "Nancagua"
+                    },
+                    {
+                        "code": "Navidad"
+                    },
+                    {
+                        "code": "Olivar"
+                    },
+                    {
+                        "code": "Palmilla"
+                    },
+                    {
+                        "code": "Paredones"
+                    },
+                    {
+                        "code": "Peralillo"
+                    },
+                    {
+                        "code": "Peumo"
+                    },
+                    {
+                        "code": "Pichidegua"
+                    },
+                    {
+                        "code": "Pichilemu"
+                    },
+                    {
+                        "code": "Placilla"
+                    },
+                    {
+                        "code": "Pumanque"
+                    },
+                    {
+                        "code": "Quinta de Tilcoco"
+                    },
+                    {
+                        "code": "Rancagua"
+                    },
+                    {
+                        "code": "Rengo"
+                    },
+                    {
+                        "code": "Requínoa"
+                    },
+                    {
+                        "code": "San Fernando"
+                    },
+                    {
+                        "code": "San Francisco de Mostazal"
+                    },
+                    {
+                        "code": "San Vicente de Tagua Tagua"
+                    },
+                    {
+                        "code": "Santa Cruz"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Los Lagos",
+            "iso_code": "CL-LL",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Ancud"
+                    },
+                    {
+                        "code": "Calbuco"
+                    },
+                    {
+                        "code": "Castro"
+                    },
+                    {
+                        "code": "Chaitén"
+                    },
+                    {
+                        "code": "Chonchi"
+                    },
+                    {
+                        "code": "Cochamó"
+                    },
+                    {
+                        "code": "Curaco de Vélez"
+                    },
+                    {
+                        "code": "Dalcahue"
+                    },
+                    {
+                        "code": "Fresia"
+                    },
+                    {
+                        "code": "Frutillar"
+                    },
+                    {
+                        "code": "Futaleufú"
+                    },
+                    {
+                        "code": "Hualaihué"
+                    },
+                    {
+                        "code": "Llanquihue"
+                    },
+                    {
+                        "code": "Los Muermos"
+                    },
+                    {
+                        "code": "Maullín"
+                    },
+                    {
+                        "code": "Osorno"
+                    },
+                    {
+                        "code": "Palena"
+                    },
+                    {
+                        "code": "Puerto Montt"
+                    },
+                    {
+                        "code": "Puerto Octay"
+                    },
+                    {
+                        "code": "Puerto Varas"
+                    },
+                    {
+                        "code": "Puqueldón"
+                    },
+                    {
+                        "code": "Purranque"
+                    },
+                    {
+                        "code": "Puyehue"
+                    },
+                    {
+                        "code": "Queilén"
+                    },
+                    {
+                        "code": "Quellón"
+                    },
+                    {
+                        "code": "Quemchi"
+                    },
+                    {
+                        "code": "Quinchao"
+                    },
+                    {
+                        "code": "Río Negro"
+                    },
+                    {
+                        "code": "San Juan de la Costa"
+                    },
+                    {
+                        "code": "San Pablo"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Los Ríos",
+            "iso_code": "CL-LR",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Corral"
+                    },
+                    {
+                        "code": "Futrono"
+                    },
+                    {
+                        "code": "La Unión"
+                    },
+                    {
+                        "code": "Lago Ranco"
+                    },
+                    {
+                        "code": "Lanco"
+                    },
+                    {
+                        "code": "Los Lagos"
+                    },
+                    {
+                        "code": "Máfil"
+                    },
+                    {
+                        "code": "Mariquina"
+                    },
+                    {
+                        "code": "Paillaco"
+                    },
+                    {
+                        "code": "Panguipulli"
+                    },
+                    {
+                        "code": "Río Bueno"
+                    },
+                    {
+                        "code": "Valdivia"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Magallanes",
+            "name": "Magallanes y de la Antártica Chilena",
+            "iso_code": "CL-MA",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Antártica"
+                    },
+                    {
+                        "code": "Cabo de Hornos"
+                    },
+                    {
+                        "code": "Laguna Blanca"
+                    },
+                    {
+                        "code": "Natales"
+                    },
+                    {
+                        "code": "Porvenir"
+                    },
+                    {
+                        "code": "Primavera"
+                    },
+                    {
+                        "code": "Punta Arenas"
+                    },
+                    {
+                        "code": "Río Verde"
+                    },
+                    {
+                        "code": "San Gregorio"
+                    },
+                    {
+                        "code": "Timaukel"
+                    },
+                    {
+                        "code": "Torres del Paine"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Maule",
+            "iso_code": "CL-ML",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Cauquenes"
+                    },
+                    {
+                        "code": "Chanco"
+                    },
+                    {
+                        "code": "Colbún"
+                    },
+                    {
+                        "code": "Constitución"
+                    },
+                    {
+                        "code": "Curepto"
+                    },
+                    {
+                        "code": "Curicó"
+                    },
+                    {
+                        "code": "Empedrado"
+                    },
+                    {
+                        "code": "Hualañé"
+                    },
+                    {
+                        "code": "Licantén"
+                    },
+                    {
+                        "code": "Linares"
+                    },
+                    {
+                        "code": "Longaví"
+                    },
+                    {
+                        "code": "Maule"
+                    },
+                    {
+                        "code": "Molina"
+                    },
+                    {
+                        "code": "Parral"
+                    },
+                    {
+                        "code": "Pelarco"
+                    },
+                    {
+                        "code": "Pelluhue"
+                    },
+                    {
+                        "code": "Pencahue"
+                    },
+                    {
+                        "code": "Rauco"
+                    },
+                    {
+                        "code": "Retiro"
+                    },
+                    {
+                        "code": "Río Claro"
+                    },
+                    {
+                        "code": "Romeral"
+                    },
+                    {
+                        "code": "Sagrada Familia"
+                    },
+                    {
+                        "code": "San Clemente"
+                    },
+                    {
+                        "code": "San Javier de Loncomilla"
+                    },
+                    {
+                        "code": "San Rafael"
+                    },
+                    {
+                        "code": "Talca"
+                    },
+                    {
+                        "code": "Teno"
+                    },
+                    {
+                        "code": "Vichuquén"
+                    },
+                    {
+                        "code": "Villa Alegre"
+                    },
+                    {
+                        "code": "Yerbas Buenas"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Región Metropolitana",
+            "name": "Metropolitana de Santiago",
+            "iso_code": "CL-RM",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Alhué"
+                    },
+                    {
+                        "code": "Buin"
+                    },
+                    {
+                        "code": "Calera de Tango"
+                    },
+                    {
+                        "code": "Cerrillos"
+                    },
+                    {
+                        "code": "Cerro Navia"
+                    },
+                    {
+                        "code": "Colina"
+                    },
+                    {
+                        "code": "Conchalí"
+                    },
+                    {
+                        "code": "Curacaví"
+                    },
+                    {
+                        "code": "El Bosque"
+                    },
+                    {
+                        "code": "El Monte"
+                    },
+                    {
+                        "code": "Estación Central"
+                    },
+                    {
+                        "code": "Huechuraba"
+                    },
+                    {
+                        "code": "Independencia"
+                    },
+                    {
+                        "code": "Isla de Maipo"
+                    },
+                    {
+                        "code": "La Cisterna"
+                    },
+                    {
+                        "code": "La Florida"
+                    },
+                    {
+                        "code": "La Granja"
+                    },
+                    {
+                        "code": "La Pintana"
+                    },
+                    {
+                        "code": "La Reina"
+                    },
+                    {
+                        "code": "Lampa"
+                    },
+                    {
+                        "code": "Las Condes"
+                    },
+                    {
+                        "code": "Lo Barnechea"
+                    },
+                    {
+                        "code": "Lo Espejo"
+                    },
+                    {
+                        "code": "Lo Prado"
+                    },
+                    {
+                        "code": "Macul"
+                    },
+                    {
+                        "code": "Maipú"
+                    },
+                    {
+                        "code": "María Pinto"
+                    },
+                    {
+                        "code": "Melipilla"
+                    },
+                    {
+                        "code": "Ñuñoa"
+                    },
+                    {
+                        "code": "Padre Hurtado"
+                    },
+                    {
+                        "code": "Paine"
+                    },
+                    {
+                        "code": "Pedro Aguirre Cerda"
+                    },
+                    {
+                        "code": "Peñaflor"
+                    },
+                    {
+                        "code": "Peñalolén"
+                    },
+                    {
+                        "code": "Pirque"
+                    },
+                    {
+                        "code": "Providencia"
+                    },
+                    {
+                        "code": "Pudahuel"
+                    },
+                    {
+                        "code": "Puente Alto"
+                    },
+                    {
+                        "code": "Quilicura"
+                    },
+                    {
+                        "code": "Quinta Normal"
+                    },
+                    {
+                        "code": "Recoleta"
+                    },
+                    {
+                        "code": "Renca"
+                    },
+                    {
+                        "code": "San Bernardo"
+                    },
+                    {
+                        "code": "San Joaquín"
+                    },
+                    {
+                        "code": "San José de Maipo"
+                    },
+                    {
+                        "code": "San Miguel"
+                    },
+                    {
+                        "code": "San Pedro"
+                    },
+                    {
+                        "code": "San Ramón"
+                    },
+                    {
+                        "code": "Santiago"
+                    },
+                    {
+                        "code": "Talagante"
+                    },
+                    {
+                        "code": "Tiltil"
+                    },
+                    {
+                        "code": "Vitacura"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Ñuble",
+            "iso_code": "CL-NB"
+        },
+        {
+            "code": "Tarapacá",
+            "iso_code": "CL-TA",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Alto Hospicio"
+                    },
+                    {
+                        "code": "Camiña"
+                    },
+                    {
+                        "code": "Colchane"
+                    },
+                    {
+                        "code": "Huara"
+                    },
+                    {
+                        "code": "Iquique"
+                    },
+                    {
+                        "code": "Pica"
+                    },
+                    {
+                        "code": "Pozo Almonte"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Valparaíso",
+            "iso_code": "CL-VS",
+            "children": {
+                "subdivisions": [
+                    {
+                        "code": "Algarrobo"
+                    },
+                    {
+                        "code": "Cabildo"
+                    },
+                    {
+                        "code": "Calle Larga"
+                    },
+                    {
+                        "code": "Cartagena"
+                    },
+                    {
+                        "code": "Casablanca"
+                    },
+                    {
+                        "code": "Catemu"
+                    },
+                    {
+                        "code": "Concón"
+                    },
+                    {
+                        "code": "El Quisco"
+                    },
+                    {
+                        "code": "El Tabo"
+                    },
+                    {
+                        "code": "Hijuelas"
+                    },
+                    {
+                        "code": "Isla de Pascua"
+                    },
+                    {
+                        "code": "Juan Fernández"
+                    },
+                    {
+                        "code": "La Calera"
+                    },
+                    {
+                        "code": "La Cruz"
+                    },
+                    {
+                        "code": "La Ligua"
+                    },
+                    {
+                        "code": "Limache"
+                    },
+                    {
+                        "code": "Llaillay"
+                    },
+                    {
+                        "code": "Los Andes"
+                    },
+                    {
+                        "code": "Nogales"
+                    },
+                    {
+                        "code": "Olmué"
+                    },
+                    {
+                        "code": "Panquehue"
+                    },
+                    {
+                        "code": "Papudo"
+                    },
+                    {
+                        "code": "Petorca"
+                    },
+                    {
+                        "code": "Puchuncaví"
+                    },
+                    {
+                        "code": "Putaendo"
+                    },
+                    {
+                        "code": "Quillota"
+                    },
+                    {
+                        "code": "Quilpué"
+                    },
+                    {
+                        "code": "Quintero"
+                    },
+                    {
+                        "code": "Rinconada"
+                    },
+                    {
+                        "code": "San Antonio"
+                    },
+                    {
+                        "code": "San Esteban"
+                    },
+                    {
+                        "code": "San Felipe"
+                    },
+                    {
+                        "code": "Santa María"
+                    },
+                    {
+                        "code": "Santo Domingo"
+                    },
+                    {
+                        "code": "Valparaíso"
+                    },
+                    {
+                        "code": "Villa Alemana"
+                    },
+                    {
+                        "code": "Viña del Mar"
+                    },
+                    {
+                        "code": "Zapallar"
+                    }
+                ]
+            }
+        }
+    ]
+}

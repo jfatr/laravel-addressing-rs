@@ -1,0 +1,104 @@
+{
+    "subdivisions": [
+        {
+            "code": "Amazonas",
+            "iso_code": "VE-Z"
+        },
+        {
+            "code": "Anzoátegui",
+            "iso_code": "VE-B"
+        },
+        {
+            "code": "Apure",
+            "iso_code": "VE-C"
+        },
+        {
+            "code": "Aragua",
+            "iso_code": "VE-D"
+        },
+        {
+            "code": "Barinas",
+            "iso_code": "VE-E"
+        },
+        {
+            "code": "Bolívar",
+            "iso_code": "VE-F"
+        },
+        {
+            "code": "Carabobo",
+            "iso_code": "VE-G"
+        },
+        {
+            "code": "Cojedes",
+            "iso_code": "VE-H"
+        },
+        {
+            "code": "Delta Amacuro",
+            "iso_code": "VE-Y"
+        },
+        {
+            "code": "Dependencias Federales",
+            "iso_code": "VE-W"
+        },
+        {
+            "code": "Distrito Federal",
+            "iso_code": "VE-A"
+        },
+        {
+            "code": "Falcón",
+            "iso_code": "VE-I"
+        },
+        {
+            "code": "Guárico",
+            "iso_code": "VE-J"
+        },
+        {
+            "code": "Lara",
+            "iso_code": "VE-K"
+        },
+        {
+            "code": "Mérida",
+            "iso_code": "VE-L"
+        },
+        {
+            "code": "Miranda",
+            "iso_code": "VE-M"
+        },
+        {
+            "code": "Monagas",
+            "iso_code": "VE-N"
+        },
+        {
+            "code": "Nueva Esparta",
+            "iso_code": "VE-O"
+        },
+        {
+            "code": "Portuguesa",
+            "iso_code": "VE-P"
+        },
+        {
+            "code": "Sucre",
+            "iso_code": "VE-R"
+        },
+        {
+            "code": "Táchira",
+            "iso_code": "VE-S"
+        },
+        {
+            "code": "Trujillo",
+            "iso_code": "VE-T"
+        },
+        {
+            "code": "Vargas",
+            "iso_code": "VE-X"
+        },
+        {
+            "code": "Yaracuy",
+            "iso_code": "VE-U"
+        },
+        {
+            "code": "Zulia",
+            "iso_code": "VE-V"
+        }
+    ]
+}

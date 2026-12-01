@@ -1,0 +1,172 @@
+//! The addressing service, as the PHP package's `LaravelAddressing` class and `Addressing` facade.
+
+use crate::{
+    Address, AddressFormat, AddressValidator, Country, Error, Formatter, Violation, locale,
+};
+
+/// Looks up countries and their names in a locale, as the PHP package's `LaravelAddressing`.
+///
+/// The [service provider](crate::service_provider) registers one in the container, in the
+/// configured locale; take it as `Inject<Addressing>` in a handler, or call [`addressing`] from
+/// anywhere in the application. Outside an application, build one with [`Addressing::new`]. It
+/// is cheap to clone: the data it reads is embedded and shared.
+///
+/// ```
+/// use laravel_addressing::Addressing;
+///
+/// let addressing = Addressing::new().locale("es");
+/// let spain = addressing.country("ES").unwrap();
+/// assert_eq!(spain.name(), "España");
+/// assert_eq!(addressing.find_country("alemania").unwrap().code(), "DE");
+/// assert!(addressing.country("XX").is_none());
+/// ```
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct Addressing {
+    locale: &'static str,
+    fallback_locale: String,
+}
+
+impl Default for Addressing {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
+impl Addressing {
+    /// Country names in English.
+    #[must_use]
+    pub fn new() -> Self {
+        Self {
+            locale: "en",
+            fallback_locale: "en".to_owned(),
+        }
+    }
+
+    /// Name countries in `locale`, such as `es`, `pt_BR` or `zh-Hant`. A locale without names of
+    /// its own uses its CLDR parent (`es-ES` uses `es`), then the
+    /// [fallback](Self::fallback_locale).
+    #[must_use]
+    pub fn locale(mut self, locale: &str) -> Self {
+        self.locale = locale::resolve(locale, &self.fallback_locale).unwrap_or("en");
+        self
+    }
+
+    /// The locale to use when [`locale`](Self::locale) has no names; `en` by default. Set it
+    /// before the locale.
+    #[must_use]
+    pub fn fallback_locale(mut self, locale: &str) -> Self {
+        locale.clone_into(&mut self.fallback_locale);
+        self
+    }
+
+    /// The locale country names are in, as resolved (so `es-ES` reads `es`).
+    #[must_use]
+    pub const fn current_locale(&self) -> &'static str {
+        self.locale
+    }
+
+    fn resolve(&self, locale: Option<&str>) -> &'static str {
+        locale
+            .and_then(|locale| locale::resolve(locale, &self.fallback_locale))
+            .unwrap_or(self.locale)
+    }
+
+    /// The country with the two-letter `code`, in any letter case.
+    #[must_use]
+    pub fn country(&self, code: &str) -> Option<Country> {
+        Country::load(&code.to_uppercase(), self.locale)
+    }
+
+    /// The country with `code`, named in `locale` instead of the service's locale.
+    #[must_use]
+    pub fn country_in(&self, code: &str, locale: &str) -> Option<Country> {
+        Country::load(&code.to_uppercase(), self.resolve(Some(locale)))
+    }
+
+    /// The country with `code`.
+    ///
+    /// # Errors
+    ///
+    /// [`Error::CountryNotFound`] when no country has this code.
+    pub fn country_or_fail(&self, code: &str) -> Result<Country, Error> {
+        self.country(code)
+            .ok_or_else(|| Error::CountryNotFound(code.to_owned()))
+    }
+
+    /// Every country, sorted by name in the service's locale.
+    #[must_use]
+    pub fn countries(&self) -> Vec<Country> {
+        Country::all(self.locale)
+    }
+
+    /// Every country, sorted by name in `locale`.
+    #[must_use]
+    pub fn countries_in(&self, locale: &str) -> Vec<Country> {
+        Country::all(self.resolve(Some(locale)))
+    }
+
+    /// Every country as `(code, name)` pairs, sorted by name, for a `<select>`, as
+    /// `countries()->toSelectArray()`.
+    #[must_use]
+    pub fn country_list(&self) -> Vec<(&'static str, &'static str)> {
+        self.countries()
+            .iter()
+            .map(|country| (country.code(), country.name()))
+            .collect()
+    }
+
+    /// The country named `name` in the service's locale, ignoring case.
+    #[must_use]
+    pub fn country_by_name(&self, name: &str) -> Option<Country> {
+        let name = name.to_lowercase();
+        self.countries()
+            .into_iter()
+            .find(|country| country.name().to_lowercase() == name)
+    }
+
+    /// The country whose code or name is `input`, as `findCountry()`.
+    #[must_use]
+    pub fn find_country(&self, input: &str) -> Option<Country> {
+        self.country(input).or_else(|| self.country_by_name(input))
+    }
+
+    /// The address format of the country with `code`.
+    #[must_use]
+    pub fn address_format(&self, code: &str) -> Option<AddressFormat> {
+        AddressFormat::of(&code.to_uppercase())
+    }
+
+    /// The violations of `address` against its country's format, with the defaults of
+    /// [`AddressValidator`]; empty when it's valid.
+    #[must_use]
+    pub fn validate(&self, address: &Address) -> Vec<Violation> {
+        AddressValidator::new().validate(address)
+    }
+
+    /// A [`Formatter`] that names countries in the service's locale.
+    #[must_use]
+    pub fn formatter(&self) -> Formatter {
+        Formatter::new().locale(self.locale)
+    }
+
+    /// Formats `address` as plain text, with the country named in the service's locale.
+    #[must_use]
+    pub fn format(&self, address: &Address) -> String {
+        self.formatter().html(false).format(address)
+    }
+}
+
+/// The application's [`Addressing`] service, as the PHP `Addressing` facade resolves it.
+///
+/// Inside the application (a request, a command, a validation rule), this is the service the
+/// [provider](crate::service_provider) registered, in the configured locale. Outside it, or when
+/// the provider isn't registered, it's [`Addressing::new`].
+pub async fn addressing() -> Addressing {
+    if laravel::context::Context::current().is_none() {
+        return Addressing::new();
+    }
+    match laravel::resolve::<Addressing>().await {
+        Ok(addressing) => Addressing::clone(&addressing),
+        Err(_) => Addressing::new(),
+    }
+}

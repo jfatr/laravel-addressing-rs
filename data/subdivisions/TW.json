@@ -1,0 +1,2090 @@
+{
+    "locale": "zh-Hant",
+    "subdivisions": [
+        {
+            "code": "Taichung City",
+            "local_code": "台中市",
+            "iso_code": "TW-TXG",
+            "postal_code_pattern": "4[0-3]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Dajia District",
+                        "local_code": "大甲區",
+                        "postal_code_pattern": "437"
+                    },
+                    {
+                        "code": "Da'an District",
+                        "local_code": "大安區",
+                        "postal_code_pattern": "439"
+                    },
+                    {
+                        "code": "Dadu District",
+                        "local_code": "大肚區",
+                        "postal_code_pattern": "432"
+                    },
+                    {
+                        "code": "Dali District",
+                        "local_code": "大里區",
+                        "postal_code_pattern": "412"
+                    },
+                    {
+                        "code": "Daya District",
+                        "local_code": "大雅區",
+                        "postal_code_pattern": "428"
+                    },
+                    {
+                        "code": "Central District",
+                        "local_code": "中區",
+                        "postal_code_pattern": "400"
+                    },
+                    {
+                        "code": "Taiping District",
+                        "local_code": "太平區",
+                        "postal_code_pattern": "411"
+                    },
+                    {
+                        "code": "Beitun District",
+                        "local_code": "北屯區",
+                        "postal_code_pattern": "406"
+                    },
+                    {
+                        "code": "North District",
+                        "local_code": "北區",
+                        "postal_code_pattern": "404"
+                    },
+                    {
+                        "code": "Waipu District",
+                        "local_code": "外埔區",
+                        "postal_code_pattern": "438"
+                    },
+                    {
+                        "code": "Shigang District",
+                        "local_code": "石岡區",
+                        "postal_code_pattern": "422"
+                    },
+                    {
+                        "code": "Houli District",
+                        "local_code": "后里區",
+                        "postal_code_pattern": "421"
+                    },
+                    {
+                        "code": "Xitun District",
+                        "local_code": "西屯區",
+                        "postal_code_pattern": "407"
+                    },
+                    {
+                        "code": "West District",
+                        "local_code": "西區",
+                        "postal_code_pattern": "403"
+                    },
+                    {
+                        "code": "Shalu District",
+                        "local_code": "沙鹿區",
+                        "postal_code_pattern": "433"
+                    },
+                    {
+                        "code": "Heping District",
+                        "local_code": "和平區",
+                        "postal_code_pattern": "424"
+                    },
+                    {
+                        "code": "East District",
+                        "local_code": "東區",
+                        "postal_code_pattern": "401"
+                    },
+                    {
+                        "code": "Dongshi District",
+                        "local_code": "東勢區",
+                        "postal_code_pattern": "423"
+                    },
+                    {
+                        "code": "Nantun District",
+                        "local_code": "南屯區",
+                        "postal_code_pattern": "408"
+                    },
+                    {
+                        "code": "South District",
+                        "local_code": "南區",
+                        "postal_code_pattern": "402"
+                    },
+                    {
+                        "code": "Wuri District",
+                        "local_code": "烏日區",
+                        "postal_code_pattern": "414"
+                    },
+                    {
+                        "code": "Shengang District",
+                        "local_code": "神岡區",
+                        "postal_code_pattern": "429"
+                    },
+                    {
+                        "code": "Wuqi District",
+                        "local_code": "梧棲區",
+                        "postal_code_pattern": "435"
+                    },
+                    {
+                        "code": "Qingshui District",
+                        "local_code": "清水區",
+                        "postal_code_pattern": "436"
+                    },
+                    {
+                        "code": "Xinshe District",
+                        "local_code": "新社區",
+                        "postal_code_pattern": "426"
+                    },
+                    {
+                        "code": "Tanzi District",
+                        "local_code": "潭子區",
+                        "postal_code_pattern": "427"
+                    },
+                    {
+                        "code": "Longjing District",
+                        "local_code": "龍井區",
+                        "postal_code_pattern": "434"
+                    },
+                    {
+                        "code": "Fengyuan District",
+                        "local_code": "豐原區",
+                        "postal_code_pattern": "420"
+                    },
+                    {
+                        "code": "Wufeng District",
+                        "local_code": "霧峰區",
+                        "postal_code_pattern": "413"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Taipei City",
+            "local_code": "台北市",
+            "iso_code": "TW-TPE",
+            "postal_code_pattern": "1[01]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Shilin District",
+                        "local_code": "士林區",
+                        "postal_code_pattern": "111"
+                    },
+                    {
+                        "code": "Datong District",
+                        "local_code": "大同區",
+                        "postal_code_pattern": "103"
+                    },
+                    {
+                        "code": "Da'an District",
+                        "local_code": "大安區",
+                        "postal_code_pattern": "106"
+                    },
+                    {
+                        "code": "Zhongshan District",
+                        "local_code": "中山區",
+                        "postal_code_pattern": "104"
+                    },
+                    {
+                        "code": "Zhongzheng District",
+                        "local_code": "中正區",
+                        "postal_code_pattern": "100"
+                    },
+                    {
+                        "code": "Neihu District",
+                        "local_code": "內湖區",
+                        "postal_code_pattern": "114"
+                    },
+                    {
+                        "code": "Wenshan District",
+                        "local_code": "文山區",
+                        "postal_code_pattern": "116"
+                    },
+                    {
+                        "code": "Beitou District",
+                        "local_code": "北投區",
+                        "postal_code_pattern": "112"
+                    },
+                    {
+                        "code": "Songshan District",
+                        "local_code": "松山區",
+                        "postal_code_pattern": "105"
+                    },
+                    {
+                        "code": "Xinyi District",
+                        "local_code": "信義區",
+                        "postal_code_pattern": "110"
+                    },
+                    {
+                        "code": "Nangang District",
+                        "local_code": "南港區",
+                        "postal_code_pattern": "115"
+                    },
+                    {
+                        "code": "Wanhua District",
+                        "local_code": "萬華區",
+                        "postal_code_pattern": "108"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Taitung County",
+            "local_code": "台東縣",
+            "iso_code": "TW-TTT",
+            "postal_code_pattern": "9[56]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Dawu Township",
+                        "local_code": "大武鄉",
+                        "postal_code_pattern": "965"
+                    },
+                    {
+                        "code": "Taimali Township",
+                        "local_code": "太麻里鄉",
+                        "postal_code_pattern": "963"
+                    },
+                    {
+                        "code": "Taitung City",
+                        "local_code": "台東市",
+                        "postal_code_pattern": "950"
+                    },
+                    {
+                        "code": "Chenggong Township",
+                        "local_code": "成功鎮",
+                        "postal_code_pattern": "961"
+                    },
+                    {
+                        "code": "Chishang Township",
+                        "local_code": "池上鄉",
+                        "postal_code_pattern": "958"
+                    },
+                    {
+                        "code": "Beinan Township",
+                        "local_code": "卑南鄉",
+                        "postal_code_pattern": "954"
+                    },
+                    {
+                        "code": "Yanping Township",
+                        "local_code": "延平鄉",
+                        "postal_code_pattern": "953"
+                    },
+                    {
+                        "code": "Donghe Township",
+                        "local_code": "東河鄉",
+                        "postal_code_pattern": "959"
+                    },
+                    {
+                        "code": "Jinfeng Township",
+                        "local_code": "金峰鄉",
+                        "postal_code_pattern": "964"
+                    },
+                    {
+                        "code": "Changbin Township",
+                        "local_code": "長濱鄉",
+                        "postal_code_pattern": "962"
+                    },
+                    {
+                        "code": "Haiduan Township",
+                        "local_code": "海端鄉",
+                        "postal_code_pattern": "957"
+                    },
+                    {
+                        "code": "Luye Township",
+                        "local_code": "鹿野鄉",
+                        "postal_code_pattern": "955"
+                    },
+                    {
+                        "code": "Daren Township",
+                        "local_code": "達仁鄉",
+                        "postal_code_pattern": "966"
+                    },
+                    {
+                        "code": "Lüdao Township",
+                        "local_code": "綠島鄉",
+                        "postal_code_pattern": "951"
+                    },
+                    {
+                        "code": "Guanshan Township",
+                        "local_code": "關山鎮",
+                        "postal_code_pattern": "956"
+                    },
+                    {
+                        "code": "Lanyu Township",
+                        "local_code": "蘭嶼鄉",
+                        "postal_code_pattern": "952"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Tainan City",
+            "local_code": "台南市",
+            "iso_code": "TW-TNN",
+            "postal_code_pattern": "7[0-4]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Qigu District",
+                        "local_code": "七股區",
+                        "postal_code_pattern": "724"
+                    },
+                    {
+                        "code": "Xiaying District",
+                        "local_code": "下營區",
+                        "postal_code_pattern": "735"
+                    },
+                    {
+                        "code": "Danei District",
+                        "local_code": "大內區",
+                        "postal_code_pattern": "742"
+                    },
+                    {
+                        "code": "Shanshang District",
+                        "local_code": "山上區",
+                        "postal_code_pattern": "743"
+                    },
+                    {
+                        "code": "West Central District",
+                        "local_code": "中西區",
+                        "postal_code_pattern": "700"
+                    },
+                    {
+                        "code": "Rende District",
+                        "local_code": "仁德區",
+                        "postal_code_pattern": "717"
+                    },
+                    {
+                        "code": "Liujia District",
+                        "local_code": "六甲區",
+                        "postal_code_pattern": "734"
+                    },
+                    {
+                        "code": "Beimen District",
+                        "local_code": "北門區",
+                        "postal_code_pattern": "727"
+                    },
+                    {
+                        "code": "North District",
+                        "local_code": "北區",
+                        "postal_code_pattern": "704"
+                    },
+                    {
+                        "code": "Zuozhen District",
+                        "local_code": "左鎮區",
+                        "postal_code_pattern": "713"
+                    },
+                    {
+                        "code": "Yongkang District",
+                        "local_code": "永康區",
+                        "postal_code_pattern": "710"
+                    },
+                    {
+                        "code": "Yujing District",
+                        "local_code": "玉井區",
+                        "postal_code_pattern": "714"
+                    },
+                    {
+                        "code": "Baihe District",
+                        "local_code": "白河區",
+                        "postal_code_pattern": "732"
+                    },
+                    {
+                        "code": "Anping District",
+                        "local_code": "安平區",
+                        "postal_code_pattern": "708"
+                    },
+                    {
+                        "code": "Anding District",
+                        "local_code": "安定區",
+                        "postal_code_pattern": "745"
+                    },
+                    {
+                        "code": "Annan District",
+                        "local_code": "安南區",
+                        "postal_code_pattern": "709"
+                    },
+                    {
+                        "code": "Xigang District",
+                        "local_code": "西港區",
+                        "postal_code_pattern": "723"
+                    },
+                    {
+                        "code": "Jiali District",
+                        "local_code": "佳里區",
+                        "postal_code_pattern": "722"
+                    },
+                    {
+                        "code": "Guantian District",
+                        "local_code": "官田區",
+                        "postal_code_pattern": "720"
+                    },
+                    {
+                        "code": "Dongshan District",
+                        "local_code": "東山區",
+                        "postal_code_pattern": "733"
+                    },
+                    {
+                        "code": "East District",
+                        "local_code": "東區",
+                        "postal_code_pattern": "701"
+                    },
+                    {
+                        "code": "Nanhua District",
+                        "local_code": "南化區",
+                        "postal_code_pattern": "716"
+                    },
+                    {
+                        "code": "South District",
+                        "local_code": "南區",
+                        "postal_code_pattern": "702"
+                    },
+                    {
+                        "code": "Houbi District",
+                        "local_code": "後壁區",
+                        "postal_code_pattern": "731"
+                    },
+                    {
+                        "code": "Liuying District",
+                        "local_code": "柳營區",
+                        "postal_code_pattern": "736"
+                    },
+                    {
+                        "code": "Jiangjun District",
+                        "local_code": "將軍區",
+                        "postal_code_pattern": "725"
+                    },
+                    {
+                        "code": "Madou District",
+                        "local_code": "麻豆區",
+                        "postal_code_pattern": "721"
+                    },
+                    {
+                        "code": "Shanhua District",
+                        "local_code": "善化區",
+                        "postal_code_pattern": "741"
+                    },
+                    {
+                        "code": "Xinhua District",
+                        "local_code": "新化區",
+                        "postal_code_pattern": "712"
+                    },
+                    {
+                        "code": "Xinshi District",
+                        "local_code": "新市區",
+                        "postal_code_pattern": "744"
+                    },
+                    {
+                        "code": "Xinying District",
+                        "local_code": "新營區",
+                        "postal_code_pattern": "730"
+                    },
+                    {
+                        "code": "Nanxi District",
+                        "local_code": "楠西區",
+                        "postal_code_pattern": "715"
+                    },
+                    {
+                        "code": "Xuejia District",
+                        "local_code": "學甲區",
+                        "postal_code_pattern": "726"
+                    },
+                    {
+                        "code": "Longqi District",
+                        "local_code": "龍崎區",
+                        "postal_code_pattern": "719"
+                    },
+                    {
+                        "code": "Guiren District",
+                        "local_code": "歸仁區",
+                        "postal_code_pattern": "711"
+                    },
+                    {
+                        "code": "Guanmiao District",
+                        "local_code": "關廟區",
+                        "postal_code_pattern": "718"
+                    },
+                    {
+                        "code": "Yanshui District",
+                        "local_code": "鹽水區",
+                        "postal_code_pattern": "737"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Yilan County",
+            "local_code": "宜蘭縣",
+            "iso_code": "TW-ILA",
+            "postal_code_pattern": "2[67]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Sanxing Township",
+                        "local_code": "三星鄉",
+                        "postal_code_pattern": "266"
+                    },
+                    {
+                        "code": "Datong Township",
+                        "local_code": "大同鄉",
+                        "postal_code_pattern": "267"
+                    },
+                    {
+                        "code": "Wujie Township",
+                        "local_code": "五結鄉",
+                        "postal_code_pattern": "268"
+                    },
+                    {
+                        "code": "Dongshan Township",
+                        "local_code": "冬山鄉",
+                        "postal_code_pattern": "269"
+                    },
+                    {
+                        "code": "Zhuangwei Township",
+                        "local_code": "壯圍鄉",
+                        "postal_code_pattern": "263"
+                    },
+                    {
+                        "code": "Yilan City",
+                        "local_code": "宜蘭市",
+                        "postal_code_pattern": "260"
+                    },
+                    {
+                        "code": "Nan'ao Township",
+                        "local_code": "南澳鄉",
+                        "postal_code_pattern": "272"
+                    },
+                    {
+                        "code": "Yuanshan Township",
+                        "local_code": "員山鄉",
+                        "postal_code_pattern": "264"
+                    },
+                    {
+                        "code": "Toucheng Township",
+                        "local_code": "頭城鎮",
+                        "postal_code_pattern": "261"
+                    },
+                    {
+                        "code": "Jiaoxi Township",
+                        "local_code": "礁溪鄉",
+                        "postal_code_pattern": "262"
+                    },
+                    {
+                        "code": "Luodong Township",
+                        "local_code": "羅東鎮",
+                        "postal_code_pattern": "265"
+                    },
+                    {
+                        "code": "Su'ao Township",
+                        "local_code": "蘇澳鎮",
+                        "postal_code_pattern": "270"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Hualien County",
+            "local_code": "花蓮縣",
+            "iso_code": "TW-HUA",
+            "postal_code_pattern": "9[78]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Yuli Township",
+                        "local_code": "玉里鎮",
+                        "postal_code_pattern": "981"
+                    },
+                    {
+                        "code": "Guangfu Township",
+                        "local_code": "光復鄉",
+                        "postal_code_pattern": "976"
+                    },
+                    {
+                        "code": "Ji'an Township",
+                        "local_code": "吉安鄉",
+                        "postal_code_pattern": "973"
+                    },
+                    {
+                        "code": "Xiulin Township",
+                        "local_code": "秀林鄉",
+                        "postal_code_pattern": "972"
+                    },
+                    {
+                        "code": "Zhuoxi Township",
+                        "local_code": "卓溪鄉",
+                        "postal_code_pattern": "982"
+                    },
+                    {
+                        "code": "Hualien City",
+                        "local_code": "花蓮市",
+                        "postal_code_pattern": "970"
+                    },
+                    {
+                        "code": "Fuli Township",
+                        "local_code": "富里鄉",
+                        "postal_code_pattern": "983"
+                    },
+                    {
+                        "code": "Xincheng Township",
+                        "local_code": "新城鄉",
+                        "postal_code_pattern": "971"
+                    },
+                    {
+                        "code": "Ruisui Township",
+                        "local_code": "瑞穗鄉",
+                        "postal_code_pattern": "978"
+                    },
+                    {
+                        "code": "Wanrong Township",
+                        "local_code": "萬榮鄉",
+                        "postal_code_pattern": "979"
+                    },
+                    {
+                        "code": "Shoufeng Township",
+                        "local_code": "壽豐鄉",
+                        "postal_code_pattern": "974"
+                    },
+                    {
+                        "code": "Fenglin Township",
+                        "local_code": "鳳林鎮",
+                        "postal_code_pattern": "975"
+                    },
+                    {
+                        "code": "Fengbin Township",
+                        "local_code": "豐濱鄉",
+                        "postal_code_pattern": "977"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Kinmen County",
+            "local_code": "金門縣",
+            "postal_code_pattern": "89",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Jinsha Township",
+                        "local_code": "金沙鎮",
+                        "postal_code_pattern": "890"
+                    },
+                    {
+                        "code": "Jincheng Township",
+                        "local_code": "金城鎮",
+                        "postal_code_pattern": "893"
+                    },
+                    {
+                        "code": "Jinhu Township",
+                        "local_code": "金湖鎮",
+                        "postal_code_pattern": "891"
+                    },
+                    {
+                        "code": "Jinning Township",
+                        "local_code": "金寧鄉",
+                        "postal_code_pattern": "892"
+                    },
+                    {
+                        "code": "Lieyu Township",
+                        "local_code": "烈嶼鄉",
+                        "postal_code_pattern": "894"
+                    },
+                    {
+                        "code": "Wuqiu Township",
+                        "local_code": "烏坵鄉",
+                        "postal_code_pattern": "896"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Nantou County",
+            "local_code": "南投縣",
+            "iso_code": "TW-NAN",
+            "postal_code_pattern": "5[45]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Zhongliao Township",
+                        "local_code": "中寮鄉",
+                        "postal_code_pattern": "541"
+                    },
+                    {
+                        "code": "Ren'ai Township",
+                        "local_code": "仁愛鄉",
+                        "postal_code_pattern": "546"
+                    },
+                    {
+                        "code": "Shuili Township",
+                        "local_code": "水里鄉",
+                        "postal_code_pattern": "553"
+                    },
+                    {
+                        "code": "Mingjian Township",
+                        "local_code": "名間鄉",
+                        "postal_code_pattern": "551"
+                    },
+                    {
+                        "code": "Zhushan Township",
+                        "local_code": "竹山鎮",
+                        "postal_code_pattern": "557"
+                    },
+                    {
+                        "code": "Xinyi Township",
+                        "local_code": "信義鄉",
+                        "postal_code_pattern": "556"
+                    },
+                    {
+                        "code": "Nantou City",
+                        "local_code": "南投市",
+                        "postal_code_pattern": "540"
+                    },
+                    {
+                        "code": "Puli Township",
+                        "local_code": "埔里鎮",
+                        "postal_code_pattern": "545"
+                    },
+                    {
+                        "code": "Caotun Township",
+                        "local_code": "草屯鎮",
+                        "postal_code_pattern": "542"
+                    },
+                    {
+                        "code": "Guoxing Township",
+                        "local_code": "國姓鄉",
+                        "postal_code_pattern": "544"
+                    },
+                    {
+                        "code": "Yuchi Township",
+                        "local_code": "魚池鄉",
+                        "postal_code_pattern": "555"
+                    },
+                    {
+                        "code": "Lugu Township",
+                        "local_code": "鹿谷鄉",
+                        "postal_code_pattern": "558"
+                    },
+                    {
+                        "code": "Jiji Township",
+                        "local_code": "集集鎮",
+                        "postal_code_pattern": "552"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Pingtung County",
+            "local_code": "屏東縣",
+            "iso_code": "TW-PIF",
+            "postal_code_pattern": "9[0-4]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Jiuru Township",
+                        "local_code": "九如鄉",
+                        "postal_code_pattern": "904"
+                    },
+                    {
+                        "code": "Sandimen Township",
+                        "local_code": "三地門鄉",
+                        "postal_code_pattern": "901"
+                    },
+                    {
+                        "code": "Neipu Township",
+                        "local_code": "內埔鄉",
+                        "postal_code_pattern": "912"
+                    },
+                    {
+                        "code": "Zhutian Township",
+                        "local_code": "竹田鄉",
+                        "postal_code_pattern": "911"
+                    },
+                    {
+                        "code": "Mudan Township",
+                        "local_code": "牡丹鄉",
+                        "postal_code_pattern": "945"
+                    },
+                    {
+                        "code": "Checheng Township",
+                        "local_code": "車城鄉",
+                        "postal_code_pattern": "944"
+                    },
+                    {
+                        "code": "Ligang Township",
+                        "local_code": "里港鄉",
+                        "postal_code_pattern": "905"
+                    },
+                    {
+                        "code": "Jiadong Township",
+                        "local_code": "佳冬鄉",
+                        "postal_code_pattern": "931"
+                    },
+                    {
+                        "code": "Laiyi Township",
+                        "local_code": "來義鄉",
+                        "postal_code_pattern": "922"
+                    },
+                    {
+                        "code": "Donggang Township",
+                        "local_code": "東港鎮",
+                        "postal_code_pattern": "928"
+                    },
+                    {
+                        "code": "Fangshan Township",
+                        "local_code": "枋山鄉",
+                        "postal_code_pattern": "941"
+                    },
+                    {
+                        "code": "Fangliao Township",
+                        "local_code": "枋寮鄉",
+                        "postal_code_pattern": "940"
+                    },
+                    {
+                        "code": "Linbian Township",
+                        "local_code": "林邊鄉",
+                        "postal_code_pattern": "927"
+                    },
+                    {
+                        "code": "Changzhi Township",
+                        "local_code": "長治鄉",
+                        "postal_code_pattern": "908"
+                    },
+                    {
+                        "code": "Nanzhou Township",
+                        "local_code": "南州鄉",
+                        "postal_code_pattern": "926"
+                    },
+                    {
+                        "code": "Pingtung City",
+                        "local_code": "屏東市",
+                        "postal_code_pattern": "900"
+                    },
+                    {
+                        "code": "Hengchun Township",
+                        "local_code": "恆春鎮",
+                        "postal_code_pattern": "946"
+                    },
+                    {
+                        "code": "Chunri Township",
+                        "local_code": "春日鄉",
+                        "postal_code_pattern": "942"
+                    },
+                    {
+                        "code": "Kanding Township",
+                        "local_code": "崁頂鄉",
+                        "postal_code_pattern": "924"
+                    },
+                    {
+                        "code": "Taiwu Township",
+                        "local_code": "泰武鄉",
+                        "postal_code_pattern": "921"
+                    },
+                    {
+                        "code": "Liuqiu Township",
+                        "local_code": "琉球鄉",
+                        "postal_code_pattern": "929"
+                    },
+                    {
+                        "code": "Gaoshu Township",
+                        "local_code": "高樹鄉",
+                        "postal_code_pattern": "906"
+                    },
+                    {
+                        "code": "Xinpi Township",
+                        "local_code": "新埤鄉",
+                        "postal_code_pattern": "925"
+                    },
+                    {
+                        "code": "Xinyuan Township",
+                        "local_code": "新園鄉",
+                        "postal_code_pattern": "932"
+                    },
+                    {
+                        "code": "Shizi Township",
+                        "local_code": "獅子鄉",
+                        "postal_code_pattern": "943"
+                    },
+                    {
+                        "code": "Wandan Township",
+                        "local_code": "萬丹鄉",
+                        "postal_code_pattern": "913"
+                    },
+                    {
+                        "code": "Wanluan Township",
+                        "local_code": "萬巒鄉",
+                        "postal_code_pattern": "923"
+                    },
+                    {
+                        "code": "Manzhou Township",
+                        "local_code": "滿洲鄉",
+                        "postal_code_pattern": "947"
+                    },
+                    {
+                        "code": "Majia Township",
+                        "local_code": "瑪家鄉",
+                        "postal_code_pattern": "903"
+                    },
+                    {
+                        "code": "Chaozhou Township",
+                        "local_code": "潮州鎮",
+                        "postal_code_pattern": "920"
+                    },
+                    {
+                        "code": "Wutai Township",
+                        "local_code": "霧台鄉",
+                        "postal_code_pattern": "902"
+                    },
+                    {
+                        "code": "Linluo Township",
+                        "local_code": "麟洛鄉",
+                        "postal_code_pattern": "909"
+                    },
+                    {
+                        "code": "Yanpu Township",
+                        "local_code": "鹽埔鄉",
+                        "postal_code_pattern": "907"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Miaoli County",
+            "local_code": "苗栗縣",
+            "iso_code": "TW-MIA",
+            "postal_code_pattern": "3[56]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Sanyi Township",
+                        "local_code": "三義鄉",
+                        "postal_code_pattern": "367"
+                    },
+                    {
+                        "code": "Sanwan Township",
+                        "local_code": "三灣鄉",
+                        "postal_code_pattern": "352"
+                    },
+                    {
+                        "code": "Dahu Township",
+                        "local_code": "大湖鄉",
+                        "postal_code_pattern": "364"
+                    },
+                    {
+                        "code": "Gongguan Township",
+                        "local_code": "公館鄉",
+                        "postal_code_pattern": "363"
+                    },
+                    {
+                        "code": "Zhunan Township",
+                        "local_code": "竹南鎮",
+                        "postal_code_pattern": "350"
+                    },
+                    {
+                        "code": "Xihu Township",
+                        "local_code": "西湖鄉",
+                        "postal_code_pattern": "368"
+                    },
+                    {
+                        "code": "Zhuolan Township",
+                        "local_code": "卓蘭鎮",
+                        "postal_code_pattern": "369"
+                    },
+                    {
+                        "code": "Nanzhuang Township",
+                        "local_code": "南庄鄉",
+                        "postal_code_pattern": "353"
+                    },
+                    {
+                        "code": "Houlong Township",
+                        "local_code": "後龍鎮",
+                        "postal_code_pattern": "356"
+                    },
+                    {
+                        "code": "Yuanli Township",
+                        "local_code": "苑裡鎮",
+                        "postal_code_pattern": "358"
+                    },
+                    {
+                        "code": "Miaoli City",
+                        "local_code": "苗栗市",
+                        "postal_code_pattern": "360"
+                    },
+                    {
+                        "code": "Tai'an Township",
+                        "local_code": "泰安鄉",
+                        "postal_code_pattern": "365"
+                    },
+                    {
+                        "code": "Tongxiao Township",
+                        "local_code": "通霄鎮",
+                        "postal_code_pattern": "357"
+                    },
+                    {
+                        "code": "Zaoqiao Township",
+                        "local_code": "造橋鄉",
+                        "postal_code_pattern": "361"
+                    },
+                    {
+                        "code": "Shitan Township",
+                        "local_code": "獅潭鄉",
+                        "postal_code_pattern": "354"
+                    },
+                    {
+                        "code": "Tongluo Township",
+                        "local_code": "銅鑼鄉",
+                        "postal_code_pattern": "366"
+                    },
+                    {
+                        "code": "Toufen City",
+                        "local_code": "頭份市",
+                        "postal_code_pattern": "351"
+                    },
+                    {
+                        "code": "Touwu Township",
+                        "local_code": "頭屋鄉",
+                        "postal_code_pattern": "362"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Taoyuan City",
+            "local_code": "桃園市",
+            "iso_code": "TW-TAO",
+            "postal_code_pattern": "3[23]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Bade District",
+                        "local_code": "八德區",
+                        "postal_code_pattern": "334"
+                    },
+                    {
+                        "code": "Dayuan District",
+                        "local_code": "大園區",
+                        "postal_code_pattern": "337"
+                    },
+                    {
+                        "code": "Daxi District",
+                        "local_code": "大溪區",
+                        "postal_code_pattern": "335"
+                    },
+                    {
+                        "code": "Zhongli District",
+                        "local_code": "中壢區",
+                        "postal_code_pattern": "320"
+                    },
+                    {
+                        "code": "Pingzhen District",
+                        "local_code": "平鎮區",
+                        "postal_code_pattern": "324"
+                    },
+                    {
+                        "code": "Taoyuan District",
+                        "local_code": "桃園區",
+                        "postal_code_pattern": "330"
+                    },
+                    {
+                        "code": "Fuxing District",
+                        "local_code": "復興區",
+                        "postal_code_pattern": "336"
+                    },
+                    {
+                        "code": "Xinwu District",
+                        "local_code": "新屋區",
+                        "postal_code_pattern": "327"
+                    },
+                    {
+                        "code": "Yangmei District",
+                        "local_code": "楊梅區",
+                        "postal_code_pattern": "326"
+                    },
+                    {
+                        "code": "Longtan District",
+                        "local_code": "龍潭區",
+                        "postal_code_pattern": "325"
+                    },
+                    {
+                        "code": "Guishan District",
+                        "local_code": "龜山區",
+                        "postal_code_pattern": "333"
+                    },
+                    {
+                        "code": "Luzhu District",
+                        "local_code": "蘆竹區",
+                        "postal_code_pattern": "338"
+                    },
+                    {
+                        "code": "Guanyin District",
+                        "local_code": "觀音區",
+                        "postal_code_pattern": "328"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Kaohsiung City",
+            "local_code": "高雄市",
+            "iso_code": "TW-KHH",
+            "postal_code_pattern": "8[02-5]|81[1-579]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Sanmin District",
+                        "local_code": "三民區",
+                        "postal_code_pattern": "807"
+                    },
+                    {
+                        "code": "Dashe District",
+                        "local_code": "大社區",
+                        "postal_code_pattern": "815"
+                    },
+                    {
+                        "code": "Daliao District",
+                        "local_code": "大寮區",
+                        "postal_code_pattern": "831"
+                    },
+                    {
+                        "code": "Dashu District",
+                        "local_code": "大樹區",
+                        "postal_code_pattern": "840"
+                    },
+                    {
+                        "code": "Xiaogang District",
+                        "local_code": "小港區",
+                        "postal_code_pattern": "812"
+                    },
+                    {
+                        "code": "Renwu District",
+                        "local_code": "仁武區",
+                        "postal_code_pattern": "814"
+                    },
+                    {
+                        "code": "Neimen District",
+                        "local_code": "內門區",
+                        "postal_code_pattern": "845"
+                    },
+                    {
+                        "code": "Liugui District",
+                        "local_code": "六龜區",
+                        "postal_code_pattern": "844"
+                    },
+                    {
+                        "code": "Zuoying District",
+                        "local_code": "左營區",
+                        "postal_code_pattern": "813"
+                    },
+                    {
+                        "code": "Yong'an District",
+                        "local_code": "永安區",
+                        "postal_code_pattern": "828"
+                    },
+                    {
+                        "code": "Tianliao District",
+                        "local_code": "田寮區",
+                        "postal_code_pattern": "823"
+                    },
+                    {
+                        "code": "Jiaxian District",
+                        "local_code": "甲仙區",
+                        "postal_code_pattern": "847"
+                    },
+                    {
+                        "code": "Shanlin District",
+                        "local_code": "杉林區",
+                        "postal_code_pattern": "846"
+                    },
+                    {
+                        "code": "Namaxia District",
+                        "local_code": "那瑪夏區",
+                        "postal_code_pattern": "849"
+                    },
+                    {
+                        "code": "Gangshan District",
+                        "local_code": "岡山區",
+                        "postal_code_pattern": "820"
+                    },
+                    {
+                        "code": "Dongsha Island",
+                        "local_code": "東沙島",
+                        "postal_code_pattern": "817"
+                    },
+                    {
+                        "code": "Linyuan District",
+                        "local_code": "林園區",
+                        "postal_code_pattern": "832"
+                    },
+                    {
+                        "code": "Alian District",
+                        "local_code": "阿蓮區",
+                        "postal_code_pattern": "822"
+                    },
+                    {
+                        "code": "Qianjin District",
+                        "local_code": "前金區",
+                        "postal_code_pattern": "801"
+                    },
+                    {
+                        "code": "Qianzhen District",
+                        "local_code": "前鎮區",
+                        "postal_code_pattern": "806"
+                    },
+                    {
+                        "code": "Nansha Island",
+                        "local_code": "南沙島",
+                        "postal_code_pattern": "819"
+                    },
+                    {
+                        "code": "Meinong District",
+                        "local_code": "美濃區",
+                        "postal_code_pattern": "843"
+                    },
+                    {
+                        "code": "Lingya District",
+                        "local_code": "苓雅區",
+                        "postal_code_pattern": "802"
+                    },
+                    {
+                        "code": "Maolin District",
+                        "local_code": "茂林區",
+                        "postal_code_pattern": "851"
+                    },
+                    {
+                        "code": "Jiading District",
+                        "local_code": "茄萣區",
+                        "postal_code_pattern": "852"
+                    },
+                    {
+                        "code": "Taoyuan District",
+                        "local_code": "桃源區",
+                        "postal_code_pattern": "848"
+                    },
+                    {
+                        "code": "Ziguan District",
+                        "local_code": "梓官區",
+                        "postal_code_pattern": "826"
+                    },
+                    {
+                        "code": "Niaosong District",
+                        "local_code": "鳥松區",
+                        "postal_code_pattern": "833"
+                    },
+                    {
+                        "code": "Hunei District",
+                        "local_code": "湖內區",
+                        "postal_code_pattern": "829"
+                    },
+                    {
+                        "code": "Xinxing District",
+                        "local_code": "新興區",
+                        "postal_code_pattern": "800"
+                    },
+                    {
+                        "code": "Nanzi District",
+                        "local_code": "楠梓區",
+                        "postal_code_pattern": "811"
+                    },
+                    {
+                        "code": "Luzhu District",
+                        "local_code": "路竹區",
+                        "postal_code_pattern": "821"
+                    },
+                    {
+                        "code": "Gushan District",
+                        "local_code": "鼓山區",
+                        "postal_code_pattern": "804"
+                    },
+                    {
+                        "code": "Qishan District",
+                        "local_code": "旗山區",
+                        "postal_code_pattern": "842"
+                    },
+                    {
+                        "code": "Qijin District",
+                        "local_code": "旗津區",
+                        "postal_code_pattern": "805"
+                    },
+                    {
+                        "code": "Fengshan District",
+                        "local_code": "鳳山區",
+                        "postal_code_pattern": "830"
+                    },
+                    {
+                        "code": "Qiaotou District",
+                        "local_code": "橋頭區",
+                        "postal_code_pattern": "825"
+                    },
+                    {
+                        "code": "Yanchao District",
+                        "local_code": "燕巢區",
+                        "postal_code_pattern": "824"
+                    },
+                    {
+                        "code": "Mituo District",
+                        "local_code": "彌陀區",
+                        "postal_code_pattern": "827"
+                    },
+                    {
+                        "code": "Yancheng District",
+                        "local_code": "鹽埕區",
+                        "postal_code_pattern": "803"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Keelung City",
+            "local_code": "基隆市",
+            "iso_code": "TW-KEE",
+            "postal_code_pattern": "20[0-6]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Qidu District",
+                        "local_code": "七堵區",
+                        "postal_code_pattern": "206"
+                    },
+                    {
+                        "code": "Zhongshan District",
+                        "local_code": "中山區",
+                        "postal_code_pattern": "203"
+                    },
+                    {
+                        "code": "Zhongzheng District",
+                        "local_code": "中正區",
+                        "postal_code_pattern": "202"
+                    },
+                    {
+                        "code": "Ren'ai District",
+                        "local_code": "仁愛區",
+                        "postal_code_pattern": "200"
+                    },
+                    {
+                        "code": "Anle District",
+                        "local_code": "安樂區",
+                        "postal_code_pattern": "204"
+                    },
+                    {
+                        "code": "Xinyi District",
+                        "local_code": "信義區",
+                        "postal_code_pattern": "201"
+                    },
+                    {
+                        "code": "Nuannuan District",
+                        "local_code": "暖暖區",
+                        "postal_code_pattern": "205"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Lienchiang County",
+            "local_code": "連江縣",
+            "postal_code_pattern": "209|21[012]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Beigan Township",
+                        "local_code": "北竿鄉",
+                        "postal_code_pattern": "210"
+                    },
+                    {
+                        "code": "Dongyin Township",
+                        "local_code": "東引鄉",
+                        "postal_code_pattern": "212"
+                    },
+                    {
+                        "code": "Nangan Township",
+                        "local_code": "南竿鄉",
+                        "postal_code_pattern": "209"
+                    },
+                    {
+                        "code": "Juguang Township",
+                        "local_code": "莒光鄉",
+                        "postal_code_pattern": "211"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Yunlin County",
+            "local_code": "雲林縣",
+            "iso_code": "TW-YUN",
+            "postal_code_pattern": "6[3-5]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Erlun Township",
+                        "local_code": "二崙鄉",
+                        "postal_code_pattern": "649"
+                    },
+                    {
+                        "code": "Kouhu Township",
+                        "local_code": "口湖鄉",
+                        "postal_code_pattern": "653"
+                    },
+                    {
+                        "code": "Tuku Township",
+                        "local_code": "土庫鎮",
+                        "postal_code_pattern": "633"
+                    },
+                    {
+                        "code": "Dapi Township",
+                        "local_code": "大埤鄉",
+                        "postal_code_pattern": "631"
+                    },
+                    {
+                        "code": "Yuanchang Township",
+                        "local_code": "元長鄉",
+                        "postal_code_pattern": "655"
+                    },
+                    {
+                        "code": "Douliu City",
+                        "local_code": "斗六市",
+                        "postal_code_pattern": "640"
+                    },
+                    {
+                        "code": "Dounan Township",
+                        "local_code": "斗南鎮",
+                        "postal_code_pattern": "630"
+                    },
+                    {
+                        "code": "Shuilin Township",
+                        "local_code": "水林鄉",
+                        "postal_code_pattern": "652"
+                    },
+                    {
+                        "code": "Beigang Township",
+                        "local_code": "北港鎮",
+                        "postal_code_pattern": "651"
+                    },
+                    {
+                        "code": "Gukeng Township",
+                        "local_code": "古坑鄉",
+                        "postal_code_pattern": "646"
+                    },
+                    {
+                        "code": "Taixi Township",
+                        "local_code": "台西鄉",
+                        "postal_code_pattern": "636"
+                    },
+                    {
+                        "code": "Sihu Township",
+                        "local_code": "四湖鄉",
+                        "postal_code_pattern": "654"
+                    },
+                    {
+                        "code": "Xiluo Township",
+                        "local_code": "西螺鎮",
+                        "postal_code_pattern": "648"
+                    },
+                    {
+                        "code": "Dongshi Township",
+                        "local_code": "東勢鄉",
+                        "postal_code_pattern": "635"
+                    },
+                    {
+                        "code": "Linnei Township",
+                        "local_code": "林內鄉",
+                        "postal_code_pattern": "643"
+                    },
+                    {
+                        "code": "Huwei Township",
+                        "local_code": "虎尾鎮",
+                        "postal_code_pattern": "632"
+                    },
+                    {
+                        "code": "Lunbei Township",
+                        "local_code": "崙背鄉",
+                        "postal_code_pattern": "637"
+                    },
+                    {
+                        "code": "Mailiao Township",
+                        "local_code": "麥寮鄉",
+                        "postal_code_pattern": "638"
+                    },
+                    {
+                        "code": "Citong Township",
+                        "local_code": "莿桐鄉",
+                        "postal_code_pattern": "647"
+                    },
+                    {
+                        "code": "Baozhong Township",
+                        "local_code": "褒忠鄉",
+                        "postal_code_pattern": "634"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "New Taipei City",
+            "local_code": "新北市",
+            "iso_code": "TW-NWT",
+            "postal_code_pattern": "20[78]|2[2345]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Bali District",
+                        "local_code": "八里區",
+                        "postal_code_pattern": "249"
+                    },
+                    {
+                        "code": "Sanzhi District",
+                        "local_code": "三芝區",
+                        "postal_code_pattern": "252"
+                    },
+                    {
+                        "code": "Sanchong District",
+                        "local_code": "三重區",
+                        "postal_code_pattern": "241"
+                    },
+                    {
+                        "code": "Sanxia District",
+                        "local_code": "三峽區",
+                        "postal_code_pattern": "237"
+                    },
+                    {
+                        "code": "Tucheng District",
+                        "local_code": "土城區",
+                        "postal_code_pattern": "236"
+                    },
+                    {
+                        "code": "Zhonghe District",
+                        "local_code": "中和區",
+                        "postal_code_pattern": "235"
+                    },
+                    {
+                        "code": "Wugu District",
+                        "local_code": "五股區",
+                        "postal_code_pattern": "248"
+                    },
+                    {
+                        "code": "Pingxi District",
+                        "local_code": "平溪區",
+                        "postal_code_pattern": "226"
+                    },
+                    {
+                        "code": "Yonghe District",
+                        "local_code": "永和區",
+                        "postal_code_pattern": "234"
+                    },
+                    {
+                        "code": "Shimen District",
+                        "local_code": "石門區",
+                        "postal_code_pattern": "253"
+                    },
+                    {
+                        "code": "Shiding District",
+                        "local_code": "石碇區",
+                        "postal_code_pattern": "223"
+                    },
+                    {
+                        "code": "Xizhi District",
+                        "local_code": "汐止區",
+                        "postal_code_pattern": "221"
+                    },
+                    {
+                        "code": "Pinglin District",
+                        "local_code": "坪林區",
+                        "postal_code_pattern": "232"
+                    },
+                    {
+                        "code": "Banqiao District",
+                        "local_code": "板橋區",
+                        "postal_code_pattern": "220"
+                    },
+                    {
+                        "code": "Linkou District",
+                        "local_code": "林口區",
+                        "postal_code_pattern": "244"
+                    },
+                    {
+                        "code": "Jinshan District",
+                        "local_code": "金山區",
+                        "postal_code_pattern": "208"
+                    },
+                    {
+                        "code": "Taishan District",
+                        "local_code": "泰山區",
+                        "postal_code_pattern": "243"
+                    },
+                    {
+                        "code": "Wulai District",
+                        "local_code": "烏來區",
+                        "postal_code_pattern": "233"
+                    },
+                    {
+                        "code": "Gongliao District",
+                        "local_code": "貢寮區",
+                        "postal_code_pattern": "228"
+                    },
+                    {
+                        "code": "Tamsui District",
+                        "local_code": "淡水區",
+                        "postal_code_pattern": "251"
+                    },
+                    {
+                        "code": "Shenkeng District",
+                        "local_code": "深坑區",
+                        "postal_code_pattern": "222"
+                    },
+                    {
+                        "code": "Xindian District",
+                        "local_code": "新店區",
+                        "postal_code_pattern": "231"
+                    },
+                    {
+                        "code": "Xinzhuang District",
+                        "local_code": "新莊區",
+                        "postal_code_pattern": "24[28]"
+                    },
+                    {
+                        "code": "Ruifang District",
+                        "local_code": "瑞芳區",
+                        "postal_code_pattern": "224"
+                    },
+                    {
+                        "code": "Wanli District",
+                        "local_code": "萬里區",
+                        "postal_code_pattern": "207"
+                    },
+                    {
+                        "code": "Shulin District",
+                        "local_code": "樹林區",
+                        "postal_code_pattern": "238"
+                    },
+                    {
+                        "code": "Shuangxi District",
+                        "local_code": "雙溪區",
+                        "postal_code_pattern": "227"
+                    },
+                    {
+                        "code": "Luzhou District",
+                        "local_code": "蘆洲區",
+                        "postal_code_pattern": "247"
+                    },
+                    {
+                        "code": "Yingge District",
+                        "local_code": "鶯歌區",
+                        "postal_code_pattern": "239"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Hsinchu City",
+            "local_code": "新竹市",
+            "iso_code": "TW-HSZ",
+            "postal_code_pattern": "300",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "North District",
+                        "local_code": "北區"
+                    },
+                    {
+                        "code": "East District",
+                        "local_code": "東區"
+                    },
+                    {
+                        "code": "Xiangshan District",
+                        "local_code": "香山區"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Hsinchu County",
+            "local_code": "新竹縣",
+            "iso_code": "TW-HSQ",
+            "postal_code_pattern": "30[2-8]|31",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Wufeng Township",
+                        "local_code": "五峰鄉",
+                        "postal_code_pattern": "311"
+                    },
+                    {
+                        "code": "Beipu Township",
+                        "local_code": "北埔鄉",
+                        "postal_code_pattern": "314"
+                    },
+                    {
+                        "code": "Jianshi Township",
+                        "local_code": "尖石鄉",
+                        "postal_code_pattern": "313"
+                    },
+                    {
+                        "code": "Zhubei City",
+                        "local_code": "竹北市",
+                        "postal_code_pattern": "302"
+                    },
+                    {
+                        "code": "Zhudong Township",
+                        "local_code": "竹東鎮",
+                        "postal_code_pattern": "310"
+                    },
+                    {
+                        "code": "Qionglin Township",
+                        "local_code": "芎林鄉",
+                        "postal_code_pattern": "307"
+                    },
+                    {
+                        "code": "Emei Township",
+                        "local_code": "峨眉鄉",
+                        "postal_code_pattern": "315"
+                    },
+                    {
+                        "code": "Hukou Township",
+                        "local_code": "湖口鄉",
+                        "postal_code_pattern": "303"
+                    },
+                    {
+                        "code": "Xinpu Township",
+                        "local_code": "新埔鎮",
+                        "postal_code_pattern": "305"
+                    },
+                    {
+                        "code": "Xinfeng Township",
+                        "local_code": "新豐鄉",
+                        "postal_code_pattern": "304"
+                    },
+                    {
+                        "code": "Hengshan Township",
+                        "local_code": "橫山鄉",
+                        "postal_code_pattern": "312"
+                    },
+                    {
+                        "code": "Guanxi Township",
+                        "local_code": "關西鎮",
+                        "postal_code_pattern": "306"
+                    },
+                    {
+                        "code": "Baoshan Township",
+                        "local_code": "寶山鄉",
+                        "postal_code_pattern": "308"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Chiayi City",
+            "local_code": "嘉義市",
+            "iso_code": "TW-CYI",
+            "postal_code_pattern": "600",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "West District",
+                        "local_code": "西區"
+                    },
+                    {
+                        "code": "East District",
+                        "local_code": "東區"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Chiayi County",
+            "local_code": "嘉義縣",
+            "iso_code": "TW-CYQ",
+            "postal_code_pattern": "60[1-9]|6[12]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Dalin Township",
+                        "local_code": "大林鎮",
+                        "postal_code_pattern": "622"
+                    },
+                    {
+                        "code": "Dapu Township",
+                        "local_code": "大埔鄉",
+                        "postal_code_pattern": "607"
+                    },
+                    {
+                        "code": "Zhongpu Township",
+                        "local_code": "中埔鄉",
+                        "postal_code_pattern": "606"
+                    },
+                    {
+                        "code": "Liujiao Township",
+                        "local_code": "六腳鄉",
+                        "postal_code_pattern": "615"
+                    },
+                    {
+                        "code": "Taibao City",
+                        "local_code": "太保市",
+                        "postal_code_pattern": "612"
+                    },
+                    {
+                        "code": "Shuishang Township",
+                        "local_code": "水上鄉",
+                        "postal_code_pattern": "608"
+                    },
+                    {
+                        "code": "Budai Township",
+                        "local_code": "布袋鎮",
+                        "postal_code_pattern": "625"
+                    },
+                    {
+                        "code": "Minxiong Township",
+                        "local_code": "民雄鄉",
+                        "postal_code_pattern": "621"
+                    },
+                    {
+                        "code": "Puzi City",
+                        "local_code": "朴子市",
+                        "postal_code_pattern": "613"
+                    },
+                    {
+                        "code": "Zhuqi Township",
+                        "local_code": "竹崎鄉",
+                        "postal_code_pattern": "604"
+                    },
+                    {
+                        "code": "Dongshi Township",
+                        "local_code": "東石鄉",
+                        "postal_code_pattern": "614"
+                    },
+                    {
+                        "code": "Alishan Township",
+                        "local_code": "阿里山鄉",
+                        "postal_code_pattern": "605"
+                    },
+                    {
+                        "code": "Meishan Township",
+                        "local_code": "梅山鄉",
+                        "postal_code_pattern": "603"
+                    },
+                    {
+                        "code": "Lucao Township",
+                        "local_code": "鹿草鄉",
+                        "postal_code_pattern": "611"
+                    },
+                    {
+                        "code": "Fanlu Township",
+                        "local_code": "番路鄉",
+                        "postal_code_pattern": "602"
+                    },
+                    {
+                        "code": "Xingang Township",
+                        "local_code": "新港鄉",
+                        "postal_code_pattern": "616"
+                    },
+                    {
+                        "code": "Xikou Township",
+                        "local_code": "溪口鄉",
+                        "postal_code_pattern": "623"
+                    },
+                    {
+                        "code": "Yizhu Township",
+                        "local_code": "義竹鄉",
+                        "postal_code_pattern": "624"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Changhua County",
+            "local_code": "彰化縣",
+            "iso_code": "TW-CHA",
+            "postal_code_pattern": "5[0123]",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Ershui Township",
+                        "local_code": "二水鄉",
+                        "postal_code_pattern": "530"
+                    },
+                    {
+                        "code": "Erlin Township",
+                        "local_code": "二林鎮",
+                        "postal_code_pattern": "526"
+                    },
+                    {
+                        "code": "Dacun Township",
+                        "local_code": "大村鄉",
+                        "postal_code_pattern": "515"
+                    },
+                    {
+                        "code": "Dacheng Township",
+                        "local_code": "大城鄉",
+                        "postal_code_pattern": "527"
+                    },
+                    {
+                        "code": "Beidou Township",
+                        "local_code": "北斗鎮",
+                        "postal_code_pattern": "521"
+                    },
+                    {
+                        "code": "Yongjing Township",
+                        "local_code": "永靖鄉",
+                        "postal_code_pattern": "512"
+                    },
+                    {
+                        "code": "Tianzhong Township",
+                        "local_code": "田中鎮",
+                        "postal_code_pattern": "520"
+                    },
+                    {
+                        "code": "Tianwei Township",
+                        "local_code": "田尾鄉",
+                        "postal_code_pattern": "522"
+                    },
+                    {
+                        "code": "Zhutang Township",
+                        "local_code": "竹塘鄉",
+                        "postal_code_pattern": "525"
+                    },
+                    {
+                        "code": "Shengang Township",
+                        "local_code": "伸港鄉",
+                        "postal_code_pattern": "509"
+                    },
+                    {
+                        "code": "Xiushui Township",
+                        "local_code": "秀水鄉",
+                        "postal_code_pattern": "504"
+                    },
+                    {
+                        "code": "Hemei Township",
+                        "local_code": "和美鎮",
+                        "postal_code_pattern": "508"
+                    },
+                    {
+                        "code": "Shetou Township",
+                        "local_code": "社頭鄉",
+                        "postal_code_pattern": "511"
+                    },
+                    {
+                        "code": "Fenyuan Township",
+                        "local_code": "芬園鄉",
+                        "postal_code_pattern": "502"
+                    },
+                    {
+                        "code": "Huatan Township",
+                        "local_code": "花壇鄉",
+                        "postal_code_pattern": "503"
+                    },
+                    {
+                        "code": "Fangyuan Township",
+                        "local_code": "芳苑鄉",
+                        "postal_code_pattern": "528"
+                    },
+                    {
+                        "code": "Yuanlin City",
+                        "local_code": "員林市",
+                        "postal_code_pattern": "510"
+                    },
+                    {
+                        "code": "Puxin Township",
+                        "local_code": "埔心鄉",
+                        "postal_code_pattern": "513"
+                    },
+                    {
+                        "code": "Puyan Township",
+                        "local_code": "埔鹽鄉",
+                        "postal_code_pattern": "516"
+                    },
+                    {
+                        "code": "Pitou Township",
+                        "local_code": "埤頭鄉",
+                        "postal_code_pattern": "523"
+                    },
+                    {
+                        "code": "Lukang Township",
+                        "local_code": "鹿港鎮",
+                        "postal_code_pattern": "505"
+                    },
+                    {
+                        "code": "Xizhou Township",
+                        "local_code": "溪州鄉",
+                        "postal_code_pattern": "524"
+                    },
+                    {
+                        "code": "Xihu Township",
+                        "local_code": "溪湖鎮",
+                        "postal_code_pattern": "514"
+                    },
+                    {
+                        "code": "Changhua City",
+                        "local_code": "彰化市",
+                        "postal_code_pattern": "500"
+                    },
+                    {
+                        "code": "Fuxing Township",
+                        "local_code": "福興鄉",
+                        "postal_code_pattern": "506"
+                    },
+                    {
+                        "code": "Xianxi Township",
+                        "local_code": "線西鄉",
+                        "postal_code_pattern": "507"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Penghu County",
+            "local_code": "澎湖縣",
+            "iso_code": "TW-PEN",
+            "postal_code_pattern": "88",
+            "children": {
+                "locale": "zh-Hant",
+                "subdivisions": [
+                    {
+                        "code": "Qimei Township",
+                        "local_code": "七美鄉",
+                        "postal_code_pattern": "883"
+                    },
+                    {
+                        "code": "Baisha Township",
+                        "local_code": "白沙鄉",
+                        "postal_code_pattern": "884"
+                    },
+                    {
+                        "code": "Xiyu Township",
+                        "local_code": "西嶼鄉",
+                        "postal_code_pattern": "881"
+                    },
+                    {
+                        "code": "Magong City",
+                        "local_code": "馬公市",
+                        "postal_code_pattern": "880"
+                    },
+                    {
+                        "code": "Wang'an Township",
+                        "local_code": "望安鄉",
+                        "postal_code_pattern": "882"
+                    },
+                    {
+                        "code": "Huxi Township",
+                        "local_code": "湖西鄉",
+                        "postal_code_pattern": "885"
+                    }
+                ]
+            }
+        }
+    ]
+}

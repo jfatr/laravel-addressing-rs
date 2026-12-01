@@ -1,0 +1,36 @@
+{
+    "subdivisions": [
+        {
+            "code": "Boa Vista",
+            "iso_code": "CV-BV"
+        },
+        {
+            "code": "Brava",
+            "iso_code": "CV-BR"
+        },
+        {
+            "code": "Fogo"
+        },
+        {
+            "code": "Maio",
+            "iso_code": "CV-MA"
+        },
+        {
+            "code": "Sal",
+            "iso_code": "CV-SL"
+        },
+        {
+            "code": "Santiago"
+        },
+        {
+            "code": "Santo Antão"
+        },
+        {
+            "code": "São Nicolau"
+        },
+        {
+            "code": "São Vicente",
+            "iso_code": "CV-SV"
+        }
+    ]
+}

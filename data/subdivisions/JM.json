@@ -1,0 +1,60 @@
+{
+    "subdivisions": [
+        {
+            "code": "Clarendon",
+            "iso_code": "JM-13"
+        },
+        {
+            "code": "Hanover",
+            "iso_code": "JM-09"
+        },
+        {
+            "code": "Kingston",
+            "iso_code": "JM-01"
+        },
+        {
+            "code": "Manchester",
+            "iso_code": "JM-12"
+        },
+        {
+            "code": "Portland",
+            "iso_code": "JM-04"
+        },
+        {
+            "code": "St. Andrew",
+            "iso_code": "JM-02"
+        },
+        {
+            "code": "St. Ann",
+            "iso_code": "JM-06"
+        },
+        {
+            "code": "St. Catherine",
+            "iso_code": "JM-14"
+        },
+        {
+            "code": "St. Elizabeth",
+            "iso_code": "JM-11"
+        },
+        {
+            "code": "St. James",
+            "iso_code": "JM-08"
+        },
+        {
+            "code": "St. Mary",
+            "iso_code": "JM-05"
+        },
+        {
+            "code": "St. Thomas",
+            "iso_code": "JM-03"
+        },
+        {
+            "code": "Trelawny",
+            "iso_code": "JM-07"
+        },
+        {
+            "code": "Westmoreland",
+            "iso_code": "JM-10"
+        }
+    ]
+}

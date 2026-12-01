@@ -1,0 +1,160 @@
+{
+    "locale": "fa",
+    "subdivisions": [
+        {
+            "code": "East Azerbaijan Province",
+            "local_code": "استان آذربایجان شرقی",
+            "iso_code": "IR-03"
+        },
+        {
+            "code": "West Azerbaijan Province",
+            "local_code": "استان آذربایجان غربی",
+            "iso_code": "IR-04"
+        },
+        {
+            "code": "Ardabil Province",
+            "local_code": "استان اردبیل",
+            "iso_code": "IR-24"
+        },
+        {
+            "code": "Isfahan Province",
+            "local_code": "استان اصفهان",
+            "iso_code": "IR-10"
+        },
+        {
+            "code": "Alborz Province",
+            "local_code": "استان البرز",
+            "iso_code": "IR-30"
+        },
+        {
+            "code": "Ilam Province",
+            "local_code": "استان ایلام",
+            "iso_code": "IR-16"
+        },
+        {
+            "code": "Bushehr Province",
+            "local_code": "استان بوشهر",
+            "iso_code": "IR-18"
+        },
+        {
+            "code": "Tehran Province",
+            "local_code": "استان تهران",
+            "iso_code": "IR-23"
+        },
+        {
+            "code": "Chaharmahal and Bakhtiari Province",
+            "local_code": "استان چهارمحال و بختیاری",
+            "iso_code": "IR-14"
+        },
+        {
+            "code": "South Khorasan Province",
+            "local_code": "استان خراسان جنوبی",
+            "iso_code": "IR-29"
+        },
+        {
+            "code": "Razavi Khorasan Province",
+            "local_code": "استان خراسان رضوی",
+            "iso_code": "IR-09"
+        },
+        {
+            "code": "North Khorasan Province",
+            "local_code": "استان خراسان شمالی",
+            "iso_code": "IR-28"
+        },
+        {
+            "code": "Khuzestan Province",
+            "local_code": "استان خوزستان",
+            "iso_code": "IR-06"
+        },
+        {
+            "code": "Zanjan Province",
+            "local_code": "استان زنجان",
+            "iso_code": "IR-19"
+        },
+        {
+            "code": "Semnan Province",
+            "local_code": "استان سمنان",
+            "iso_code": "IR-20"
+        },
+        {
+            "code": "Sistan and Baluchestan Province",
+            "local_code": "استان سیستان و بلوچستان",
+            "iso_code": "IR-11"
+        },
+        {
+            "code": "Fars Province",
+            "local_code": "استان فارس",
+            "iso_code": "IR-07"
+        },
+        {
+            "code": "Qazvin Province",
+            "local_code": "استان قزوین",
+            "iso_code": "IR-26"
+        },
+        {
+            "code": "Qom Province",
+            "local_code": "استان قم",
+            "iso_code": "IR-25"
+        },
+        {
+            "code": "Kurdistan Province",
+            "local_code": "استان کردستان",
+            "iso_code": "IR-12"
+        },
+        {
+            "code": "Kerman Province",
+            "local_code": "استان کرمان",
+            "iso_code": "IR-08"
+        },
+        {
+            "code": "Kermanshah Province",
+            "local_code": "استان کرمانشاه",
+            "iso_code": "IR-05"
+        },
+        {
+            "code": "Kohgiluyeh and Boyer-Ahmad Province",
+            "local_code": "استان کهگیلویه و بویراحمد",
+            "iso_code": "IR-17"
+        },
+        {
+            "code": "Golestan Province",
+            "local_code": "استان گلستان",
+            "iso_code": "IR-27"
+        },
+        {
+            "code": "Gilan Province",
+            "local_code": "استان گیلان",
+            "iso_code": "IR-01"
+        },
+        {
+            "code": "Lorestan Province",
+            "local_code": "استان لرستان",
+            "iso_code": "IR-15"
+        },
+        {
+            "code": "Mazandaran Province",
+            "local_code": "استان مازندران",
+            "iso_code": "IR-02"
+        },
+        {
+            "code": "Markazi Province",
+            "local_code": "استان مرکزی",
+            "iso_code": "IR-00"
+        },
+        {
+            "code": "Hormozgan Province",
+            "local_code": "استان هرمزگان",
+            "iso_code": "IR-22"
+        },
+        {
+            "code": "Hamadan Province",
+            "local_code": "استان همدان",
+            "iso_code": "IR-13"
+        },
+        {
+            "code": "Yazd Province",
+            "local_code": "استان یزد",
+            "iso_code": "IR-21"
+        }
+    ]
+}

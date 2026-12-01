@@ -1,0 +1,196 @@
+{
+    "subdivisions": [
+        {
+            "code": "Ags.",
+            "name": "Aguascalientes",
+            "iso_code": "MX-AGU",
+            "postal_code_pattern": "20"
+        },
+        {
+            "code": "B.C.",
+            "name": "Baja California",
+            "iso_code": "MX-BCN",
+            "postal_code_pattern": "2[12]"
+        },
+        {
+            "code": "B.C.S.",
+            "name": "Baja California Sur",
+            "iso_code": "MX-BCS",
+            "postal_code_pattern": "23"
+        },
+        {
+            "code": "Camp.",
+            "name": "Campeche",
+            "iso_code": "MX-CAM",
+            "postal_code_pattern": "24"
+        },
+        {
+            "code": "Chis.",
+            "name": "Chiapas",
+            "iso_code": "MX-CHP",
+            "postal_code_pattern": "29|30"
+        },
+        {
+            "code": "Chih.",
+            "name": "Chihuahua",
+            "iso_code": "MX-CHH",
+            "postal_code_pattern": "3[1-3]"
+        },
+        {
+            "code": "CDMX",
+            "name": "Ciudad de México",
+            "iso_code": "MX-CMX",
+            "postal_code_pattern": "0|1[0-6]"
+        },
+        {
+            "code": "Coah.",
+            "name": "Coahuila de Zaragoza",
+            "iso_code": "MX-COA",
+            "postal_code_pattern": "2[5-7]"
+        },
+        {
+            "code": "Col.",
+            "name": "Colima",
+            "iso_code": "MX-COL",
+            "postal_code_pattern": "28"
+        },
+        {
+            "code": "Dgo.",
+            "name": "Durango",
+            "iso_code": "MX-DUR",
+            "postal_code_pattern": "3[45]"
+        },
+        {
+            "code": "Méx.",
+            "name": "Estado de México",
+            "iso_code": "MX-MEX",
+            "postal_code_pattern": "5[0-7]"
+        },
+        {
+            "code": "Gto.",
+            "name": "Guanajuato",
+            "iso_code": "MX-GUA",
+            "postal_code_pattern": "3[6-8]"
+        },
+        {
+            "code": "Gro.",
+            "name": "Guerrero",
+            "iso_code": "MX-GRO",
+            "postal_code_pattern": "39|4[01]"
+        },
+        {
+            "code": "Hgo.",
+            "name": "Hidalgo",
+            "iso_code": "MX-HID",
+            "postal_code_pattern": "4[23]"
+        },
+        {
+            "code": "Jal.",
+            "name": "Jalisco",
+            "iso_code": "MX-JAL",
+            "postal_code_pattern": "4[4-9]"
+        },
+        {
+            "code": "Mich.",
+            "name": "Michoacán",
+            "iso_code": "MX-MIC",
+            "postal_code_pattern": "5[89]|6[01]"
+        },
+        {
+            "code": "Mor.",
+            "name": "Morelos",
+            "iso_code": "MX-MOR",
+            "postal_code_pattern": "62"
+        },
+        {
+            "code": "Nay.",
+            "name": "Nayarit",
+            "iso_code": "MX-NAY",
+            "postal_code_pattern": "63"
+        },
+        {
+            "code": "N.L.",
+            "name": "Nuevo León",
+            "iso_code": "MX-NLE",
+            "postal_code_pattern": "6[4-7]"
+        },
+        {
+            "code": "Oax.",
+            "name": "Oaxaca",
+            "iso_code": "MX-OAX",
+            "postal_code_pattern": "6[89]|7[01]"
+        },
+        {
+            "code": "Pue.",
+            "name": "Puebla",
+            "iso_code": "MX-PUE",
+            "postal_code_pattern": "7[2-5]"
+        },
+        {
+            "code": "Qro.",
+            "name": "Querétaro",
+            "iso_code": "MX-QUE",
+            "postal_code_pattern": "76"
+        },
+        {
+            "code": "Q.R.",
+            "name": "Quintana Roo",
+            "iso_code": "MX-ROO",
+            "postal_code_pattern": "77"
+        },
+        {
+            "code": "S.L.P.",
+            "name": "San Luis Potosí",
+            "iso_code": "MX-SLP",
+            "postal_code_pattern": "7[89]"
+        },
+        {
+            "code": "Sin.",
+            "name": "Sinaloa",
+            "iso_code": "MX-SIN",
+            "postal_code_pattern": "8[0-2]"
+        },
+        {
+            "code": "Son.",
+            "name": "Sonora",
+            "iso_code": "MX-SON",
+            "postal_code_pattern": "8[3-5]"
+        },
+        {
+            "code": "Tab.",
+            "name": "Tabasco",
+            "iso_code": "MX-TAB",
+            "postal_code_pattern": "86"
+        },
+        {
+            "code": "Tamps.",
+            "name": "Tamaulipas",
+            "iso_code": "MX-TAM",
+            "postal_code_pattern": "8[7-9]"
+        },
+        {
+            "code": "Tlax.",
+            "name": "Tlaxcala",
+            "iso_code": "MX-TLA",
+            "postal_code_pattern": "90"
+        },
+        {
+            "code": "Ver.",
+            "name": "Veracruz",
+            "iso_code": "MX-VER",
+            "postal_code_pattern": "9[1-6]"
+        },
+        {
+            "code": "Yuc.",
+            "name": "Yucatán",
+            "iso_code": "MX-YUC",
+            "postal_code_pattern": "97"
+        },
+        {
+            "code": "Zac.",
+            "name": "Zacatecas",
+            "iso_code": "MX-ZAC",
+            "postal_code_pattern": "9[89]"
+        }
+    ]
+}

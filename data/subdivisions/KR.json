@@ -1,0 +1,1664 @@
+{
+    "locale": "ko",
+    "subdivisions": [
+        {
+            "code": "Gangwon-do",
+            "local_code": "강원도",
+            "local_name": "강원",
+            "iso_code": "KR-42",
+            "postal_code_pattern": "2[456]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Gangneung-si",
+                        "local_code": "강릉시",
+                        "postal_code_pattern": "25[4-6]"
+                    },
+                    {
+                        "code": "Goseong-gun",
+                        "local_code": "고성군",
+                        "postal_code_pattern": "247"
+                    },
+                    {
+                        "code": "Donghae-si",
+                        "local_code": "동해시",
+                        "postal_code_pattern": "25[78]"
+                    },
+                    {
+                        "code": "Samcheok-si",
+                        "local_code": "삼척시",
+                        "postal_code_pattern": "259"
+                    },
+                    {
+                        "code": "Sokcho-si",
+                        "local_code": "속초시",
+                        "postal_code_pattern": "24[89]"
+                    },
+                    {
+                        "code": "Yanggu-gun",
+                        "local_code": "양구군",
+                        "postal_code_pattern": "245"
+                    },
+                    {
+                        "code": "Yangyang-gun",
+                        "local_code": "양양군",
+                        "postal_code_pattern": "250"
+                    },
+                    {
+                        "code": "Yeongwol-gun",
+                        "local_code": "영월군",
+                        "postal_code_pattern": "262"
+                    },
+                    {
+                        "code": "Wonju-si",
+                        "local_code": "원주시",
+                        "postal_code_pattern": "26[3-5]"
+                    },
+                    {
+                        "code": "Inje-gun",
+                        "local_code": "인제군",
+                        "postal_code_pattern": "246"
+                    },
+                    {
+                        "code": "Jeongseon-gun",
+                        "local_code": "정선군",
+                        "postal_code_pattern": "261"
+                    },
+                    {
+                        "code": "Cheorwon-gun",
+                        "local_code": "철원군",
+                        "postal_code_pattern": "240"
+                    },
+                    {
+                        "code": "Chuncheon-si",
+                        "local_code": "춘천시",
+                        "postal_code_pattern": "24[2-4]"
+                    },
+                    {
+                        "code": "Taebaek-si",
+                        "local_code": "태백시",
+                        "postal_code_pattern": "260"
+                    },
+                    {
+                        "code": "Pyeongchang-gun",
+                        "local_code": "평창군",
+                        "postal_code_pattern": "253"
+                    },
+                    {
+                        "code": "Hongcheon-gun",
+                        "local_code": "홍천군",
+                        "postal_code_pattern": "251"
+                    },
+                    {
+                        "code": "Hwacheon-gun",
+                        "local_code": "화천군",
+                        "postal_code_pattern": "241"
+                    },
+                    {
+                        "code": "Hoengseong-gun",
+                        "local_code": "횡성군",
+                        "postal_code_pattern": "252"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Gyeonggi-do",
+            "local_code": "경기도",
+            "local_name": "경기",
+            "iso_code": "KR-41",
+            "postal_code_pattern": "1[0-8]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Gapyeong-gun",
+                        "local_code": "가평군",
+                        "postal_code_pattern": "124"
+                    },
+                    {
+                        "code": "Goyang-si",
+                        "local_code": "고양시",
+                        "postal_code_pattern": "10[2-5]",
+                        "children": {
+                            "locale": "ko",
+                            "subdivisions": [
+                                {
+                                    "code": "Deogyang-gu",
+                                    "local_code": "덕양구",
+                                    "postal_code_pattern": "10[245]"
+                                },
+                                {
+                                    "code": "Ilsandong-gu",
+                                    "local_code": "일산동구",
+                                    "postal_code_pattern": "10[2-4]"
+                                },
+                                {
+                                    "code": "Ilsanseo-gu",
+                                    "local_code": "일산서구",
+                                    "postal_code_pattern": "10[2-4]"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "code": "Gwacheon-si",
+                        "local_code": "과천시",
+                        "postal_code_pattern": "138"
+                    },
+                    {
+                        "code": "Gwangmyeong-si",
+                        "local_code": "광명시",
+                        "postal_code_pattern": "14[23]"
+                    },
+                    {
+                        "code": "Gwangju-si",
+                        "local_code": "광주시",
+                        "postal_code_pattern": "12[78]"
+                    },
+                    {
+                        "code": "Guri-si",
+                        "local_code": "구리시",
+                        "postal_code_pattern": "119"
+                    },
+                    {
+                        "code": "Gunpo-si",
+                        "local_code": "군포시",
+                        "postal_code_pattern": "158"
+                    },
+                    {
+                        "code": "Gimpo-si",
+                        "local_code": "김포시",
+                        "postal_code_pattern": "10[01]"
+                    },
+                    {
+                        "code": "Namyangju-si",
+                        "local_code": "남양주시",
+                        "postal_code_pattern": "12[0-3]"
+                    },
+                    {
+                        "code": "Dongducheon-si",
+                        "local_code": "동두천시",
+                        "postal_code_pattern": "113"
+                    },
+                    {
+                        "code": "Bucheon-si",
+                        "local_code": "부천시",
+                        "postal_code_pattern": "14[4-7]",
+                        "children": {
+                            "locale": "ko",
+                            "subdivisions": [
+                                {
+                                    "code": "Sosa-gu",
+                                    "local_code": "소사구",
+                                    "postal_code_pattern": "14[67]"
+                                },
+                                {
+                                    "code": "Ojeong-gu",
+                                    "local_code": "오정구",
+                                    "postal_code_pattern": "14[45]"
+                                },
+                                {
+                                    "code": "Wonmi-gu",
+                                    "local_code": "원미구",
+                                    "postal_code_pattern": "14[456]"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "code": "Seongnam-si",
+                        "local_code": "성남시",
+                        "postal_code_pattern": "13[1-6]",
+                        "children": {
+                            "locale": "ko",
+                            "subdivisions": [
+                                {
+                                    "code": "Bundang-gu",
+                                    "local_code": "분당구",
+                                    "postal_code_pattern": "13[3-6]"
+                                },
+                                {
+                                    "code": "Sujeong-gu",
+                                    "local_code": "수정구",
+                                    "postal_code_pattern": "13[1-46]"
+                                },
+                                {
+                                    "code": "Jungwon-gu",
+                                    "local_code": "중원구",
+                                    "postal_code_pattern": "13[1-4]"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "code": "Suwon-si",
+                        "local_code": "수원시",
+                        "postal_code_pattern": "16[2-7]",
+                        "children": {
+                            "locale": "ko",
+                            "subdivisions": [
+                                {
+                                    "code": "Gwonseon-gu",
+                                    "local_code": "권선구",
+                                    "postal_code_pattern": "16[3-6]"
+                                },
+                                {
+                                    "code": "Yeongtong-gu",
+                                    "local_code": "영통구",
+                                    "postal_code_pattern": "16[245-7]"
+                                },
+                                {
+                                    "code": "Jangan-gu",
+                                    "local_code": "장안구",
+                                    "postal_code_pattern": "16[2-4]"
+                                },
+                                {
+                                    "code": "Paldal-gu",
+                                    "local_code": "팔달구",
+                                    "postal_code_pattern": "16[2-6]"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "code": "Siheung-si",
+                        "local_code": "시흥시",
+                        "postal_code_pattern": "1(?:49|5[01])"
+                    },
+                    {
+                        "code": "Ansan-si",
+                        "local_code": "안산시",
+                        "postal_code_pattern": "15[2-6]",
+                        "children": {
+                            "locale": "ko",
+                            "subdivisions": [
+                                {
+                                    "code": "Danwon-gu",
+                                    "local_code": "단원구",
+                                    "postal_code_pattern": "15[2-6]"
+                                },
+                                {
+                                    "code": "Sangnok-gu",
+                                    "local_code": "상록구",
+                                    "postal_code_pattern": "15[2-6]"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "code": "Anseong-si",
+                        "local_code": "안성시",
+                        "postal_code_pattern": "17[56]"
+                    },
+                    {
+                        "code": "Anyang-si",
+                        "local_code": "안양시",
+                        "postal_code_pattern": "1(?:39|4[01])",
+                        "children": {
+                            "locale": "ko",
+                            "subdivisions": [
+                                {
+                                    "code": "Dongan-gu",
+                                    "local_code": "동안구",
+                                    "postal_code_pattern": "1(?:39|4[01])"
+                                },
+                                {
+                                    "code": "Manan-gu",
+                                    "local_code": "만안구",
+                                    "postal_code_pattern": "1(?:39|40)"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "code": "Yangju-si",
+                        "local_code": "양주시",
+                        "postal_code_pattern": "11[45]"
+                    },
+                    {
+                        "code": "Yangpyeong-gun",
+                        "local_code": "양평군",
+                        "postal_code_pattern": "125"
+                    },
+                    {
+                        "code": "Yeoju-si",
+                        "local_code": "여주시",
+                        "postal_code_pattern": "126"
+                    },
+                    {
+                        "code": "Yeoncheon-gun",
+                        "local_code": "연천군",
+                        "postal_code_pattern": "110"
+                    },
+                    {
+                        "code": "Osan-si",
+                        "local_code": "오산시",
+                        "postal_code_pattern": "181"
+                    },
+                    {
+                        "code": "Yongin-si",
+                        "local_code": "용인시",
+                        "postal_code_pattern": "1(?:6[89]|7[01])",
+                        "children": {
+                            "locale": "ko",
+                            "subdivisions": [
+                                {
+                                    "code": "Giheung-gu",
+                                    "local_code": "기흥구",
+                                    "postal_code_pattern": "1(?:6[89]|7[01])"
+                                },
+                                {
+                                    "code": "Suji-gu",
+                                    "local_code": "수지구",
+                                    "postal_code_pattern": "16[89]"
+                                },
+                                {
+                                    "code": "Cheoin-gu",
+                                    "local_code": "처인구",
+                                    "postal_code_pattern": "1(?:6[89]|7[01])"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "code": "Uiwang-si",
+                        "local_code": "의왕시",
+                        "postal_code_pattern": "16[01]"
+                    },
+                    {
+                        "code": "Uijeongbu-si",
+                        "local_code": "의정부시",
+                        "postal_code_pattern": "11[6-8]"
+                    },
+                    {
+                        "code": "Icheon-si",
+                        "local_code": "이천시",
+                        "postal_code_pattern": "17[34]"
+                    },
+                    {
+                        "code": "Paju-si",
+                        "local_code": "파주시",
+                        "postal_code_pattern": "10[89]"
+                    },
+                    {
+                        "code": "Pyeongtaek-si",
+                        "local_code": "평택시",
+                        "postal_code_pattern": "1(?:7[7-9]|80)"
+                    },
+                    {
+                        "code": "Pocheon-si",
+                        "local_code": "포천시",
+                        "postal_code_pattern": "111"
+                    },
+                    {
+                        "code": "Hanam-si",
+                        "local_code": "하남시",
+                        "postal_code_pattern": "1(?:29|30)"
+                    },
+                    {
+                        "code": "Hwaseong-si",
+                        "local_code": "화성시",
+                        "postal_code_pattern": "18[2-6]"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Gyeongsangnam-do",
+            "local_code": "경상남도",
+            "local_name": "경남",
+            "iso_code": "KR-48",
+            "postal_code_pattern": "5[0-3]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Geoje-si",
+                        "local_code": "거제시",
+                        "postal_code_pattern": "53[23]"
+                    },
+                    {
+                        "code": "Geochang-gun",
+                        "local_code": "거창군",
+                        "postal_code_pattern": "501"
+                    },
+                    {
+                        "code": "Goseong-gun",
+                        "local_code": "고성군",
+                        "postal_code_pattern": "529"
+                    },
+                    {
+                        "code": "Gimhae-si",
+                        "local_code": "김해시",
+                        "postal_code_pattern": "5(?:0[89]|10)"
+                    },
+                    {
+                        "code": "Namhae-gun",
+                        "local_code": "남해군",
+                        "postal_code_pattern": "524"
+                    },
+                    {
+                        "code": "Miryang-si",
+                        "local_code": "밀양시",
+                        "postal_code_pattern": "504"
+                    },
+                    {
+                        "code": "Sacheon-si",
+                        "local_code": "사천시",
+                        "postal_code_pattern": "525"
+                    },
+                    {
+                        "code": "Sancheong-gun",
+                        "local_code": "산청군",
+                        "postal_code_pattern": "522"
+                    },
+                    {
+                        "code": "Yangsan-si",
+                        "local_code": "양산시",
+                        "postal_code_pattern": "50[56]"
+                    },
+                    {
+                        "code": "Uiryeong-gun",
+                        "local_code": "의령군",
+                        "postal_code_pattern": "521"
+                    },
+                    {
+                        "code": "Jinju-si",
+                        "local_code": "진주시",
+                        "postal_code_pattern": "52[6-8]"
+                    },
+                    {
+                        "code": "Changnyeong-gun",
+                        "local_code": "창녕군",
+                        "postal_code_pattern": "503"
+                    },
+                    {
+                        "code": "Changwon-si",
+                        "local_code": "창원시",
+                        "postal_code_pattern": "51[2-7]",
+                        "children": {
+                            "locale": "ko",
+                            "subdivisions": [
+                                {
+                                    "code": "Masanhappo-gu",
+                                    "local_code": "마산합포구",
+                                    "postal_code_pattern": "51[237]"
+                                },
+                                {
+                                    "code": "Masanhoewon-gu",
+                                    "local_code": "마산회원구",
+                                    "postal_code_pattern": "51[23]"
+                                },
+                                {
+                                    "code": "Seongsan-gu",
+                                    "local_code": "성산구",
+                                    "postal_code_pattern": "51[457]"
+                                },
+                                {
+                                    "code": "Uichang-gu",
+                                    "local_code": "의창구",
+                                    "postal_code_pattern": "51[1-4]"
+                                },
+                                {
+                                    "code": "Jinhae-gu",
+                                    "local_code": "진해구",
+                                    "postal_code_pattern": "51[5-7]"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "code": "Tongyeong-si",
+                        "local_code": "통영시",
+                        "postal_code_pattern": "53[01]"
+                    },
+                    {
+                        "code": "Hadong-gun",
+                        "local_code": "하동군",
+                        "postal_code_pattern": "523"
+                    },
+                    {
+                        "code": "Haman-gun",
+                        "local_code": "함안군",
+                        "postal_code_pattern": "520"
+                    },
+                    {
+                        "code": "Hamyang-gun",
+                        "local_code": "함양군",
+                        "postal_code_pattern": "500"
+                    },
+                    {
+                        "code": "Hapcheon-gun",
+                        "local_code": "합천군",
+                        "postal_code_pattern": "502"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Gyeongsangbuk-do",
+            "local_code": "경상북도",
+            "local_name": "경북",
+            "iso_code": "KR-47",
+            "postal_code_pattern": "(?:3[6-9]|40)\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Gyeongsan-si",
+                        "local_code": "경산시",
+                        "postal_code_pattern": "38[4-6]"
+                    },
+                    {
+                        "code": "Gyeongju-si",
+                        "local_code": "경주시",
+                        "postal_code_pattern": "38[0-2]"
+                    },
+                    {
+                        "code": "Goryeong-gun",
+                        "local_code": "고령군",
+                        "postal_code_pattern": "401"
+                    },
+                    {
+                        "code": "Gumi-si",
+                        "local_code": "구미시",
+                        "postal_code_pattern": "39[1-4]"
+                    },
+                    {
+                        "code": "Gunwi-gun",
+                        "local_code": "군위군",
+                        "postal_code_pattern": "390"
+                    },
+                    {
+                        "code": "Gimcheon-si",
+                        "local_code": "김천시",
+                        "postal_code_pattern": "39[56]"
+                    },
+                    {
+                        "code": "Mungyeong-si",
+                        "local_code": "문경시",
+                        "postal_code_pattern": "3(?:69|70)"
+                    },
+                    {
+                        "code": "Bonghwa-gun",
+                        "local_code": "봉화군",
+                        "postal_code_pattern": "362"
+                    },
+                    {
+                        "code": "Sangju-si",
+                        "local_code": "상주시",
+                        "postal_code_pattern": "37[12]"
+                    },
+                    {
+                        "code": "Seongju-gun",
+                        "local_code": "성주군",
+                        "postal_code_pattern": "400"
+                    },
+                    {
+                        "code": "Andong-si",
+                        "local_code": "안동시",
+                        "postal_code_pattern": "36[67]"
+                    },
+                    {
+                        "code": "Yeongdeok-gun",
+                        "local_code": "영덕군",
+                        "postal_code_pattern": "364"
+                    },
+                    {
+                        "code": "Yeongyang-gun",
+                        "local_code": "영양군",
+                        "postal_code_pattern": "365"
+                    },
+                    {
+                        "code": "Yeongju-si",
+                        "local_code": "영주시",
+                        "postal_code_pattern": "36[01]"
+                    },
+                    {
+                        "code": "Yeongcheon-si",
+                        "local_code": "영천시",
+                        "postal_code_pattern": "38[89]"
+                    },
+                    {
+                        "code": "Yecheon-gun",
+                        "local_code": "예천군",
+                        "postal_code_pattern": "368"
+                    },
+                    {
+                        "code": "Ulleung-gun",
+                        "local_code": "울릉군",
+                        "postal_code_pattern": "402"
+                    },
+                    {
+                        "code": "Uljin-gun",
+                        "local_code": "울진군",
+                        "postal_code_pattern": "363"
+                    },
+                    {
+                        "code": "Uiseong-gun",
+                        "local_code": "의성군",
+                        "postal_code_pattern": "373"
+                    },
+                    {
+                        "code": "Cheongdo-gun",
+                        "local_code": "청도군",
+                        "postal_code_pattern": "383"
+                    },
+                    {
+                        "code": "Cheongsong-gun",
+                        "local_code": "청송군",
+                        "postal_code_pattern": "374"
+                    },
+                    {
+                        "code": "Chilgok-gun",
+                        "local_code": "칠곡군",
+                        "postal_code_pattern": "39[89]"
+                    },
+                    {
+                        "code": "Pohang-si",
+                        "local_code": "포항시",
+                        "postal_code_pattern": "37[5-9]",
+                        "children": {
+                            "locale": "ko",
+                            "subdivisions": [
+                                {
+                                    "code": "Nam-gu",
+                                    "local_code": "남구",
+                                    "postal_code_pattern": "37[6-9]"
+                                },
+                                {
+                                    "code": "Buk-gu",
+                                    "local_code": "북구",
+                                    "postal_code_pattern": "37[5-79]"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Gwangju",
+            "local_code": "광주광역시",
+            "local_name": "광주",
+            "iso_code": "KR-29",
+            "postal_code_pattern": "6[12]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Gwangsan-gu",
+                        "local_code": "광산구",
+                        "postal_code_pattern": "62[2-4]"
+                    },
+                    {
+                        "code": "Nam-gu",
+                        "local_code": "남구",
+                        "postal_code_pattern": "61[67]"
+                    },
+                    {
+                        "code": "Dong-gu",
+                        "local_code": "동구",
+                        "postal_code_pattern": "61[45]"
+                    },
+                    {
+                        "code": "Buk-gu",
+                        "local_code": "북구",
+                        "postal_code_pattern": "61[0-2]"
+                    },
+                    {
+                        "code": "Seo-gu",
+                        "local_code": "서구",
+                        "postal_code_pattern": "6(?:19|20)"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Daegu",
+            "local_code": "대구광역시",
+            "local_name": "대구",
+            "iso_code": "KR-27",
+            "postal_code_pattern": "4[123]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Nam-gu",
+                        "local_code": "남구",
+                        "postal_code_pattern": "42[45]"
+                    },
+                    {
+                        "code": "Dalseo-gu",
+                        "local_code": "달서구",
+                        "postal_code_pattern": "42[678]"
+                    },
+                    {
+                        "code": "Dalseong-gun",
+                        "local_code": "달성군",
+                        "postal_code_pattern": "4(?:29|30)"
+                    },
+                    {
+                        "code": "Dong-gu",
+                        "local_code": "동구",
+                        "postal_code_pattern": "41[0-2]"
+                    },
+                    {
+                        "code": "Buk-gu",
+                        "local_code": "북구",
+                        "postal_code_pattern": "41[45]"
+                    },
+                    {
+                        "code": "Seo-gu",
+                        "local_code": "서구",
+                        "postal_code_pattern": "41[78]"
+                    },
+                    {
+                        "code": "Suseong-gu",
+                        "local_code": "수성구",
+                        "postal_code_pattern": "42[0-2]"
+                    },
+                    {
+                        "code": "Jung-gu",
+                        "local_code": "중구",
+                        "postal_code_pattern": "419"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Daejeon",
+            "local_code": "대전광역시",
+            "local_name": "대전",
+            "iso_code": "KR-30",
+            "postal_code_pattern": "3[45]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Daedeok-gu",
+                        "local_code": "대덕구",
+                        "postal_code_pattern": "34[34]"
+                    },
+                    {
+                        "code": "Dong-gu",
+                        "local_code": "동구",
+                        "postal_code_pattern": "34[5-7]"
+                    },
+                    {
+                        "code": "Seo-gu",
+                        "local_code": "서구",
+                        "postal_code_pattern": "35[2-4]"
+                    },
+                    {
+                        "code": "Yuseong-gu",
+                        "local_code": "유성구",
+                        "postal_code_pattern": "34[0-2]"
+                    },
+                    {
+                        "code": "Jung-gu",
+                        "local_code": "중구",
+                        "postal_code_pattern": "3(?:4[89]|50)"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Busan",
+            "local_code": "부산광역시",
+            "local_name": "부산",
+            "iso_code": "KR-26",
+            "postal_code_pattern": "4[6-9]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Gangseo-gu",
+                        "local_code": "강서구",
+                        "postal_code_pattern": "467"
+                    },
+                    {
+                        "code": "Geumjeong-gu",
+                        "local_code": "금정구",
+                        "postal_code_pattern": "46[23]"
+                    },
+                    {
+                        "code": "Gijang-gun",
+                        "local_code": "기장군",
+                        "postal_code_pattern": "460"
+                    },
+                    {
+                        "code": "Nam-gu",
+                        "local_code": "남구",
+                        "postal_code_pattern": "48[45]"
+                    },
+                    {
+                        "code": "Dong-gu",
+                        "local_code": "동구",
+                        "postal_code_pattern": "48[78]"
+                    },
+                    {
+                        "code": "Dongnae-gu",
+                        "local_code": "동래구",
+                        "postal_code_pattern": "47[789]"
+                    },
+                    {
+                        "code": "Busanjin-gu",
+                        "local_code": "부산진구",
+                        "postal_code_pattern": "47[123]"
+                    },
+                    {
+                        "code": "Buk-gu",
+                        "local_code": "북구",
+                        "postal_code_pattern": "46[56]"
+                    },
+                    {
+                        "code": "Sasang-gu",
+                        "local_code": "사상구",
+                        "postal_code_pattern": "4(?:69|70)"
+                    },
+                    {
+                        "code": "Saha-gu",
+                        "local_code": "사하구",
+                        "postal_code_pattern": "49[345]"
+                    },
+                    {
+                        "code": "Seo-gu",
+                        "local_code": "서구",
+                        "postal_code_pattern": "492"
+                    },
+                    {
+                        "code": "Suyeong-gu",
+                        "local_code": "수영구",
+                        "postal_code_pattern": "48[23]"
+                    },
+                    {
+                        "code": "Yeonje-gu",
+                        "local_code": "연제구",
+                        "postal_code_pattern": "47[56]"
+                    },
+                    {
+                        "code": "Yeongdo-gu",
+                        "local_code": "영도구",
+                        "postal_code_pattern": "49[01]"
+                    },
+                    {
+                        "code": "Jung-gu",
+                        "local_code": "중구",
+                        "postal_code_pattern": "489"
+                    },
+                    {
+                        "code": "Haeundae-gu",
+                        "local_code": "해운대구",
+                        "postal_code_pattern": "48[01]"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Seoul",
+            "local_code": "서울특별시",
+            "local_name": "서울",
+            "iso_code": "KR-11",
+            "postal_code_pattern": "0[1-8]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Gangnam-gu",
+                        "local_code": "강남구",
+                        "postal_code_pattern": "06[0-3]"
+                    },
+                    {
+                        "code": "Gangdong-gu",
+                        "local_code": "강동구",
+                        "postal_code_pattern": "05[2-4]"
+                    },
+                    {
+                        "code": "Gangbuk-gu",
+                        "local_code": "강북구",
+                        "postal_code_pattern": "01[0-2]"
+                    },
+                    {
+                        "code": "Gangseo-gu",
+                        "local_code": "강서구",
+                        "postal_code_pattern": "07[5-8]"
+                    },
+                    {
+                        "code": "Gwanak-gu",
+                        "local_code": "관악구",
+                        "postal_code_pattern": "08[78]"
+                    },
+                    {
+                        "code": "Gwangjin-gu",
+                        "local_code": "광진구",
+                        "postal_code_pattern": "0(?:49|5[01])"
+                    },
+                    {
+                        "code": "Guro-gu",
+                        "local_code": "구로구",
+                        "postal_code_pattern": "08[23]"
+                    },
+                    {
+                        "code": "Geumcheon-gu",
+                        "local_code": "금천구",
+                        "postal_code_pattern": "08[56]"
+                    },
+                    {
+                        "code": "Nowon-gu",
+                        "local_code": "노원구",
+                        "postal_code_pattern": "01[6-9]"
+                    },
+                    {
+                        "code": "Dobong-gu",
+                        "local_code": "도봉구",
+                        "postal_code_pattern": "01[34]"
+                    },
+                    {
+                        "code": "Dongdaemun-gu",
+                        "local_code": "동대문구",
+                        "postal_code_pattern": "02[4-6]"
+                    },
+                    {
+                        "code": "Dongjak-gu",
+                        "local_code": "동작구",
+                        "postal_code_pattern": "0(?:69|70)"
+                    },
+                    {
+                        "code": "Mapo-gu",
+                        "local_code": "마포구",
+                        "postal_code_pattern": "0(?:39|4[0-2])"
+                    },
+                    {
+                        "code": "Seodaemun-gu",
+                        "local_code": "서대문구",
+                        "postal_code_pattern": "03[67]"
+                    },
+                    {
+                        "code": "Seocho-gu",
+                        "local_code": "서초구",
+                        "postal_code_pattern": "06[5-8]"
+                    },
+                    {
+                        "code": "Seongdong-gu",
+                        "local_code": "성동구",
+                        "postal_code_pattern": "04[78]"
+                    },
+                    {
+                        "code": "Seongbuk-gu",
+                        "local_code": "성북구",
+                        "postal_code_pattern": "02[78]"
+                    },
+                    {
+                        "code": "Songpa-gu",
+                        "local_code": "송파구",
+                        "postal_code_pattern": "05[5-8]"
+                    },
+                    {
+                        "code": "Yangcheon-gu",
+                        "local_code": "양천구",
+                        "postal_code_pattern": "0(?:7[89]|8[01])"
+                    },
+                    {
+                        "code": "Yeongdeungpo-gu",
+                        "local_code": "영등포구",
+                        "postal_code_pattern": "07[2-4]"
+                    },
+                    {
+                        "code": "Yongsan-gu",
+                        "local_code": "용산구",
+                        "postal_code_pattern": "04[34]"
+                    },
+                    {
+                        "code": "Eunpyeong-gu",
+                        "local_code": "은평구",
+                        "postal_code_pattern": "03[3-5]"
+                    },
+                    {
+                        "code": "Jongno-gu",
+                        "local_code": "종로구",
+                        "postal_code_pattern": "03[01]"
+                    },
+                    {
+                        "code": "Jung-gu",
+                        "local_code": "중구",
+                        "postal_code_pattern": "04[56]|100"
+                    },
+                    {
+                        "code": "Jungnang-gu",
+                        "local_code": "중랑구",
+                        "postal_code_pattern": "02[0-2]"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Sejong",
+            "local_code": "세종특별자치시",
+            "local_name": "세종",
+            "iso_code": "KR-50",
+            "postal_code_pattern": "30[01]\\d",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Goun-dong",
+                        "local_code": "고운동"
+                    },
+                    {
+                        "code": "Geumnam-myeon",
+                        "local_code": "금남면"
+                    },
+                    {
+                        "code": "Dajeong-dong",
+                        "local_code": "다정동"
+                    },
+                    {
+                        "code": "Daepyeong-dong",
+                        "local_code": "대평동"
+                    },
+                    {
+                        "code": "Dodam-dong",
+                        "local_code": "도담동"
+                    },
+                    {
+                        "code": "Boram-dong",
+                        "local_code": "보람동"
+                    },
+                    {
+                        "code": "Bugang-myeon",
+                        "local_code": "부강면"
+                    },
+                    {
+                        "code": "Saerom-dong",
+                        "local_code": "새롬동"
+                    },
+                    {
+                        "code": "Sodam-dong",
+                        "local_code": "소담동"
+                    },
+                    {
+                        "code": "Sojeong-myeon",
+                        "local_code": "소정면"
+                    },
+                    {
+                        "code": "Areum-dong",
+                        "local_code": "아름동"
+                    },
+                    {
+                        "code": "Yeongi-myeon",
+                        "local_code": "연기면"
+                    },
+                    {
+                        "code": "Yeondong-myeon",
+                        "local_code": "연동면"
+                    },
+                    {
+                        "code": "Yeonseo-myeon",
+                        "local_code": "연서면"
+                    },
+                    {
+                        "code": "Janggun-myeon",
+                        "local_code": "장군면"
+                    },
+                    {
+                        "code": "Jeondong-myeon",
+                        "local_code": "전동면"
+                    },
+                    {
+                        "code": "Jeonui-myeon",
+                        "local_code": "전의면"
+                    },
+                    {
+                        "code": "Jochiwon-eup",
+                        "local_code": "조치원읍"
+                    },
+                    {
+                        "code": "Jongchon-dong",
+                        "local_code": "종촌동"
+                    },
+                    {
+                        "code": "Hansol-dong",
+                        "local_code": "한솔동"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Ulsan",
+            "local_code": "울산광역시",
+            "local_name": "울산",
+            "iso_code": "KR-31",
+            "postal_code_pattern": "4[45]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Nam-gu",
+                        "local_code": "남구",
+                        "postal_code_pattern": "44[67]"
+                    },
+                    {
+                        "code": "Dong-gu",
+                        "local_code": "동구",
+                        "postal_code_pattern": "44[01]"
+                    },
+                    {
+                        "code": "Buk-gu",
+                        "local_code": "북구",
+                        "postal_code_pattern": "442"
+                    },
+                    {
+                        "code": "Ulju-gun",
+                        "local_code": "울주군",
+                        "postal_code_pattern": "4(?:49|50)"
+                    },
+                    {
+                        "code": "Jung-gu",
+                        "local_code": "중구",
+                        "postal_code_pattern": "44[45]"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Incheon",
+            "local_code": "인천광역시",
+            "local_name": "인천",
+            "iso_code": "KR-28",
+            "postal_code_pattern": "2[1-3]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Ganghwa-gun",
+                        "local_code": "강화군",
+                        "postal_code_pattern": "230"
+                    },
+                    {
+                        "code": "Gyeyang-gu",
+                        "local_code": "계양구",
+                        "postal_code_pattern": "21[01]"
+                    },
+                    {
+                        "code": "Nam-gu",
+                        "local_code": "남구",
+                        "postal_code_pattern": "22[12]"
+                    },
+                    {
+                        "code": "Namdong-gu",
+                        "local_code": "남동구",
+                        "postal_code_pattern": "21[5-7]"
+                    },
+                    {
+                        "code": "Dong-gu",
+                        "local_code": "동구",
+                        "postal_code_pattern": "225"
+                    },
+                    {
+                        "code": "Bupyeong-gu",
+                        "local_code": "부평구",
+                        "postal_code_pattern": "21[34]"
+                    },
+                    {
+                        "code": "Seo-gu",
+                        "local_code": "서구",
+                        "postal_code_pattern": "22[6-8]"
+                    },
+                    {
+                        "code": "Yeonsu-gu",
+                        "local_code": "연수구",
+                        "postal_code_pattern": "2(?:19|20)"
+                    },
+                    {
+                        "code": "Ongjin-gun",
+                        "local_code": "옹진군",
+                        "postal_code_pattern": "231"
+                    },
+                    {
+                        "code": "Jung-gu",
+                        "local_code": "중구",
+                        "postal_code_pattern": "223"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Jeollanam-do",
+            "local_code": "전라남도",
+            "local_name": "전남",
+            "iso_code": "KR-46",
+            "postal_code_pattern": "5[7-9]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Gangjin-gun",
+                        "local_code": "강진군",
+                        "postal_code_pattern": "592"
+                    },
+                    {
+                        "code": "Goheung-gun",
+                        "local_code": "고흥군",
+                        "postal_code_pattern": "595"
+                    },
+                    {
+                        "code": "Gokseong-gun",
+                        "local_code": "곡성군",
+                        "postal_code_pattern": "575"
+                    },
+                    {
+                        "code": "Gwangyang-si",
+                        "local_code": "광양시",
+                        "postal_code_pattern": "57[78]"
+                    },
+                    {
+                        "code": "Gurye-gun",
+                        "local_code": "구례군",
+                        "postal_code_pattern": "576"
+                    },
+                    {
+                        "code": "Naju-si",
+                        "local_code": "나주시",
+                        "postal_code_pattern": "58[23]"
+                    },
+                    {
+                        "code": "Damyang-gun",
+                        "local_code": "담양군",
+                        "postal_code_pattern": "573"
+                    },
+                    {
+                        "code": "Mokpo-si",
+                        "local_code": "목포시",
+                        "postal_code_pattern": "58[67]"
+                    },
+                    {
+                        "code": "Muan-gun",
+                        "local_code": "무안군",
+                        "postal_code_pattern": "585"
+                    },
+                    {
+                        "code": "Boseong-gun",
+                        "local_code": "보성군",
+                        "postal_code_pattern": "594"
+                    },
+                    {
+                        "code": "Suncheon-si",
+                        "local_code": "순천시",
+                        "postal_code_pattern": "5(?:79|80)"
+                    },
+                    {
+                        "code": "Sinan-gun",
+                        "local_code": "신안군",
+                        "postal_code_pattern": "588"
+                    },
+                    {
+                        "code": "Yeosu-si",
+                        "local_code": "여수시",
+                        "postal_code_pattern": "59[67]"
+                    },
+                    {
+                        "code": "Yeonggwang-gun",
+                        "local_code": "영광군",
+                        "postal_code_pattern": "570"
+                    },
+                    {
+                        "code": "Yeongam-gun",
+                        "local_code": "영암군",
+                        "postal_code_pattern": "584"
+                    },
+                    {
+                        "code": "Wando-gun",
+                        "local_code": "완도군",
+                        "postal_code_pattern": "591"
+                    },
+                    {
+                        "code": "Jangseong-gun",
+                        "local_code": "장성군",
+                        "postal_code_pattern": "572"
+                    },
+                    {
+                        "code": "Jangheung-gun",
+                        "local_code": "장흥군",
+                        "postal_code_pattern": "593"
+                    },
+                    {
+                        "code": "Jindo-gun",
+                        "local_code": "진도군",
+                        "postal_code_pattern": "589"
+                    },
+                    {
+                        "code": "Hampyeong-gun",
+                        "local_code": "함평군",
+                        "postal_code_pattern": "571"
+                    },
+                    {
+                        "code": "Haenam-gun",
+                        "local_code": "해남군",
+                        "postal_code_pattern": "590"
+                    },
+                    {
+                        "code": "Hwasun-gun",
+                        "local_code": "화순군",
+                        "postal_code_pattern": "581"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Jeollabuk-do",
+            "local_code": "전라북도",
+            "local_name": "전북",
+            "iso_code": "KR-45",
+            "postal_code_pattern": "5[4-6]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Gochang-gun",
+                        "local_code": "고창군",
+                        "postal_code_pattern": "564"
+                    },
+                    {
+                        "code": "Gunsan-si",
+                        "local_code": "군산시",
+                        "postal_code_pattern": "54[01]"
+                    },
+                    {
+                        "code": "Gimje-si",
+                        "local_code": "김제시",
+                        "postal_code_pattern": "54[34]"
+                    },
+                    {
+                        "code": "Namwon-si",
+                        "local_code": "남원시",
+                        "postal_code_pattern": "55[78]"
+                    },
+                    {
+                        "code": "Muju-gun",
+                        "local_code": "무주군",
+                        "postal_code_pattern": "555"
+                    },
+                    {
+                        "code": "Buan-gun",
+                        "local_code": "부안군",
+                        "postal_code_pattern": "563"
+                    },
+                    {
+                        "code": "Sunchang-gun",
+                        "local_code": "순창군",
+                        "postal_code_pattern": "560"
+                    },
+                    {
+                        "code": "Wanju-gun",
+                        "local_code": "완주군",
+                        "postal_code_pattern": "553"
+                    },
+                    {
+                        "code": "Iksan-si",
+                        "local_code": "익산시",
+                        "postal_code_pattern": "54[56]"
+                    },
+                    {
+                        "code": "Imsil-gun",
+                        "local_code": "임실군",
+                        "postal_code_pattern": "559"
+                    },
+                    {
+                        "code": "Jangsu-gun",
+                        "local_code": "장수군",
+                        "postal_code_pattern": "556"
+                    },
+                    {
+                        "code": "Jeonju-si",
+                        "local_code": "전주시",
+                        "postal_code_pattern": "5(?:4[89]|5[01])",
+                        "children": {
+                            "locale": "ko",
+                            "subdivisions": [
+                                {
+                                    "code": "Deokjin-gu",
+                                    "local_code": "덕진구",
+                                    "postal_code_pattern": "5(?:4[89]|50)"
+                                },
+                                {
+                                    "code": "Wansan-gu",
+                                    "local_code": "완산구",
+                                    "postal_code_pattern": "5(?:4[89]|5[01])"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "code": "Jeongeup-si",
+                        "local_code": "정읍시",
+                        "postal_code_pattern": "56[12]"
+                    },
+                    {
+                        "code": "Jinan-gun",
+                        "local_code": "진안군",
+                        "postal_code_pattern": "554"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Jeju-do",
+            "local_code": "제주특별자치도",
+            "local_name": "제주",
+            "iso_code": "KR-49",
+            "postal_code_pattern": "63[0-356]\\d",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Seogwipo-si",
+                        "local_code": "서귀포시",
+                        "postal_code_pattern": "63[56]"
+                    },
+                    {
+                        "code": "Jeju-si",
+                        "local_code": "제주시",
+                        "postal_code_pattern": "63[0-3]"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Chungcheongnam-do",
+            "local_code": "충청남도",
+            "local_name": "충남",
+            "iso_code": "KR-44",
+            "postal_code_pattern": "3[1-3]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Gyeryong-si",
+                        "local_code": "계룡시",
+                        "postal_code_pattern": "328"
+                    },
+                    {
+                        "code": "Gongju-si",
+                        "local_code": "공주시",
+                        "postal_code_pattern": "32[56]"
+                    },
+                    {
+                        "code": "Geumsan-gun",
+                        "local_code": "금산군",
+                        "postal_code_pattern": "327"
+                    },
+                    {
+                        "code": "Nonsan-si",
+                        "local_code": "논산시",
+                        "postal_code_pattern": "3(?:29|30)"
+                    },
+                    {
+                        "code": "Dangjin-si",
+                        "local_code": "당진시",
+                        "postal_code_pattern": "31[78]"
+                    },
+                    {
+                        "code": "Boryeong-si",
+                        "local_code": "보령시",
+                        "postal_code_pattern": "33[45]"
+                    },
+                    {
+                        "code": "Buyeo-gun",
+                        "local_code": "부여군",
+                        "postal_code_pattern": "33[12]"
+                    },
+                    {
+                        "code": "Seosan-si",
+                        "local_code": "서산시",
+                        "postal_code_pattern": "3(?:19|20)"
+                    },
+                    {
+                        "code": "Seocheon-gun",
+                        "local_code": "서천군",
+                        "postal_code_pattern": "336"
+                    },
+                    {
+                        "code": "Asan-si",
+                        "local_code": "아산시",
+                        "postal_code_pattern": "31[45]"
+                    },
+                    {
+                        "code": "Yesan-gun",
+                        "local_code": "예산군",
+                        "postal_code_pattern": "324"
+                    },
+                    {
+                        "code": "Cheonan-si",
+                        "local_code": "천안시",
+                        "postal_code_pattern": "31[0-2]",
+                        "children": {
+                            "locale": "ko",
+                            "subdivisions": [
+                                {
+                                    "code": "Dongnam-gu",
+                                    "local_code": "동남구",
+                                    "postal_code_pattern": "31[0-2]"
+                                },
+                                {
+                                    "code": "Seobuk-gu",
+                                    "local_code": "서북구",
+                                    "postal_code_pattern": "31[01]"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "code": "Cheongyang-gun",
+                        "local_code": "청양군",
+                        "postal_code_pattern": "333"
+                    },
+                    {
+                        "code": "Taean-gun",
+                        "local_code": "태안군",
+                        "postal_code_pattern": "321"
+                    },
+                    {
+                        "code": "Hongseong-gun",
+                        "local_code": "홍성군",
+                        "postal_code_pattern": "322"
+                    }
+                ]
+            }
+        },
+        {
+            "code": "Chungcheongbuk-do",
+            "local_code": "충청북도",
+            "local_name": "충북",
+            "iso_code": "KR-43",
+            "postal_code_pattern": "2[789]\\d{2}",
+            "children": {
+                "locale": "ko",
+                "subdivisions": [
+                    {
+                        "code": "Goesan-gun",
+                        "local_code": "괴산군",
+                        "postal_code_pattern": "280"
+                    },
+                    {
+                        "code": "Danyang-gun",
+                        "local_code": "단양군",
+                        "postal_code_pattern": "270"
+                    },
+                    {
+                        "code": "Boeun-gun",
+                        "local_code": "보은군",
+                        "postal_code_pattern": "289"
+                    },
+                    {
+                        "code": "Yeongdong-gun",
+                        "local_code": "영동군",
+                        "postal_code_pattern": "291"
+                    },
+                    {
+                        "code": "Okcheon-gun",
+                        "local_code": "옥천군",
+                        "postal_code_pattern": "290"
+                    },
+                    {
+                        "code": "Eumseong-gun",
+                        "local_code": "음성군",
+                        "postal_code_pattern": "27[67]"
+                    },
+                    {
+                        "code": "Jecheon-si",
+                        "local_code": "제천시",
+                        "postal_code_pattern": "27[12]"
+                    },
+                    {
+                        "code": "Jeungpyeong-gun",
+                        "local_code": "증평군",
+                        "postal_code_pattern": "279"
+                    },
+                    {
+                        "code": "Jincheon-gun",
+                        "local_code": "진천군",
+                        "postal_code_pattern": "278"
+                    },
+                    {
+                        "code": "Cheongju-si",
+                        "local_code": "청주시",
+                        "postal_code_pattern": "28[0-9]",
+                        "children": {
+                            "locale": "ko",
+                            "subdivisions": [
+                                {
+                                    "code": "Sangdang-gu",
+                                    "local_code": "상당구",
+                                    "postal_code_pattern": "28[1-3578]"
+                                },
+                                {
+                                    "code": "Seowon-gu",
+                                    "local_code": "서원구",
+                                    "postal_code_pattern": "28[1-35-8]"
+                                },
+                                {
+                                    "code": "Cheongwon-gu",
+                                    "local_code": "청원구",
+                                    "postal_code_pattern": "28[13-5]"
+                                },
+                                {
+                                    "code": "Heungdeok-gu",
+                                    "local_code": "흥덕구",
+                                    "postal_code_pattern": "28[1-6]"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "code": "Chungju-si",
+                        "local_code": "충주시",
+                        "postal_code_pattern": "27[3-5]"
+                    }
+                ]
+            }
+        }
+    ]
+}

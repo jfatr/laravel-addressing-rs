@@ -1,0 +1,78 @@
+{
+    "subdivisions": [
+        {
+            "code": "Abaco",
+            "name": "Abaco Islands"
+        },
+        {
+            "code": "Acklins",
+            "iso_code": "BS-AK"
+        },
+        {
+            "code": "Andros",
+            "name": "Andros Island"
+        },
+        {
+            "code": "Berry Islands",
+            "iso_code": "BS-BY"
+        },
+        {
+            "code": "Bimini",
+            "iso_code": "BS-BI"
+        },
+        {
+            "code": "Cat Island",
+            "iso_code": "BS-CI"
+        },
+        {
+            "code": "Crooked Island"
+        },
+        {
+            "code": "Eleuthera"
+        },
+        {
+            "code": "Exuma",
+            "name": "Exuma and Cays",
+            "iso_code": "BS-EX"
+        },
+        {
+            "code": "Grand Bahama"
+        },
+        {
+            "code": "Harbour Island",
+            "iso_code": "BS-HI"
+        },
+        {
+            "code": "Inagua",
+            "iso_code": "BS-IN"
+        },
+        {
+            "code": "Long Island",
+            "iso_code": "BS-LI"
+        },
+        {
+            "code": "Mayaguana",
+            "iso_code": "BS-MG"
+        },
+        {
+            "code": "N.P.",
+            "name": "New Providence"
+        },
+        {
+            "code": "Ragged Island",
+            "iso_code": "BS-RI"
+        },
+        {
+            "code": "Rum Cay",
+            "iso_code": "BS-RC"
+        },
+        {
+            "code": "San Salvador",
+            "iso_code": "BS-SS"
+        },
+        {
+            "code": "Spanish Wells",
+            "iso_code": "BS-SW"
+        }
+    ]
+}

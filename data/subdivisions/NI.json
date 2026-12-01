@@ -1,0 +1,89 @@
+{
+    "subdivisions": [
+        {
+            "code": "Boaco",
+            "iso_code": "NI-BO",
+            "postal_code_pattern": "5[12]"
+        },
+        {
+            "code": "Carazo",
+            "iso_code": "NI-CA",
+            "postal_code_pattern": "4[56]"
+        },
+        {
+            "code": "Chinandega",
+            "iso_code": "NI-CI",
+            "postal_code_pattern": "2[5-7]"
+        },
+        {
+            "code": "Chontales",
+            "iso_code": "NI-CO",
+            "postal_code_pattern": "5[56]"
+        },
+        {
+            "code": "Estelí",
+            "iso_code": "NI-ES",
+            "postal_code_pattern": "3[12]"
+        },
+        {
+            "code": "Granada",
+            "iso_code": "NI-GR",
+            "postal_code_pattern": "4[34]"
+        },
+        {
+            "code": "Jinotega",
+            "iso_code": "NI-JI",
+            "postal_code_pattern": "6[56]"
+        },
+        {
+            "code": "León",
+            "iso_code": "NI-LE",
+            "postal_code_pattern": "2[12]"
+        },
+        {
+            "code": "Madriz",
+            "iso_code": "NI-MD",
+            "postal_code_pattern": "3[45]"
+        },
+        {
+            "code": "Managua",
+            "iso_code": "NI-MN",
+            "postal_code_pattern": "1[0-6]"
+        },
+        {
+            "code": "Masaya",
+            "iso_code": "NI-MS",
+            "postal_code_pattern": "4[12]"
+        },
+        {
+            "code": "Matagalpa",
+            "iso_code": "NI-MT",
+            "postal_code_pattern": "6[1-3]"
+        },
+        {
+            "code": "Nueva Segovia",
+            "iso_code": "NI-NS",
+            "postal_code_pattern": "3[7-9]"
+        },
+        {
+            "code": "Región Autónoma de la Costa Caribe Norte",
+            "iso_code": "NI-AN",
+            "postal_code_pattern": "7[12]"
+        },
+        {
+            "code": "Región Autónoma de la Costa Caribe Sur",
+            "iso_code": "NI-AS",
+            "postal_code_pattern": "8[1-3]"
+        },
+        {
+            "code": "Río San Juan",
+            "iso_code": "NI-SJ",
+            "postal_code_pattern": "9[12]"
+        },
+        {
+            "code": "Rivas",
+            "iso_code": "NI-RI",
+            "postal_code_pattern": "4[78]"
+        }
+    ]
+}

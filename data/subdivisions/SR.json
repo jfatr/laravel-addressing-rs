@@ -1,0 +1,44 @@
+{
+    "subdivisions": [
+        {
+            "code": "Brokopondo",
+            "iso_code": "SR-BR"
+        },
+        {
+            "code": "Commewijne",
+            "iso_code": "SR-CM"
+        },
+        {
+            "code": "Coronie",
+            "iso_code": "SR-CR"
+        },
+        {
+            "code": "Marowijne",
+            "iso_code": "SR-MA"
+        },
+        {
+            "code": "Nickerie",
+            "iso_code": "SR-NI"
+        },
+        {
+            "code": "Para",
+            "iso_code": "SR-PR"
+        },
+        {
+            "code": "Paramaribo",
+            "iso_code": "SR-PM"
+        },
+        {
+            "code": "Saramacca",
+            "iso_code": "SR-SA"
+        },
+        {
+            "code": "Sipaliwini",
+            "iso_code": "SR-SI"
+        },
+        {
+            "code": "Wanica",
+            "iso_code": "SR-WA"
+        }
+    ]
+}
