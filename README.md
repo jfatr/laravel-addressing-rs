@@ -81,7 +81,7 @@ let address = Address::new("US")
     .with_family_name("Doe")
     .with_address_line1("1600 Amphitheatre Parkway")
     .with_locality("Mountain View")
-    .with_administrative_area("California")
+    .with_administrative_area("CA") // a predefined subdivision's exact code
     .with_postal_code("94043");
 assert_eq!(
     Formatter::new().html(false).format(&address),
@@ -185,11 +185,20 @@ GET /galahad/addressing/countries/US/administrative-areas
   an administrative area's `start` pattern to match its beginning, as commerceguys' own
   validator does. When the administrative area is known, the country's pattern still applies
   (PHP replaces it with the area's).
-- **Local names.** `find_administrative_area`, `rules::AdministrativeArea` and the whole-address
-  validator also match local codes and names (`東京都`, `서울특별시`).
+- **Local names.** `find_administrative_area` and `rules::AdministrativeArea` also match local
+  codes and names (`東京都`, `서울특별시`). The formatter and `AddressValidator` follow commerceguys:
+  a subdivision field must hold the exact code (`CA`, `Tokyo`).
+- **`AddressValidator` also requires a known country**, as commerceguys' `CountryConstraint`
+  together with `NotBlank` would: an empty or unknown `country_code` is `Violation::Country`.
+  commerceguys' `AddressFormatConstraint` alone skips an empty country and validates an unknown
+  one against the generic format.
 - **Rules skip blank values**, as every laravel-rust custom rule; add `required` where needed.
   (The PHP rules' own "blank but required by the format" branch is unreachable for the same
   reason in Laravel.)
+- **`Address` reads `null` as an empty field**, so a form's blank optional fields (which
+  laravel-rust's default `ConvertEmptyStringsToNull` sends as `null`) pass. RON reads an
+  `Address` back only with its `IMPLICIT_SOME` extension
+  (`ron::Options::default().with_default_extension(ron::extensions::Extensions::IMPLICIT_SOME)`).
 - Messages are in English; a rule's message can be replaced with `.message("…")`.
 - `Country::getTimezones()` isn't ported (it needs ICU).
 

@@ -1,10 +1,12 @@
 //! The validation rules, with the cases of the PHP package's validator tests.
 
 use laravel::validation::{Rule, Rules, Validate, ValidationError};
+use laravel_addressing::Address;
 use laravel_addressing::rules::{
     AdministrativeArea, AdministrativeAreaCode, AdministrativeAreaName, Country, CountryCode,
     CountryName, PostalCode, ValidAddress,
 };
+use serde::Deserialize;
 use serde_json::{Value, json};
 
 /// Validates `data` with `rule` on its `field`, returning the field's messages.
@@ -289,6 +291,48 @@ async fn whole_addresses() {
     );
 }
 
+#[tokio::test]
+async fn whole_addresses_read_fields_as_address_deserializes_them() {
+    let shipping = |extra: Value| {
+        let mut shipping = json!({
+            "country": "US",
+            "given_name": "Jane",
+            "family_name": "Doe",
+            "address_line1": "1600 Amphitheatre Parkway",
+            "locality": "Mountain View",
+            "administrative_area": "CA",
+            "postal_code": "94043",
+        });
+        for (name, value) in extra.as_object().unwrap() {
+            shipping[name] = value.clone();
+        }
+        shipping
+    };
+    let data = shipping(json!({"address_line2": null}));
+    let address: Address = serde_json::from_value(data.clone()).unwrap();
+    assert_eq!(address.address_line2, "");
+    assert!(passes("shipping", ValidAddress::new(), json!({"shipping": data})).await);
+
+    let rejected = [
+        json!({"organization": ["ACME"]}),
+        json!({"organization": true}),
+        json!({"postal_code": 94043}),
+        json!({"country_code": "US"}),
+    ];
+    for extra in rejected {
+        let data = shipping(extra.clone());
+        assert!(
+            serde_json::from_value::<Address>(data.clone()).is_err(),
+            "{extra}"
+        );
+        assert_eq!(
+            messages("shipping", ValidAddress::new(), json!({"shipping": data})).await,
+            ["The shipping field must be an address."],
+            "{extra}"
+        );
+    }
+}
+
 #[derive(serde::Deserialize, Validate)]
 #[allow(dead_code)]
 struct StoreAddress {
@@ -339,4 +383,78 @@ async fn rules_work_in_the_derive_and_in_nested_objects() {
         ["The billing.postal code field does not seem to be a valid postal code."]
     );
     assert!(errors.errors().contains_key("shipping"));
+}
+
+#[test]
+fn an_address_round_trips_through_a_binary_format() {
+    // bincode doesn't describe its data, so `Address` must read each field as the string it wrote.
+    let address = Address::new("US")
+        .with_given_name("Jane")
+        .with_family_name("Doe")
+        .with_address_line1("1600 Amphitheatre Parkway")
+        .with_locality("Mountain View")
+        .with_administrative_area("CA")
+        .with_postal_code("94043");
+    let config = bincode::config::standard();
+    let bytes = bincode::serde::encode_to_vec(&address, config).unwrap();
+    let (decoded, _): (Address, usize) = bincode::serde::decode_from_slice(&bytes, config).unwrap();
+    assert_eq!(decoded, address);
+}
+
+#[test]
+fn an_address_round_trips_through_ron_with_implicit_some() {
+    // `Address` reads fields as `Option`s in human-readable formats, so RON needs IMPLICIT_SOME.
+    let address = Address::new("JP")
+        .with_given_name("Taro")
+        .with_family_name("Yamada")
+        .with_address_line1("1-1 Chiyoda")
+        .with_locality("Chiyoda-ku")
+        .with_administrative_area("Tokyo")
+        .with_postal_code("100-8111");
+    let ron =
+        ron::Options::default().with_default_extension(ron::extensions::Extensions::IMPLICIT_SOME);
+    let text = ron.to_string(&address).unwrap();
+    assert_eq!(ron.from_str::<Address>(&text).unwrap(), address);
+    // An unquoted identifier isn't a string: an error, not an empty field.
+    assert!(
+        ron.from_str::<Address>(r#"(country_code: "JP", administrative_area: Tokyo)"#)
+            .is_err()
+    );
+}
+
+#[test]
+fn an_address_round_trips_through_xml() {
+    let address = Address::new("US")
+        .with_given_name("Jane")
+        .with_family_name("Doe")
+        .with_address_line1("1600 Amphitheatre Parkway")
+        .with_locality("Mountain View")
+        .with_administrative_area("CA")
+        .with_postal_code("94043");
+    let xml = quick_xml::se::to_string(&address).unwrap();
+    assert_eq!(quick_xml::de::from_str::<Address>(&xml).unwrap(), address);
+}
+
+#[test]
+fn an_address_reads_strings_and_bytes_handed_over_directly() {
+    use serde::de::IntoDeserializer;
+    use serde::de::value::{BytesDeserializer, Error, MapDeserializer};
+
+    let fields = [("country_code", "US"), ("postal_code", "94043")];
+    let address =
+        Address::deserialize(MapDeserializer::<_, Error>::new(fields.into_iter())).unwrap();
+    assert_eq!(
+        (address.country_code.as_str(), address.postal_code.as_str()),
+        ("US", "94043")
+    );
+
+    let bytes: BytesDeserializer<'_, Error> = b"US".as_slice().into_deserializer();
+    let fields = [("country_code", bytes)];
+    let address =
+        Address::deserialize(MapDeserializer::<_, Error>::new(fields.into_iter())).unwrap();
+    assert_eq!(address.country_code, "US");
+
+    let invalid: BytesDeserializer<'_, Error> = [0xff_u8].as_slice().into_deserializer();
+    let fields = [("country_code", invalid)];
+    assert!(Address::deserialize(MapDeserializer::<_, Error>::new(fields.into_iter())).is_err());
 }

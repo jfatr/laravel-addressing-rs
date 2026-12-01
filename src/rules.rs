@@ -304,22 +304,34 @@ impl ValidAddress {
     }
 }
 
+/// The address an input object holds, read by [`Address`]'s own `Deserialize`, so names,
+/// aliases and accepted value types are the same here and in a request body.
 fn address_of(value: &InputValue) -> Option<Address> {
     let InputValue::Object(_) = value else {
         return None;
     };
-    let read = |names: &[&str]| {
-        names
-            .iter()
-            .find_map(|name| text(value.get(name)))
-            .unwrap_or_default()
-    };
-    let mut address = Address::new(read(&["country_code", "countryCode", "country"]));
-    for field in AddressField::ALL {
-        address.set(field, read(&[field.snake_case(), field.as_str()]));
+    serde_json::from_value(to_json(value)).ok()
+}
+
+/// The input value as JSON. (laravel-rust's own conversion is crate-private.)
+fn to_json(value: &InputValue) -> serde_json::Value {
+    use serde_json::Value;
+    match value {
+        InputValue::Null => Value::Null,
+        InputValue::Bool(value) => Value::Bool(*value),
+        InputValue::Number(number) => Value::Number(number.clone()),
+        InputValue::String(text) => Value::String(text.clone()),
+        InputValue::Array(values) => Value::Array(values.iter().map(to_json).collect()),
+        InputValue::Object(object) => Value::Object(
+            object
+                .iter()
+                .map(|(name, value)| (name.clone(), to_json(value)))
+                .collect(),
+        ),
+        // A placeholder only `Address`'s `Deserialize` judges: under an unknown key it is ignored
+        // like any unknown key, and in an address field it is rejected, as a request body is.
+        InputValue::File(_) => Value::Object(serde_json::Map::new()),
     }
-    address.locale = read(&["locale"]);
-    Some(address)
 }
 
 impl ValidationRule for ValidAddress {

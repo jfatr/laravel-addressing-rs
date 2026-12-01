@@ -83,6 +83,14 @@ pub(crate) fn by_code(subdivisions: Vec<Subdivision>, code: &str) -> Option<Subd
     }
 }
 
+/// Finds the subdivision whose code is exactly `code`, as commerceguys'
+/// `SubdivisionRepository::get()`: the lookup its formatter and address validator use.
+pub(crate) fn by_exact_code(subdivisions: Vec<Subdivision>, code: &str) -> Option<Subdivision> {
+    subdivisions
+        .into_iter()
+        .find(|subdivision| subdivision.data.code == code)
+}
+
 /// Finds a subdivision by name, ignoring case.
 pub(crate) fn by_name(subdivisions: Vec<Subdivision>, name: &str) -> Option<Subdivision> {
     let name = name.to_lowercase();

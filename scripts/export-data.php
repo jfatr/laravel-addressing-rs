@@ -172,6 +172,12 @@ foreach ($subdivisionCountries as $code) {
 $rust .= "];\n";
 @mkdir("$root/src/data", 0777, true);
 file_put_contents("$root/src/data/embedded.rs", $rust);
+// Format it as `cargo fmt` would, so `scripts/check` passes on the generated file.
+passthru('rustfmt --edition 2024 ' . escapeshellarg("$root/src/data/embedded.rs"), $status);
+if ($status !== 0) {
+    fwrite(STDERR, "rustfmt failed on src/data/embedded.rs (status $status); is the Rust toolchain installed?\n");
+    exit(1);
+}
 
 fwrite(STDOUT, sprintf(
     "Exported %d countries, %d locales, %d subdivision trees.\n",

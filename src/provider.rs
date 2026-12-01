@@ -4,7 +4,7 @@ use crate::{Addressing, AddressingConfig};
 use laravel::config::{Config, Env};
 use laravel::container::Registrar;
 use laravel::foundation::ServiceProvider;
-use laravel::http::{Json, Request, StatusCode};
+use laravel::http::{Json, Query, StatusCode};
 use laravel::routing::{Params, Router};
 use laravel::str::Str;
 use serde::Serialize;
@@ -91,17 +91,15 @@ struct AdministrativeAreasResponse {
     options: Options,
 }
 
-fn query_locale(request: &Request) -> Option<String> {
-    let query = request.uri().query()?;
-    query.split('&').find_map(|pair| {
-        let (name, value) = pair.split_once('=')?;
-        (name == "locale" && !value.is_empty()).then(|| value.to_owned())
-    })
+/// The routes' query string: an optional `?locale=` (blank counts as missing).
+#[laravel::query]
+struct LocaleQuery {
+    locale: Option<String>,
 }
 
-async fn countries(request: Request) -> Json<CountriesResponse> {
+async fn countries(Query(query): Query<LocaleQuery>) -> Json<CountriesResponse> {
     let addressing = crate::addressing().await;
-    let countries = match query_locale(&request) {
+    let countries = match query.locale {
         Some(locale) => addressing.countries_in(&locale),
         None => addressing.countries(),
     };
@@ -118,10 +116,10 @@ async fn countries(request: Request) -> Json<CountriesResponse> {
 
 async fn administrative_areas(
     Params(country_code): Params<String>,
-    request: Request,
+    Query(query): Query<LocaleQuery>,
 ) -> laravel::Result<Json<AdministrativeAreasResponse>> {
     let addressing = crate::addressing().await;
-    let country = match query_locale(&request) {
+    let country = match query.locale {
         Some(locale) => addressing.country_in(&country_code, &locale),
         None => addressing.country(&country_code),
     }

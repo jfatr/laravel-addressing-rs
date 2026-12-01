@@ -228,11 +228,13 @@ pub(crate) fn name_locales() -> impl Iterator<Item = &'static str> {
     embedded::COUNTRY_NAMES.iter().map(|(locale, _)| *locale)
 }
 
-/// Compiles a postal code pattern once, case-insensitively, as `preg_match('/…/i')` does.
+/// Compiles a postal code pattern once, as `preg_match('/…/i')` does: case-insensitive and, as
+/// PCRE without the `u` flag, ASCII-only (`\d` is `[0-9]`, case folding is ASCII).
 pub(crate) fn compiled<'a>(cache: &'a OnceLock<Option<Regex>>, pattern: &str) -> Option<&'a Regex> {
     cache
         .get_or_init(|| {
             RegexBuilder::new(pattern)
+                .unicode(false)
                 .case_insensitive(true)
                 .build()
                 .ok()

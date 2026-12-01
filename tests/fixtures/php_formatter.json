@@ -3,6 +3,7 @@
         "text": "Jane Doe\nGoogle LLC\n1600 Amphitheatre Parkway\nMountain View, CA 94043\nUnited States",
         "text_es": "Jane Doe\nGoogle LLC\n1600 Amphitheatre Parkway\nMountain View, CA 94043\nEstados Unidos",
         "html": "<p translate=\"no\">\n<span class=\"given-name\">Jane</span> <span class=\"family-name\">Doe</span><br>\n<span class=\"organization\">Google LLC</span><br>\n<span class=\"address-line1\">1600 Amphitheatre Parkway</span><br>\n<span class=\"locality\">Mountain View</span>, <span class=\"administrative-area\">CA</span> <span class=\"postal-code\">94043</span><br>\n<span class=\"country\">United States</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"given-name\">Jane</span> <span class=\"family-name\">Doe</span><br>\n<span class=\"organization\">Google LLC</span><br>\n<span class=\"address-line1\">1600 Amphitheatre Parkway</span><br>\n<span class=\"locality\">Mountain View</span>, <span class=\"administrative-area\">CA</span> <span class=\"postal-code\">94043</span><br>\n<span class=\"country\">United States</span>\n</p>",
         "label_us": "Jane Doe\nGoogle LLC\n1600 Amphitheatre Parkway\nMOUNTAIN VIEW, CA 94043",
         "label_fr": "Jane Doe\nGoogle LLC\n1600 Amphitheatre Parkway\nMOUNTAIN VIEW, CA 94043\nÉTATS-UNIS - UNITED STATES"
     },
@@ -10,6 +11,7 @@
         "text": "John Smith\n111 Wellington Street\nOttawa ON K1A 0A9\nCanada",
         "text_es": "John Smith\n111 Wellington Street\nOttawa ON K1A 0A9\nCanadá",
         "html": "<p translate=\"no\">\n<span class=\"given-name\">John</span> <span class=\"family-name\">Smith</span><br>\n<span class=\"address-line1\">111 Wellington Street</span><br>\n<span class=\"locality\">Ottawa</span> <span class=\"administrative-area\">ON</span> <span class=\"postal-code\">K1A 0A9</span><br>\n<span class=\"country\">Canada</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"given-name\">John</span> <span class=\"family-name\">Smith</span><br>\n<span class=\"address-line1\">111 Wellington Street</span><br>\n<span class=\"locality\">Ottawa</span> <span class=\"administrative-area\">ON</span> <span class=\"postal-code\">K1A 0A9</span><br>\n<span class=\"country\">Canada</span>\n</p>",
         "label_us": "JOHN SMITH\n111 WELLINGTON STREET\nOTTAWA ON K1A 0A9\nCANADA",
         "label_fr": "JOHN SMITH\n111 WELLINGTON STREET\nOTTAWA ON K1A 0A9\nCANADA"
     },
@@ -17,6 +19,7 @@
         "text": "Prime Minister\n10 Downing Street\nLondon\nSW1A 2AA\nUnited Kingdom",
         "text_es": "Prime Minister\n10 Downing Street\nLondon\nSW1A 2AA\nReino Unido",
         "html": "<p translate=\"no\">\n<span class=\"given-name\">Prime</span> <span class=\"family-name\">Minister</span><br>\n<span class=\"address-line1\">10 Downing Street</span><br>\n<span class=\"locality\">London</span><br>\n<span class=\"postal-code\">SW1A 2AA</span><br>\n<span class=\"country\">United Kingdom</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"given-name\">Prime</span> <span class=\"family-name\">Minister</span><br>\n<span class=\"address-line1\">10 Downing Street</span><br>\n<span class=\"locality\">London</span><br>\n<span class=\"postal-code\">SW1A 2AA</span><br>\n<span class=\"country\">United Kingdom</span>\n</p>",
         "label_us": "Prime Minister\n10 Downing Street\nLONDON\nSW1A 2AA\nUNITED KINGDOM",
         "label_fr": "Prime Minister\n10 Downing Street\nLONDON\nSW1A 2AA\nROYAUME-UNI - UNITED KINGDOM"
     },
@@ -24,6 +27,7 @@
         "text": "Deutscher Bundestag\nMax Mustermann\nPlatz der Republik 1\n11011 Berlin\nGermany",
         "text_es": "Deutscher Bundestag\nMax Mustermann\nPlatz der Republik 1\n11011 Berlin\nAlemania",
         "html": "<p translate=\"no\">\n<span class=\"organization\">Deutscher Bundestag</span><br>\n<span class=\"given-name\">Max</span> <span class=\"family-name\">Mustermann</span><br>\n<span class=\"address-line1\">Platz der Republik 1</span><br>\n<span class=\"postal-code\">11011</span> <span class=\"locality\">Berlin</span><br>\n<span class=\"country\">Germany</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"organization\">Deutscher Bundestag</span><br>\n<span class=\"given-name\">Max</span> <span class=\"family-name\">Mustermann</span><br>\n<span class=\"address-line1\">Platz der Republik 1</span><br>\n<span class=\"postal-code\">11011</span> <span class=\"locality\">Berlin</span><br>\n<span class=\"country\">Germany</span>\n</p>",
         "label_us": "Deutscher Bundestag\nMax Mustermann\nPlatz der Republik 1\n11011 BERLIN\nGERMANY",
         "label_fr": "Deutscher Bundestag\nMax Mustermann\nPlatz der Republik 1\n11011 BERLIN\nALLEMAGNE - GERMANY"
     },
@@ -31,6 +35,7 @@
         "text": "Musée du Louvre\nMarie Curie\nRue de Rivoli\n75058 Paris CEDEX 01\nFrance",
         "text_es": "Musée du Louvre\nMarie Curie\nRue de Rivoli\n75058 Paris CEDEX 01\nFrancia",
         "html": "<p translate=\"no\">\n<span class=\"organization\">Musée du Louvre</span><br>\n<span class=\"given-name\">Marie</span> <span class=\"family-name\">Curie</span><br>\n<span class=\"address-line1\">Rue de Rivoli</span><br>\n<span class=\"postal-code\">75058</span> <span class=\"locality\">Paris</span> <span class=\"sorting-code\">CEDEX 01</span><br>\n<span class=\"country\">France</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"organization\">Musée du Louvre</span><br>\n<span class=\"given-name\">Marie</span> <span class=\"family-name\">Curie</span><br>\n<span class=\"address-line1\">Rue de Rivoli</span><br>\n<span class=\"postal-code\">75058</span> <span class=\"locality\">Paris</span> <span class=\"sorting-code\">CEDEX 01</span><br>\n<span class=\"country\">France</span>\n</p>",
         "label_us": "Musée du Louvre\nMarie Curie\nRue de Rivoli\n75058 PARIS CEDEX 01\nFRANCE",
         "label_fr": "Musée du Louvre\nMarie Curie\nRue de Rivoli\n75058 PARIS CEDEX 01"
     },
@@ -38,6 +43,7 @@
         "text": "Ana García\nCalle de Alcalá, 1\n28014 Madrid Madrid\nSpain",
         "text_es": "Ana García\nCalle de Alcalá, 1\n28014 Madrid Madrid\nEspaña",
         "html": "<p translate=\"no\">\n<span class=\"given-name\">Ana</span> <span class=\"family-name\">García</span><br>\n<span class=\"address-line1\">Calle de Alcalá, 1</span><br>\n<span class=\"postal-code\">28014</span> <span class=\"locality\">Madrid</span> <span class=\"administrative-area\">Madrid</span><br>\n<span class=\"country\">Spain</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"given-name\">Ana</span> <span class=\"family-name\">García</span><br>\n<span class=\"address-line1\">Calle de Alcalá, 1</span><br>\n<span class=\"postal-code\">28014</span> <span class=\"locality\">Madrid</span> <span class=\"administrative-area\">Madrid</span><br>\n<span class=\"country\">Spain</span>\n</p>",
         "label_us": "Ana García\nCalle de Alcalá, 1\n28014 MADRID MADRID\nSPAIN",
         "label_fr": "Ana García\nCalle de Alcalá, 1\n28014 MADRID MADRID\nESPAGNE - SPAIN"
     },
@@ -45,6 +51,7 @@
         "text": "Japan\n〒100-8111\n東京都千代田区\n千代田1-1\n山田 太郎",
         "text_es": "Japón\n〒100-8111\n東京都千代田区\n千代田1-1\n山田 太郎",
         "html": "<p translate=\"no\">\n<span class=\"country\">Japan</span><br>\n〒<span class=\"postal-code\">100-8111</span><br>\n<span class=\"administrative-area\">東京都</span><span class=\"locality\">千代田区</span><br>\n<span class=\"address-line1\">千代田1-1</span><br>\n<span class=\"family-name\">山田</span> <span class=\"given-name\">太郎</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"country\">Japan</span><br>\n〒<span class=\"postal-code\">100-8111</span><br>\n<span class=\"administrative-area\">東京都</span><span class=\"locality\">千代田区</span><br>\n<span class=\"address-line1\">千代田1-1</span><br>\n<span class=\"family-name\">山田</span> <span class=\"given-name\">太郎</span>\n</p>",
         "label_us": "JAPAN\n〒100-8111\n東京都千代田区\n千代田1-1\n山田 太郎",
         "label_fr": "JAPON - JAPAN\n〒100-8111\n東京都千代田区\n千代田1-1\n山田 太郎"
     },
@@ -52,6 +59,7 @@
         "text": "Yamada Taro\n1-1 Chiyoda\nChiyoda-ku, Tokyo\n100-8111\nJapan",
         "text_es": "Yamada Taro\n1-1 Chiyoda\nChiyoda-ku, Tokyo\n100-8111\nJapón",
         "html": "<p translate=\"no\">\n<span class=\"family-name\">Yamada</span> <span class=\"given-name\">Taro</span><br>\n<span class=\"address-line1\">1-1 Chiyoda</span><br>\n<span class=\"locality\">Chiyoda-ku</span>, <span class=\"administrative-area\">Tokyo</span><br>\n<span class=\"postal-code\">100-8111</span><br>\n<span class=\"country\">Japan</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"family-name\">Yamada</span> <span class=\"given-name\">Taro</span><br>\n<span class=\"address-line1\">1-1 Chiyoda</span><br>\n<span class=\"locality\">Chiyoda-ku</span>, <span class=\"administrative-area\">Tokyo</span><br>\n<span class=\"postal-code\">100-8111</span><br>\n<span class=\"country\">Japan</span>\n</p>",
         "label_us": "Yamada Taro\n1-1 Chiyoda\nChiyoda-ku, TOKYO\n100-8111\nJAPAN",
         "label_fr": "Yamada Taro\n1-1 Chiyoda\nChiyoda-ku, TOKYO\n100-8111\nJAPON - JAPAN"
     },
@@ -59,6 +67,7 @@
         "text": "João Silva\nPraça da Liberdade, 1\nFuncionários\nBelo Horizonte-MG\n30140-010\nBrazil",
         "text_es": "João Silva\nPraça da Liberdade, 1\nFuncionários\nBelo Horizonte-MG\n30140-010\nBrasil",
         "html": "<p translate=\"no\">\n<span class=\"given-name\">João</span> <span class=\"family-name\">Silva</span><br>\n<span class=\"address-line1\">Praça da Liberdade, 1</span><br>\n<span class=\"dependent-locality\">Funcionários</span><br>\n<span class=\"locality\">Belo Horizonte</span>-<span class=\"administrative-area\">MG</span><br>\n<span class=\"postal-code\">30140-010</span><br>\n<span class=\"country\">Brazil</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"given-name\">João</span> <span class=\"family-name\">Silva</span><br>\n<span class=\"address-line1\">Praça da Liberdade, 1</span><br>\n<span class=\"dependent-locality\">Funcionários</span><br>\n<span class=\"locality\">Belo Horizonte</span>-<span class=\"administrative-area\">MG</span><br>\n<span class=\"postal-code\">30140-010</span><br>\n<span class=\"country\">Brazil</span>\n</p>",
         "label_us": "João Silva\nPraça da Liberdade, 1\nFuncionários\nBELO HORIZONTE-MG\n30140-010\nBRAZIL",
         "label_fr": "João Silva\nPraça da Liberdade, 1\nFuncionários\nBELO HORIZONTE-MG\n30140-010\nBRÉSIL - BRAZIL"
     },
@@ -66,13 +75,47 @@
         "text": "Heidi Müller\nBundesplatz 3\n3005 Bern\nSwitzerland",
         "text_es": "Heidi Müller\nBundesplatz 3\n3005 Bern\nSuiza",
         "html": "<p translate=\"no\">\n<span class=\"given-name\">Heidi</span> <span class=\"family-name\">Müller</span><br>\n<span class=\"address-line1\">Bundesplatz 3</span><br>\n<span class=\"postal-code\">3005</span> <span class=\"locality\">Bern</span><br>\n<span class=\"country\">Switzerland</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"given-name\">Heidi</span> <span class=\"family-name\">Müller</span><br>\n<span class=\"address-line1\">Bundesplatz 3</span><br>\n<span class=\"postal-code\">3005</span> <span class=\"locality\">Bern</span><br>\n<span class=\"country\">Switzerland</span>\n</p>",
         "label_us": "Heidi Müller\nBundesplatz 3\nCH-3005 Bern\nSWITZERLAND",
         "label_fr": "Heidi Müller\nBundesplatz 3\nCH-3005 Bern\nSUISSE - SWITZERLAND"
+    },
+    "us_name": {
+        "text": "Jane Doe\n1 Infinite Loop\nCupertino, california 95014\nUnited States",
+        "text_es": "Jane Doe\n1 Infinite Loop\nCupertino, california 95014\nEstados Unidos",
+        "html": "<p translate=\"no\">\n<span class=\"given-name\">Jane</span> <span class=\"family-name\">Doe</span><br>\n<span class=\"address-line1\">1 Infinite Loop</span><br>\n<span class=\"locality\">Cupertino</span>, <span class=\"administrative-area\">california</span> <span class=\"postal-code\">95014</span><br>\n<span class=\"country\">United States</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"given-name\">Jane</span> <span class=\"family-name\">Doe</span><br>\n<span class=\"address-line1\">1 Infinite Loop</span><br>\n<span class=\"locality\">Cupertino</span>, <span class=\"administrative-area\">california</span> <span class=\"postal-code\">95014</span><br>\n<span class=\"country\">United States</span>\n</p>",
+        "label_us": "Jane Doe\n1 Infinite Loop\nCUPERTINO, CALIFORNIA 95014",
+        "label_fr": "Jane Doe\n1 Infinite Loop\nCUPERTINO, CALIFORNIA 95014\nÉTATS-UNIS - UNITED STATES"
+    },
+    "ch_no_postal_code": {
+        "text": "Heidi Müller\nBundesplatz 3\nBern\nSwitzerland",
+        "text_es": "Heidi Müller\nBundesplatz 3\nBern\nSuiza",
+        "html": "<p translate=\"no\">\n<span class=\"given-name\">Heidi</span> <span class=\"family-name\">Müller</span><br>\n<span class=\"address-line1\">Bundesplatz 3</span><br>\n<span class=\"locality\">Bern</span><br>\n<span class=\"country\">Switzerland</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"given-name\">Heidi</span> <span class=\"family-name\">Müller</span><br>\n<span class=\"address-line1\">Bundesplatz 3</span><br>\n<span class=\"locality\">Bern</span><br>\n<span class=\"country\">Switzerland</span>\n</p>",
+        "label_us": "Heidi Müller\nBundesplatz 3\nCH- Bern\nSWITZERLAND",
+        "label_fr": "Heidi Müller\nBundesplatz 3\nCH- Bern\nSUISSE - SWITZERLAND"
+    },
+    "tab": {
+        "text": "Jane Doe\n12\tMain St\nSpringfield, IL 62701\nUnited States",
+        "text_es": "Jane Doe\n12\tMain St\nSpringfield, IL 62701\nEstados Unidos",
+        "html": "<p translate=\"no\">\n<span class=\"given-name\">Jane Doe</span><br>\n<span class=\"address-line1\">12\tMain St</span><br>\n<span class=\"locality\">Springfield</span>, <span class=\"administrative-area\">IL</span> <span class=\"postal-code\">62701</span><br>\n<span class=\"country\">United States</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"given-name\">Jane Doe</span><br>\n<span class=\"address-line1\">12\tMain St</span><br>\n<span class=\"locality\">Springfield</span>, <span class=\"administrative-area\">IL</span> <span class=\"postal-code\">62701</span><br>\n<span class=\"country\">United States</span>\n</p>",
+        "label_us": "Jane Doe\n12\tMain St\nSPRINGFIELD, IL 62701",
+        "label_fr": "Jane Doe\n12\tMain St\nSPRINGFIELD, IL 62701\nÉTATS-UNIS - UNITED STATES"
+    },
+    "carriage_return": {
+        "text": "1 Main St\rSuite 2\nSpringfield, IL 62701\nUnited States",
+        "text_es": "1 Main St\rSuite 2\nSpringfield, IL 62701\nEstados Unidos",
+        "html": "<p translate=\"no\">\n<span class=\"address-line1\">1 Main St<br>\rSuite 2</span><br>\n<span class=\"locality\">Springfield</span>, <span class=\"administrative-area\">IL</span> <span class=\"postal-code\">62701</span><br>\n<span class=\"country\">United States</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"address-line1\">1 Main St<br>\rSuite 2</span><br>\n<span class=\"locality\">Springfield</span>, <span class=\"administrative-area\">IL</span> <span class=\"postal-code\">62701</span><br>\n<span class=\"country\">United States</span>\n</p>",
+        "label_us": "1 Main St\rSuite 2\nSPRINGFIELD, IL 62701",
+        "label_fr": "1 Main St\rSuite 2\nSPRINGFIELD, IL 62701\nÉTATS-UNIS - UNITED STATES"
     },
     "xss": {
         "text": "Jane O'Brien & Co\n1 Main St\nSpringfield, IL 62701\nUnited States",
         "text_es": "Jane O'Brien & Co\n1 Main St\nSpringfield, IL 62701\nEstados Unidos",
         "html": "<p translate=\"no\">\n<span class=\"given-name\">&lt;b&gt;Jane&lt;/b&gt;</span> <span class=\"family-name\">O&#039;Brien &amp; Co</span><br>\n<span class=\"address-line1\">1 Main St</span><br>\n<span class=\"locality\">Springfield</span>, <span class=\"administrative-area\">IL</span> <span class=\"postal-code\">62701</span><br>\n<span class=\"country\">United States</span>\n</p>",
+        "html_bare": "<p >\n<span class=\"given-name\">&lt;b&gt;Jane&lt;/b&gt;</span> <span class=\"family-name\">O&#039;Brien &amp; Co</span><br>\n<span class=\"address-line1\">1 Main St</span><br>\n<span class=\"locality\">Springfield</span>, <span class=\"administrative-area\">IL</span> <span class=\"postal-code\">62701</span><br>\n<span class=\"country\">United States</span>\n</p>",
         "label_us": "Jane O'Brien & Co\n1 Main St\nSPRINGFIELD, IL 62701",
         "label_fr": "Jane O'Brien & Co\n1 Main St\nSPRINGFIELD, IL 62701\nÉTATS-UNIS - UNITED STATES"
     }

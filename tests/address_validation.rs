@@ -22,7 +22,7 @@ fn accepts_real_addresses() {
             .with_family_name("Doe")
             .with_address_line1("1600 Pennsylvania Avenue NW")
             .with_locality("Washington")
-            .with_administrative_area("District of Columbia")
+            .with_administrative_area("DC")
             .with_postal_code("20500-0003"),
         Address::new("CA")
             .with_given_name("John")
@@ -62,7 +62,7 @@ fn accepts_real_addresses() {
             .with_family_name("Yamada")
             .with_address_line1("1-1 Chiyoda")
             .with_locality("Chiyoda-ku")
-            .with_administrative_area("東京都")
+            .with_administrative_area("Tokyo")
             .with_postal_code("100-8111"),
         Address::new("BR")
             .with_given_name("João")
@@ -244,4 +244,95 @@ fn deserializes_snake_case_and_camel_case() {
     .unwrap();
     assert_eq!(snake, camel);
     assert_eq!(snake.get(AddressField::AddressLine1), "1 Main St");
+}
+
+#[test]
+fn subdivision_fields_must_hold_the_exact_code() {
+    // As commerceguys' `SubdivisionRepository::get()`: no names, other cases or local codes.
+    let address = |country: &str, area: &str, locality: &str, postal_code: &str| {
+        Address::new(country)
+            .with_given_name("Jane")
+            .with_family_name("Doe")
+            .with_address_line1("1 Main St")
+            .with_locality(locality)
+            .with_administrative_area(area)
+            .with_postal_code(postal_code)
+    };
+    let invalid = [Violation::Invalid(AddressField::AdministrativeArea)];
+    assert_eq!(valid(&address("US", "DC", "Washington", "20500")), []);
+    assert_eq!(
+        valid(&address(
+            "US",
+            "District of Columbia",
+            "Washington",
+            "20500"
+        )),
+        invalid
+    );
+    assert_eq!(
+        valid(&address("US", "ca", "Mountain View", "94043")),
+        invalid
+    );
+    assert_eq!(
+        valid(&address("JP", "東京都", "Chiyoda-ku", "100-8111")),
+        invalid
+    );
+}
+
+#[test]
+fn postal_code_patterns_are_ascii_as_pcre_without_the_u_flag() {
+    let address = |postal_code: &str| {
+        Address::new("DE")
+            .with_given_name("Max")
+            .with_family_name("Mustermann")
+            .with_address_line1("Platz der Republik 1")
+            .with_locality("Berlin")
+            .with_postal_code(postal_code)
+    };
+    assert_eq!(valid(&address("10115")), []);
+    assert_eq!(
+        valid(&address("９４０４３")),
+        [Violation::Invalid(AddressField::PostalCode)]
+    );
+    let canada = Address::new("CA")
+        .with_given_name("John")
+        .with_family_name("Smith")
+        .with_address_line1("111 Wellington Street")
+        .with_locality("Ottawa")
+        .with_administrative_area("ON")
+        .with_postal_code("k1a 0a9");
+    assert_eq!(valid(&canada), [], "case-insensitive, as /i");
+}
+
+#[test]
+fn a_field_keeps_its_last_override() {
+    let address = Address::new("US")
+        .with_given_name("Jane")
+        .with_family_name("Doe")
+        .with_address_line1("1600 Amphitheatre Parkway")
+        .with_locality("Mountain View")
+        .with_administrative_area("CA")
+        .with_postal_code("94043");
+    let validate = |overrides: FieldOverrides, address: &Address| {
+        AddressValidator::new()
+            .field_overrides(overrides)
+            .validate(address)
+    };
+
+    let hidden = FieldOverrides::new()
+        .required([AddressField::Organization])
+        .hidden([AddressField::Organization]);
+    assert_eq!(validate(hidden.clone(), &address), []);
+    assert_eq!(
+        validate(hidden, &address.clone().with_organization("ACME")),
+        [Violation::Unused(AddressField::Organization)]
+    );
+
+    let required = FieldOverrides::new()
+        .hidden([AddressField::Organization])
+        .required([AddressField::Organization]);
+    assert_eq!(
+        validate(required, &address),
+        [Violation::Required(AddressField::Organization)]
+    );
 }

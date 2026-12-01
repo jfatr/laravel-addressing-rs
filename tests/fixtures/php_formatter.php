@@ -23,6 +23,10 @@ $addresses = [
  'jp_en' => (new Address('JP'))->withGivenName('Taro')->withFamilyName('Yamada')->withAddressLine1('1-1 Chiyoda')->withLocality('Chiyoda-ku')->withAdministrativeArea('Tokyo')->withPostalCode('100-8111'),
  'br' => (new Address('BR'))->withGivenName('João')->withFamilyName('Silva')->withAddressLine1('Praça da Liberdade, 1')->withDependentLocality('Funcionários')->withLocality('Belo Horizonte')->withAdministrativeArea('MG')->withPostalCode('30140-010'),
  'ch' => (new Address('CH'))->withGivenName('Heidi')->withFamilyName('Müller')->withAddressLine1('Bundesplatz 3')->withLocality('Bern')->withPostalCode('3005'),
+ 'us_name' => (new Address('US'))->withGivenName('Jane')->withFamilyName('Doe')->withAddressLine1('1 Infinite Loop')->withLocality('Cupertino')->withAdministrativeArea('california')->withPostalCode('95014'),
+ 'ch_no_postal_code' => (new Address('CH'))->withGivenName('Heidi')->withFamilyName('Müller')->withAddressLine1('Bundesplatz 3')->withLocality('Bern'),
+ 'tab' => (new Address('US'))->withGivenName("Jane\t Doe")->withAddressLine1("12\tMain St")->withLocality('Springfield')->withAdministrativeArea('IL')->withPostalCode('62701'),
+ 'carriage_return' => (new Address('US'))->withAddressLine1("1 Main St\rSuite 2")->withLocality('Springfield')->withAdministrativeArea('IL')->withPostalCode('62701'),
  'xss' => (new Address('US'))->withGivenName('<b>Jane</b>')->withFamilyName('O\'Brien & Co')->withAddressLine1('1 Main St')->withLocality('Springfield')->withAdministrativeArea('IL')->withPostalCode('62701'),
 ];
 $out = [];
@@ -31,6 +35,7 @@ foreach ($addresses as $k => $a) {
     'text' => $f->format($a, ['html' => false]),
     'text_es' => $f->format($a, ['html' => false, 'locale' => 'es']),
     'html' => $f->format($a),
+    'html_bare' => $f->format($a, ['html_attributes' => []]),
     'label_us' => $pl->format($a, ['origin_country' => 'US']),
     'label_fr' => $pl->format($a, ['origin_country' => 'FR', 'locale' => 'fr']),
   ];

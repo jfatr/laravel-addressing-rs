@@ -3,7 +3,7 @@
 
 use crate::subdivision::{self, Subdivision};
 use crate::{Address, AddressField, AddressFormat, Country, PatternType};
-use std::collections::BTreeSet;
+use std::collections::BTreeMap;
 use std::fmt;
 
 /// Changes to which fields an address format uses and requires, as commerceguys' `FieldOverrides`.
@@ -16,11 +16,20 @@ use std::fmt;
 ///     .hidden([AddressField::GivenName, AddressField::AdditionalName, AddressField::FamilyName])
 ///     .required([AddressField::Organization]);
 /// ```
+///
+/// Each field has at most one override, as in commerceguys' `FieldOverrides`: giving a field
+/// another one replaces the first (`.required([f]).hidden([f])` hides `f`).
 #[derive(Debug, Clone, Default, PartialEq, Eq)]
 pub struct FieldOverrides {
-    hidden: BTreeSet<AddressField>,
-    optional: BTreeSet<AddressField>,
-    required: BTreeSet<AddressField>,
+    overrides: BTreeMap<AddressField, Override>,
+}
+
+/// The override of one field.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum Override {
+    Hidden,
+    Optional,
+    Required,
 }
 
 impl FieldOverrides {
@@ -31,24 +40,35 @@ impl FieldOverrides {
     }
 
     /// Fields the form doesn't show: they are neither required nor validated, and must be blank.
+    /// Replaces any earlier override of these fields.
     #[must_use]
-    pub fn hidden(mut self, fields: impl IntoIterator<Item = AddressField>) -> Self {
-        self.hidden.extend(fields);
+    pub fn hidden(self, fields: impl IntoIterator<Item = AddressField>) -> Self {
+        self.with(fields, Override::Hidden)
+    }
+
+    /// Fields that aren't required even when the format requires them. Replaces any earlier
+    /// override of these fields.
+    #[must_use]
+    pub fn optional(self, fields: impl IntoIterator<Item = AddressField>) -> Self {
+        self.with(fields, Override::Optional)
+    }
+
+    /// Fields that are required even when the format doesn't require them. Replaces any earlier
+    /// override of these fields.
+    #[must_use]
+    pub fn required(self, fields: impl IntoIterator<Item = AddressField>) -> Self {
+        self.with(fields, Override::Required)
+    }
+
+    fn with(mut self, fields: impl IntoIterator<Item = AddressField>, kind: Override) -> Self {
+        for field in fields {
+            self.overrides.insert(field, kind);
+        }
         self
     }
 
-    /// Fields that aren't required even when the format requires them.
-    #[must_use]
-    pub fn optional(mut self, fields: impl IntoIterator<Item = AddressField>) -> Self {
-        self.optional.extend(fields);
-        self
-    }
-
-    /// Fields that are required even when the format doesn't require them.
-    #[must_use]
-    pub fn required(mut self, fields: impl IntoIterator<Item = AddressField>) -> Self {
-        self.required.extend(fields);
-        self
+    fn is(&self, field: AddressField, kind: Override) -> bool {
+        self.overrides.get(&field) == Some(&kind)
     }
 
     /// The fields the format requires, without the optional and hidden ones and with the
@@ -58,10 +78,12 @@ impl FieldOverrides {
         let mut fields: Vec<AddressField> = format
             .required_fields()
             .into_iter()
-            .filter(|field| !self.optional.contains(field) && !self.hidden.contains(field))
+            .filter(|field| {
+                !self.is(*field, Override::Optional) && !self.is(*field, Override::Hidden)
+            })
             .collect();
-        for field in &self.required {
-            if !fields.contains(field) {
+        for (field, kind) in &self.overrides {
+            if *kind == Override::Required && !fields.contains(field) {
                 fields.push(*field);
             }
         }
@@ -71,7 +93,7 @@ impl FieldOverrides {
     /// Whether the form hides `field`.
     #[must_use]
     pub fn is_hidden(&self, field: AddressField) -> bool {
-        self.hidden.contains(&field)
+        self.is(field, Override::Hidden)
     }
 }
 
@@ -125,9 +147,15 @@ impl fmt::Display for Violation {
 /// `AddressFormatConstraint`.
 ///
 /// It checks that required fields are filled, that fields the format doesn't use are blank,
-/// that predefined subdivisions exist (by code, name or local name), and that the postal code
-/// matches the country's pattern and, with extended validation (the default), the pattern of
-/// the subdivisions it belongs to.
+/// that each subdivision field of a country with predefined subdivisions holds the exact code of
+/// one (`CA`, not `California` or `ca`, as commerceguys' `SubdivisionRepository::get()`), and that
+/// the postal code matches the country's pattern and, with extended validation (the default),
+/// the pattern of the subdivisions it belongs to.
+///
+/// Unlike commerceguys' `AddressFormatConstraint` alone, it also requires a known country, as its
+/// `CountryConstraint` together with `NotBlank` would: an empty or unknown `country_code` is
+/// [`Violation::Country`] (`AddressFormatConstraint` alone skips an empty country and validates an
+/// unknown one against the generic format).
 ///
 /// ```
 /// use laravel_addressing::{Address, AddressField, AddressValidator, Violation};
@@ -242,7 +270,7 @@ impl AddressValidator {
                 Some(parent) => parent.children(),
                 None => country.administrative_areas(),
             };
-            let Some(found) = subdivision::find(candidates, value) else {
+            let Some(found) = subdivision::by_exact_code(candidates, value) else {
                 violations.push(Violation::Invalid(field));
                 break;
             };

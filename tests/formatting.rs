@@ -112,6 +112,41 @@ fn addresses() -> Vec<(&'static str, Address)> {
                 .with_postal_code("3005"),
         ),
         (
+            "us_name",
+            Address::new("US")
+                .with_given_name("Jane")
+                .with_family_name("Doe")
+                .with_address_line1("1 Infinite Loop")
+                .with_locality("Cupertino")
+                .with_administrative_area("california")
+                .with_postal_code("95014"),
+        ),
+        (
+            "ch_no_postal_code",
+            Address::new("CH")
+                .with_given_name("Heidi")
+                .with_family_name("Müller")
+                .with_address_line1("Bundesplatz 3")
+                .with_locality("Bern"),
+        ),
+        (
+            "tab",
+            Address::new("US")
+                .with_given_name("Jane\t Doe")
+                .with_address_line1("12\tMain St")
+                .with_locality("Springfield")
+                .with_administrative_area("IL")
+                .with_postal_code("62701"),
+        ),
+        (
+            "carriage_return",
+            Address::new("US")
+                .with_address_line1("1 Main St\rSuite 2")
+                .with_locality("Springfield")
+                .with_administrative_area("IL")
+                .with_postal_code("62701"),
+        ),
+        (
             "xss",
             Address::new("US")
                 .with_given_name("<b>Jane</b>")
@@ -138,6 +173,12 @@ fn matches_the_php_formatters() {
             ),
             ("html", Formatter::new().format(&address)),
             (
+                "html_bare",
+                Formatter::new()
+                    .html_attributes(Vec::<(String, String)>::new())
+                    .format(&address),
+            ),
+            (
                 "label_us",
                 Formatter::postal_label().format_label(&address, "US"),
             ),
@@ -159,17 +200,24 @@ fn matches_the_php_formatters() {
 }
 
 #[test]
-fn writes_predefined_subdivisions_as_codes() {
-    let address = Address::new("US")
-        .with_given_name("Jane")
-        .with_family_name("Doe")
-        .with_address_line1("1 Infinite Loop")
-        .with_locality("Cupertino")
-        .with_administrative_area("california")
-        .with_postal_code("95014");
+fn writes_only_exact_subdivision_codes_as_codes() {
+    // As commerceguys' `SubdivisionRepository::get()`, only the exact code is a predefined
+    // subdivision; a name or another case is written as given.
+    let address = |area: &str| {
+        Address::new("US")
+            .with_address_line1("1 Infinite Loop")
+            .with_locality("Cupertino")
+            .with_administrative_area(area)
+            .with_postal_code("95014")
+    };
+    let text = Formatter::new().html(false);
     assert_eq!(
-        Addressing::new().format(&address),
-        "Jane Doe\n1 Infinite Loop\nCupertino, CA 95014\nUnited States"
+        text.format(&address("CA")),
+        "1 Infinite Loop\nCupertino, CA 95014\nUnited States"
+    );
+    assert_eq!(
+        text.format(&address("California")),
+        "1 Infinite Loop\nCupertino, California 95014\nUnited States"
     );
 }
 

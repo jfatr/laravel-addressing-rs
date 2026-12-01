@@ -21,7 +21,7 @@
 //!     .with_family_name("Doe")
 //!     .with_address_line1("350 Fifth Avenue")
 //!     .with_locality("New York")
-//!     .with_administrative_area("New York")
+//!     .with_administrative_area("NY")
 //!     .with_postal_code("10118");
 //! assert!(AddressValidator::new().passes(&address));
 //! assert_eq!(

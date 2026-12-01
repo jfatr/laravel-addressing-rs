@@ -9,8 +9,10 @@ use std::fmt::Write as _;
 ///
 /// The address follows its country's format, with the country name in [`locale`](Self::locale)
 /// on the last line (or on the first, for the major-to-minor local formats of countries such as
-/// Japan when the address's locale matches). Predefined subdivisions are written with their
-/// code, so `California` becomes `CA` in the United States. By default the output is HTML: a
+/// Japan when the address's locale matches). A subdivision field that holds the exact code of a
+/// predefined subdivision (`CA`) is written with that code, or with its local code for an address
+/// in the subdivision's locale (`東京都` for `Tokyo`); any other text is written as given, as
+/// commerceguys does. By default the output is HTML: a
 /// `<p translate="no">` with one `<span class="…">` per field and `<br>` between lines.
 ///
 /// ```
@@ -21,7 +23,7 @@ use std::fmt::Write as _;
 ///     .with_family_name("Doe")
 ///     .with_address_line1("1600 Amphitheatre Parkway")
 ///     .with_locality("Mountain View")
-///     .with_administrative_area("California")
+///     .with_administrative_area("CA")
 ///     .with_postal_code("94043");
 ///
 /// assert_eq!(
@@ -140,15 +142,12 @@ impl Formatter {
         if !self.html {
             return output;
         }
+        // As `DefaultFormatter::format()`: the space stays without attributes (`<p >`).
         let attributes = render_attributes(&self.html_attributes);
-        let open = if attributes.is_empty() {
-            format!("<{}>", self.html_tag)
-        } else {
-            format!("<{} {attributes}>", self.html_tag)
-        };
         format!(
-            "{open}\n{}\n</{}>",
-            output.replace('\n', "<br>\n"),
+            "<{} {attributes}>\n{}\n</{}>",
+            self.html_tag,
+            nl2br(&output),
             self.html_tag
         )
     }
@@ -218,7 +217,9 @@ impl Formatter {
                     .iter()
                     .find(|(field, _)| *field == AddressField::PostalCode)
                     .map_or_else(|| address.postal_code.clone(), |(_, value)| value.clone());
-                if !postal_code.is_empty() {
+                // As `PostalLabelFormatter`, the prefix is written whenever the format uses the
+                // field, even without a postal code (`CH- Bern`).
+                if format.used_fields().contains(&AddressField::PostalCode) {
                     view.fields
                         .retain(|(field, _)| *field != AddressField::PostalCode);
                     view.fields.push((
@@ -257,7 +258,8 @@ struct View {
 }
 
 /// The address's subdivision fields, replaced by the code (or local code, for an address in the
-/// subdivision's locale) of the predefined subdivisions they name.
+/// subdivision's locale) of the predefined subdivisions whose exact code they hold, as
+/// `DefaultFormatter::getValues()`.
 fn subdivision_values(address: &Address, format: &AddressFormat) -> Vec<(AddressField, String)> {
     let mut values = Vec::new();
     let Some(country) = Country::load(format.country_code(), "en") else {
@@ -273,7 +275,7 @@ fn subdivision_values(address: &Address, format: &AddressFormat) -> Vec<(Address
             Some(parent) => parent.children(),
             None => country.administrative_areas(),
         };
-        let Some(found) = subdivision::find(candidates, value) else {
+        let Some(found) = subdivision::by_exact_code(candidates, value) else {
             break;
         };
         let local = locale::match_candidates(Some(&address.locale), found.locale());
@@ -314,17 +316,63 @@ fn replace_tokens(template: &str, elements: &[(String, String)]) -> String {
     output
 }
 
-/// Drops leading `-` and `,`, collapses whitespace and removes empty lines, as `cleanupOutput()`.
+/// The characters PHP's `trim()` removes by default.
+const PHP_TRIM: [char; 6] = [' ', '\t', '\n', '\r', '\0', '\x0B'];
+
+/// What PCRE's `\s` matches without the `u` flag: ASCII whitespace only.
+const fn is_pcre_space(c: char) -> bool {
+    matches!(c, ' ' | '\t' | '\n' | '\x0B' | '\x0C' | '\r')
+}
+
+/// Drops leading `-` and `,`, collapses runs of whitespace and removes empty lines, as
+/// `cleanupOutput()`: `trim(preg_replace('/^[-,]+/', '', $line, 1))`, then
+/// `preg_replace('/\s\s+/', ' ', $line)`, then `array_filter()` (which also drops `"0"`).
 fn cleanup(output: &str) -> String {
     output
         .split('\n')
-        .map(|line| {
-            let line = line.trim_start_matches(['-', ',']).trim();
-            line.split_whitespace().collect::<Vec<_>>().join(" ")
-        })
-        .filter(|line| !line.is_empty())
+        .map(|line| collapse_spaces(line.trim_start_matches(['-', ',']).trim_matches(PHP_TRIM)))
+        .filter(|line| !line.is_empty() && line != "0")
         .collect::<Vec<_>>()
         .join("\n")
+}
+
+/// Replaces every run of two or more ASCII whitespace characters with one space, keeping a
+/// single one as it is.
+fn collapse_spaces(line: &str) -> String {
+    let mut output = String::with_capacity(line.len());
+    let mut chars = line.chars().peekable();
+    while let Some(c) = chars.next() {
+        if is_pcre_space(c) && chars.peek().copied().is_some_and(is_pcre_space) {
+            while chars.peek().copied().is_some_and(is_pcre_space) {
+                chars.next();
+            }
+            output.push(' ');
+        } else {
+            output.push(c);
+        }
+    }
+    output
+}
+
+/// Inserts `<br>` before every line break, as PHP's `nl2br($value, false)`: `\r\n` and `\n\r`
+/// count as one break.
+fn nl2br(value: &str) -> String {
+    let mut output = String::with_capacity(value.len() + value.len() / 8);
+    let mut chars = value.chars().peekable();
+    while let Some(c) = chars.next() {
+        if c == '\n' || c == '\r' {
+            output.push_str("<br>");
+            output.push(c);
+            let pair = if c == '\n' { '\r' } else { '\n' };
+            if chars.peek() == Some(&pair) {
+                output.push(pair);
+                chars.next();
+            }
+        } else {
+            output.push(c);
+        }
+    }
+    output
 }
 
 fn render_attributes(attributes: &[(String, String)]) -> String {
@@ -373,6 +421,19 @@ mod tests {
     #[test]
     fn cleanup_matches_commerceguys() {
         assert_eq!(cleanup(", Foo  Bar \n\n- \n x"), "Foo Bar\nx");
+        assert_eq!(
+            cleanup("12\tMain St\n0\nA\u{a0}\u{a0}B"),
+            "12\tMain St\nA\u{a0}\u{a0}B"
+        );
+        assert_eq!(cleanup("Jane\t Doe"), "Jane Doe");
+    }
+
+    #[test]
+    fn nl2br_matches_php() {
+        assert_eq!(
+            nl2br("a\nb\r\nc\rd\n\re"),
+            "a<br>\nb<br>\r\nc<br>\rd<br>\n\re"
+        );
     }
 
     #[test]

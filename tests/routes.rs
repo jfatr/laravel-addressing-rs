@@ -4,9 +4,9 @@ use laravel::Application;
 use laravel::container::Inject;
 use laravel::testing::prelude::*;
 use laravel::validation::Valid;
-use laravel_addressing::rules::{AdministrativeArea, Country, PostalCode};
-use laravel_addressing::{Addressing, AddressingConfig};
-use serde_json::Value;
+use laravel_addressing::rules::{AdministrativeArea, Country, PostalCode, ValidAddress};
+use laravel_addressing::{Address, Addressing, AddressingConfig};
+use serde_json::{Value, json};
 
 #[derive(serde::Deserialize, laravel::validation::Validate)]
 #[validate(anyone)]
@@ -26,6 +26,17 @@ async fn store(Valid(address): Valid<StoreAddress>) -> String {
     )
 }
 
+#[derive(serde::Deserialize, laravel::validation::Validate)]
+#[validate(anyone)]
+struct StoreOrder {
+    #[validate(required, ValidAddress::new())]
+    shipping: Address,
+}
+
+async fn store_order(Valid(order): Valid<StoreOrder>) -> String {
+    order.shipping.postal_code
+}
+
 async fn country_name(addressing: Inject<Addressing>) -> String {
     addressing.country("DE").unwrap().name().to_owned()
 }
@@ -42,6 +53,7 @@ fn app(env: &[(&str, &str)]) -> Application {
         .with_routing(|routing, _| {
             routing.routes(|route| {
                 route.post("/addresses", store);
+                route.post("/orders", store_order);
                 route.get("/germany", country_name);
             });
         })
@@ -172,4 +184,99 @@ fn the_default_configuration_matches_the_php_package() {
     assert_eq!(config.locale, "en");
     assert!(config.routes);
     assert_eq!(config.prefix, "galahad/addressing");
+}
+
+#[tokio::test]
+async fn the_locale_query_parameter_is_url_decoded() {
+    let response = app(&[])
+        .get("/galahad/addressing/countries/US/administrative-areas?locale=e%73")
+        .await;
+    response.assert_ok();
+    let response = app(&[])
+        .get("/galahad/addressing/countries?locale=e%73")
+        .await;
+    response.assert_json_path("options.US", "Estados Unidos");
+}
+
+fn shipping(extra: &Value) -> Value {
+    let mut shipping = json!({
+        "country": "US",
+        "given_name": "Jane",
+        "family_name": "Doe",
+        "address_line1": "1600 Amphitheatre Parkway",
+        "locality": "Mountain View",
+        "administrative_area": "CA",
+        "postal_code": "94043",
+    });
+    for (name, value) in extra.as_object().unwrap() {
+        shipping[name] = value.clone();
+    }
+    json!({ "shipping": shipping })
+}
+
+#[tokio::test]
+async fn an_address_body_accepts_null_as_the_rule_does() {
+    let response = app(&[])
+        .post("/orders")
+        .json(shipping(&json!({"address_line2": null})))
+        .await;
+    response.assert_ok();
+    response.assert_see("94043");
+}
+
+#[tokio::test]
+async fn an_address_body_rejects_what_the_rule_rejects() {
+    for extra in [
+        json!({"organization": ["ACME"]}),
+        json!({"postal_code": 94043}),
+        json!({"country_code": "US"}),
+    ] {
+        let response = app(&[]).post("/orders").json(shipping(&extra)).await;
+        response.assert_unprocessable();
+    }
+}
+
+#[tokio::test]
+async fn an_address_form_ignores_an_extra_file_as_the_request_decoder_does() {
+    use laravel::http::client::Attachment;
+    let fields = [
+        ("shipping[country]", "US"),
+        ("shipping[given_name]", "Jane"),
+        ("shipping[family_name]", "Doe"),
+        ("shipping[address_line1]", "1600 Amphitheatre Parkway"),
+        ("shipping[locality]", "Mountain View"),
+        ("shipping[administrative_area]", "CA"),
+    ];
+    let response = app(&[])
+        .post("/orders")
+        .form(
+            fields
+                .iter()
+                .chain([&("shipping[postal_code]", "94043")])
+                .collect::<Vec<_>>(),
+        )
+        .attach(
+            "shipping[proof]",
+            Attachment::from_data(b"%PDF".to_vec(), "proof.pdf"),
+        )
+        .await;
+    response.assert_ok();
+    response.assert_see("94043");
+
+    // A blank optional field arrives as null (`ConvertEmptyStringsToNull`) and passes.
+    let mut blank = fields.to_vec();
+    blank.push(("shipping[postal_code]", "94043"));
+    blank.push(("shipping[address_line2]", ""));
+    let response = app(&[]).post("/orders").form(blank).await;
+    response.assert_ok();
+
+    let response = app(&[])
+        .post("/orders")
+        .form(fields.to_vec())
+        .attach(
+            "shipping[postal_code]",
+            Attachment::from_data(b"94043".to_vec(), "zip.txt"),
+        )
+        .await;
+    response.assert_unprocessable();
 }
