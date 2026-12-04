@@ -34,7 +34,7 @@ laravel-rust's validation, container, config and routing.
 ```toml
 [dependencies]
 laravel = { package = "laravel-rust", version = "0.1" }
-laravel-addressing = { git = "…" }
+laravel-addressing = "0.1"
 ```
 
 Register the service provider:

@@ -5,10 +5,10 @@ edition = "2024"
 rust-version = "1.99"
 license = "MIT AND Apache-2.0 AND Unicode-3.0"
 description = "Countries, subdivisions, postal address formats and address validation for Laravel for Rust, ported from galahad/laravel-addressing"
+repository = "https://github.com/jfatr/laravel-addressing-rs"
 readme = "README.md"
 keywords = ["laravel", "address", "addressing", "validation", "countries"]
 categories = ["web-programming", "internationalization", "localization"]
-publish = false
 include = ["src/**", "data/**", "scripts/**", "Cargo.toml", "README.md", "LICENSE"]
 
 [lib]
