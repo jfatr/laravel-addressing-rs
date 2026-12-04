@@ -319,7 +319,7 @@ fn to_json(value: &InputValue) -> serde_json::Value {
     match value {
         InputValue::Null => Value::Null,
         InputValue::Bool(value) => Value::Bool(*value),
-        InputValue::Number(number) => Value::Number(number.clone()),
+        InputValue::Number(number) => serde_json::from_str(number.as_str()).unwrap_or(Value::Null),
         InputValue::String(text) => Value::String(text.clone()),
         InputValue::Array(values) => Value::Array(values.iter().map(to_json).collect()),
         InputValue::Object(object) => Value::Object(

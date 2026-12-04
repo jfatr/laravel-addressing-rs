@@ -17,7 +17,7 @@ about 3 MB) and parsed on first use, one country or locale at a time. See
 Neither laravel-rust nor the Rust ecosystem covers what the PHP package does (checked on
 crates.io, December 2026):
 
-| Need | laravel-rust 0.1 | Existing crates | Gap |
+| Need | laravel-rust 0.2 | Existing crates | Gap |
 |---|---|---|---|
 | Country / subdivision / postal code validation rules | No such rules, no country data | — | Everything |
 | libaddressinput address formats (layout, required fields, labels) | — | None (`address-formatter` uses OpenCage templates and is AGPL-3.0; `simple-address-formatter` only formats) | Everything |
@@ -33,8 +33,8 @@ laravel-rust's validation, container, config and routing.
 
 ```toml
 [dependencies]
-laravel = { package = "laravel-rust", version = "0.1" }
-laravel-addressing = "0.1"
+laravel = { package = "laravel-rust", version = "0.2" }
+laravel-addressing = "0.2"
 ```
 
 Register the service provider:
