@@ -1,6 +1,6 @@
 [package]
 name = "laravel-addressing"
-version = "0.2.0"
+version = "0.3.0"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT AND Apache-2.0 AND Unicode-3.0"
@@ -15,8 +15,8 @@ include = ["src/**", "data/**", "scripts/**", "Cargo.toml", "README.md", "LICENS
 name = "laravel_addressing"
 
 [dependencies]
-# Caret requirement on purpose: an exact pin (`=0.2.x`) can't be combined with apps on newer patches.
-laravel = { package = "laravel-rust", version = "0.2", default-features = false }
+# Caret requirement on purpose: an exact pin (`=0.3.x`) can't be combined with apps on newer patches.
+laravel = { package = "laravel-rust", version = "0.3", default-features = false }
 regex = "1"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
