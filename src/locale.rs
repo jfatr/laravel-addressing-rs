@@ -27,40 +27,34 @@ pub fn canonicalize(locale: &str) -> String {
         .join("-")
 }
 
-fn parent(locale: &str) -> Option<String> {
-    let parent = match data::locales().parents.get(locale) {
-        Some(parent) => Some(parent.clone()),
-        None => locale.rfind('-').map(|dash| locale[..dash].to_owned()),
-    };
+fn parent(locale: &str) -> Option<&str> {
+    let parent = data::locales()
+        .parents
+        .get(locale)
+        .map(String::as_str)
+        .or_else(|| locale.rsplit_once('-').map(|(prefix, _)| prefix));
     // There is no data for the root locale; the fallback is friendlier.
-    parent.filter(|parent| parent != "und")
+    parent.filter(|parent| *parent != "und")
 }
 
-/// The locale and its parents, then the fallback and its parents, without repeats.
-fn candidates(locale: &str, fallback: Option<&str>) -> Vec<String> {
-    let locale = data::locales()
+fn alias(locale: &str) -> &str {
+    data::locales()
         .aliases
         .get(locale)
-        .map_or(locale, String::as_str);
-    let mut candidates = Vec::new();
-    for start in std::iter::once(locale).chain(fallback) {
-        let mut current = Some(start.to_owned());
-        while let Some(locale) = current {
-            current = parent(&locale);
-            if !candidates.contains(&locale) {
-                candidates.push(locale);
-            }
-        }
-    }
-    candidates
+        .map_or(locale, String::as_str)
+}
+
+/// Walk the locale and its parents without allocating a string for each step.
+fn candidates(locale: &str) -> impl Iterator<Item = &str> {
+    std::iter::successors(Some(locale), |current| parent(current))
 }
 
 /// Resolves `locale` to a locale that has country names, falling back to `fallback`.
 pub(crate) fn resolve(locale: &str, fallback: &str) -> Option<&'static str> {
     let available = &data::locales().available;
-    candidates(&canonicalize(locale), Some(&canonicalize(fallback)))
-        .iter()
-        .find_map(|candidate| available.iter().find(|available| *available == candidate))
+    let lookup = |start: &str| candidates(start).find_map(|candidate| available.get(candidate));
+    lookup(alias(&canonicalize(locale)))
+        .or_else(|| lookup(&canonicalize(fallback)))
         .map(String::as_str)
 }
 
@@ -68,10 +62,10 @@ pub(crate) fn resolve(locale: &str, fallback: &str) -> Option<&'static str> {
 pub(crate) fn match_candidates(first: Option<&str>, second: Option<&str>) -> bool {
     match (first, second) {
         (Some(first), Some(second)) if !first.is_empty() && !second.is_empty() => {
-            let second = candidates(&canonicalize(second), None);
-            candidates(&canonicalize(first), None)
-                .iter()
-                .any(|candidate| second.contains(candidate))
+            let first = canonicalize(first);
+            let second = canonicalize(second);
+            let second = alias(&second);
+            candidates(alias(&first)).any(|a| candidates(second).any(|b| a == b))
         }
         _ => false,
     }
@@ -96,6 +90,16 @@ mod tests {
         assert_eq!(resolve("pt-BR", "en"), Some("pt"));
         assert_eq!(resolve("xx", "fr"), Some("fr"));
         assert_eq!(resolve("xx", "yy"), None);
+    }
+
+    #[test]
+    fn resolves_every_embedded_locale_before_its_fallback() {
+        for locale in &data::locales().available {
+            if alias(locale) == locale {
+                assert_eq!(resolve(locale, "fr"), Some(locale.as_str()));
+            }
+        }
+        assert_eq!(resolve("xx", "en_GB"), Some("en-001"));
     }
 
     #[test]

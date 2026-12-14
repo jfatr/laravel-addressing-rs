@@ -10,7 +10,7 @@ mod embedded;
 use regex::{Regex, RegexBuilder};
 use serde::Deserialize;
 use serde::de::{Deserializer, MapAccess, Visitor};
-use std::collections::{BTreeMap, HashMap};
+use std::collections::{BTreeMap, HashMap, HashSet};
 use std::fmt;
 use std::sync::{LazyLock, OnceLock};
 
@@ -84,7 +84,7 @@ impl SubdivisionData {
 /// The locale data commerceguys copies from CLDR, from `data/locales.json`.
 #[derive(Debug, Deserialize)]
 pub(crate) struct LocaleData {
-    pub available: Vec<String>,
+    pub available: HashSet<String>,
     pub parents: HashMap<String, String>,
     pub aliases: HashMap<String, String>,
 }
