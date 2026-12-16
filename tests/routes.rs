@@ -237,6 +237,35 @@ async fn an_address_body_rejects_what_the_rule_rejects() {
 }
 
 #[tokio::test]
+async fn the_address_rule_rejects_a_number_out_of_range_as_any_other_number() {
+    // `1e400` stays a number in the request input (no JSON value can hold it). The rule reads it
+    // as the request decoder does, a number where a string goes, never as `null`, which an
+    // optional field would accept.
+    let order = |line2: &str| {
+        let body = shipping(&json!({})).to_string().replacen(
+            "{\"shipping\":{",
+            &format!("{{\"shipping\":{{\"address_line2\":{line2},"),
+            1,
+        );
+        app(&[])
+            .post("/orders")
+            .header("content-type", "application/json")
+            .header("accept", "application/json")
+            .body(body)
+    };
+    order("null").await.assert_ok();
+    for line2 in ["1e400", "true"] {
+        let response = order(line2).await;
+        response.assert_unprocessable();
+        assert_eq!(
+            response.json()["errors"]["shipping"],
+            json!(["The shipping field must be an address."]),
+            "{line2}"
+        );
+    }
+}
+
+#[tokio::test]
 async fn an_address_form_ignores_an_extra_file_as_the_request_decoder_does() {
     use laravel::http::client::Attachment;
     let fields = [
@@ -270,8 +299,10 @@ async fn an_address_form_ignores_an_extra_file_as_the_request_decoder_does() {
     let response = app(&[]).post("/orders").form(blank).await;
     response.assert_ok();
 
+    // The decoder rejects a file in a string field on its own; the rule must reject it too.
     let response = app(&[])
         .post("/orders")
+        .header("accept", "application/json")
         .form(fields.to_vec())
         .attach(
             "shipping[postal_code]",
@@ -279,4 +310,8 @@ async fn an_address_form_ignores_an_extra_file_as_the_request_decoder_does() {
         )
         .await;
     response.assert_unprocessable();
+    assert_eq!(
+        response.json()["errors"]["shipping"],
+        json!(["The shipping field must be an address."])
+    );
 }
