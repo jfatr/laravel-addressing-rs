@@ -1,13 +1,12 @@
 #!/usr/bin/env sh
-# Builds the crate against laravel-rust's development branch (laravel/rust-framework, 0.x), where
-# `InputValue` is opaque (`pub struct InputValue(ValueRepr)`): code that matches on its variants
-# compiles against the 0.3.0 release in Cargo.lock but not there, so only this build catches it.
+# Builds the crate against laravel-rust's development branch (laravel/rust-framework, 0.x), so an
+# API change there breaks this build before it ships in a release the Cargo.lock build can't see.
 # It runs in a copy, so the committed Cargo.lock (AGENTS.md, rule 16) is never rewritten.
 set -eu
 cd "$(dirname "$0")/.."
 export RUSTFLAGS="${RUSTFLAGS:--D warnings}"
 repo=https://github.com/laravel/rust-framework.git
-rev="${LARAVEL_RUST_REV:-dc1a14e322835302f4fa1098fe239aebe925f661}"
+rev="${LARAVEL_RUST_REV:-6a5aa12d314c9ed8d2b3d9cba9419de6f3fa9357}"
 root=$(pwd)
 copy=$(mktemp -d)
 trap 'rm -rf "$copy"' EXIT

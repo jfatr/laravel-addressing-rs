@@ -304,37 +304,12 @@ impl ValidAddress {
     }
 }
 
-/// The address an input object holds, read by [`Address`]'s own `Deserialize`, so names,
-/// aliases and accepted value types are the same here and in a request body.
+/// The address an input object holds, read by [`Address`]'s own `Deserialize` through
+/// laravel-rust's request decoder, so names, aliases, accepted value types and uploaded files are
+/// handled here exactly as in a request body.
 fn address_of(value: &InputValue) -> Option<Address> {
     value.as_object()?;
-    serde_json::from_value(to_json(value)).ok()
-}
-
-/// The input value as JSON. (laravel-rust's own conversion is crate-private.)
-fn to_json(value: &InputValue) -> serde_json::Value {
-    use serde_json::Value;
-    if let Some(text) = value.as_str() {
-        Value::String(text.to_owned())
-    } else if let Some(number) = value.as_number() {
-        serde_json::from_str(number.as_str()).unwrap_or(Value::Null)
-    } else if let Some(boolean) = value.as_bool() {
-        Value::Bool(boolean)
-    } else if let Some(values) = value.as_array() {
-        Value::Array(values.iter().map(to_json).collect())
-    } else if let Some(object) = value.as_object() {
-        Value::Object(
-            object
-                .iter()
-                .map(|(name, value)| (name.clone(), to_json(value)))
-                .collect(),
-        )
-    } else if value.is_file() {
-        // Ignore files under unknown keys but reject them in address fields.
-        Value::Object(serde_json::Map::new())
-    } else {
-        Value::Null
-    }
+    value.deserialize().ok()
 }
 
 impl ValidationRule for ValidAddress {
@@ -379,10 +354,9 @@ mod tests {
     use serde_json::json;
 
     #[test]
-    fn input_accessors_preserve_types_and_numeric_text() {
+    fn input_text_reads_strings_and_numbers_and_addresses_need_objects() {
         let data = json!({"code": "0012", "nested": [false, null, 12, {"n": 1.5}]});
-        let input = InputValue::from(data.clone());
-        assert_eq!(to_json(&input), data);
+        let input = InputValue::from(data);
         assert_eq!(text(input.get("code")).as_deref(), Some("0012"));
         assert_eq!(
             text(Some(&InputValue::from(json!(42)))).as_deref(),
