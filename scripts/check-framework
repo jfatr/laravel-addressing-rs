@@ -1,0 +1,29 @@
+#!/usr/bin/env sh
+# Builds the crate against laravel-rust's development branch (laravel/rust-framework, 0.x), where
+# `InputValue` is opaque (`pub struct InputValue(ValueRepr)`): code that matches on its variants
+# compiles against the 0.3.0 release in Cargo.lock but not there, so only this build catches it.
+# It runs in a copy, so the committed Cargo.lock (AGENTS.md, rule 16) is never rewritten.
+set -eu
+cd "$(dirname "$0")/.."
+export RUSTFLAGS="${RUSTFLAGS:--D warnings}"
+repo=https://github.com/laravel/rust-framework.git
+rev="${LARAVEL_RUST_REV:-dc1a14e322835302f4fa1098fe239aebe925f661}"
+root=$(pwd)
+copy=$(mktemp -d)
+trap 'rm -rf "$copy"' EXIT
+trap 'exit 130' INT TERM
+cp -R Cargo.toml Cargo.lock rust-toolchain.toml src data tests "$copy"
+cd "$copy"
+git="patch.crates-io.laravel-rust.git=\"$repo\""
+at="patch.crates-io.laravel-rust.rev=\"$rev\""
+CARGO_TARGET_DIR="$root/target/framework" cargo check --all-targets --config "$git" --config "$at"
+# An unused patch is only a warning, and the build would then pass against the release: check
+# the source Cargo resolved laravel-rust to.
+resolved=$(cargo pkgid laravel-rust --config "$git" --config "$at")
+case "$resolved" in
+"git+$repo?rev=$rev#"*) ;;
+*)
+    echo "check-framework: laravel-rust resolved to $resolved, not $repo at $rev" >&2
+    exit 1
+    ;;
+esac

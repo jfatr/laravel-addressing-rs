@@ -9,3 +9,4 @@ cargo clippy --locked --all-targets -- -D warnings
 cargo test --locked --all-targets
 cargo test --locked --doc
 cargo doc --locked --no-deps
+scripts/check-framework

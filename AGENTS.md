@@ -50,5 +50,8 @@ every change against these rules.
     package.
 16. `Cargo.lock` stays committed, including for this library, so CI and advisory checks are
     reproducible.
-17. `scripts/check` must pass: formatting, clippy with `-D warnings`, tests, doctests and docs with
-    `-D warnings`.
+17. `scripts/check` must pass: formatting, clippy with `-D warnings`, tests, doctests, docs with
+    `-D warnings`, and `scripts/check-framework`, a build against laravel-rust's development
+    branch (pinned revision, needs network) so a break with the next framework release shows up
+    before it ships. Move its revision forward when the framework's 0.x branch changes an API this
+    crate uses.
