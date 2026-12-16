@@ -213,7 +213,8 @@ php tests/fixtures/php_formatter.php path/to/vendor/autoload.php > tests/fixture
 ```
 
 The first command regenerates `data/` and `src/data/embedded.rs`; the second regenerates the
-PHP formatter output the formatting tests compare against.
+PHP formatter output the formatting tests compare against. `scripts/check` also builds the crate against
+laravel-rust's development branch (`scripts/check-framework`, which needs network).
 
 ## License
 
