@@ -9,16 +9,16 @@ use laravel::config::Env;
 ///
 /// | Field | Environment | Default |
 /// |---|---|---|
-/// | `locale` | `ADDRESSING_LOCALE`, then `APP_LOCALE` | `en` |
-/// | `fallback_locale` | `APP_FALLBACK_LOCALE` | `en` |
+/// | `locale` | `ADDRESSING_LOCALE` | `None`: the application's current language |
 /// | `routes` | `ADDRESSING_ROUTES` | `true` |
 /// | `prefix` | `ADDRESSING_PREFIX` | `galahad/addressing` |
+///
+/// A locale without country names uses the application's `APP_FALLBACK_LOCALE`.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct AddressingConfig {
-    /// The locale country names are in, as Laravel's `app.locale`.
-    pub locale: String,
-    /// The locale to use when `locale` has no names, as `app.fallback_locale`.
-    pub fallback_locale: String,
+    /// The locale country names are always in. `None` follows the application's current language:
+    /// the one [`lang::set_locale`](laravel::lang::set_locale) chose, or `APP_LOCALE`.
+    pub locale: Option<String>,
     /// Whether to register the JSON routes, as `addressing.routes.enabled`.
     pub routes: bool,
     /// The routes' path prefix, as `addressing.routes.prefix`.
@@ -28,8 +28,7 @@ pub struct AddressingConfig {
 impl Default for AddressingConfig {
     fn default() -> Self {
         Self {
-            locale: "en".to_owned(),
-            fallback_locale: "en".to_owned(),
+            locale: None,
             routes: true,
             prefix: "galahad/addressing".to_owned(),
         }
@@ -42,13 +41,7 @@ impl AddressingConfig {
     pub fn from_env(env: &Env) -> Self {
         let defaults = Self::default();
         Self {
-            locale: env
-                .get("ADDRESSING_LOCALE")
-                .or_else(|| env.get("APP_LOCALE"))
-                .unwrap_or(defaults.locale),
-            fallback_locale: env
-                .get("APP_FALLBACK_LOCALE")
-                .unwrap_or(defaults.fallback_locale),
+            locale: env.get("ADDRESSING_LOCALE").or(defaults.locale),
             routes: env.get("ADDRESSING_ROUTES").unwrap_or(defaults.routes),
             prefix: env.get("ADDRESSING_PREFIX").unwrap_or(defaults.prefix),
         }

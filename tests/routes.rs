@@ -181,7 +181,7 @@ async fn the_rules_use_the_configured_locale() {
 #[test]
 fn the_default_configuration_matches_the_php_package() {
     let config = AddressingConfig::default();
-    assert_eq!(config.locale, "en");
+    assert_eq!(config.locale, None);
     assert!(config.routes);
     assert_eq!(config.prefix, "galahad/addressing");
 }

@@ -17,7 +17,7 @@ about 3 MB) and parsed on first use, one country or locale at a time. See
 Neither laravel-rust nor the Rust ecosystem covers what the PHP package does (checked on
 crates.io, December 2026):
 
-| Need | laravel-rust 0.4 | Existing crates | Gap |
+| Need | laravel-rust 0.5 | Existing crates | Gap |
 |---|---|---|---|
 | Country / subdivision / postal code validation rules | No such rules, no country data | — | Everything |
 | libaddressinput address formats (layout, required fields, labels) | — | None (`address-formatter` uses OpenCage templates and is AGPL-3.0; `simple-address-formatter` only formats) | Everything |
@@ -33,9 +33,11 @@ laravel-rust's validation, container, config and routing.
 
 ```toml
 [dependencies]
-laravel = { package = "laravel-rust", version = "0.4" }
-laravel-addressing = "0.4"
+laravel = { package = "laravel-rust", version = "0.5" }
+laravel-addressing = "0.5"
 ```
+
+Applications on laravel-rust 0.4 keep `laravel-addressing = "0.4"`.
 
 Register the service provider:
 
@@ -123,6 +125,29 @@ and the administrative area from `administrative_area`, `state` or `province`, r
 object that declares the rule; change them with `.country_field("…")` and
 `.administrative_area_field("…")`. They can also go in a `Rules` builder with `Rule::custom`.
 
+### Localization
+
+The application's `Addressing` service, the rules and the JSON routes name countries in the
+current language: `APP_LOCALE`, or the one `lang::set_locale` chose for the request. A form that
+submits country names is read in the visitor's language too. Set `ADDRESSING_LOCALE` to keep one
+locale for country names whatever the language of the request.
+
+The rules' messages are translated by their English text in the application's `lang/*.json`, and so
+are the words they fill in. The PHP package's Brazilian Portuguese messages are included; the
+application's own translations win. `lang:publish` lists only the framework's messages, so add
+these by hand:
+
+| Rule | Text to translate |
+|---|---|
+| `Country`, `CountryCode`, `CountryName` | `The :attribute field is not a valid country.`, `… country code.`, `… country name.` |
+| `AdministrativeArea`, `…Code`, `…Name` | `The :attribute field is not a valid :type.`, `… :type code.`, `… :type name.` |
+| `:type` of an area | `administrative area`, `area`, `county`, `department`, `district`, `do si`, `emirate`, `island`, `oblast`, `parish`, `prefecture`, `province`, `state` |
+| `PostalCode` | `The :attribute field does not seem to be a valid :type.` |
+| `:type` of a postal code | `postal code`, `zip code`, `pin code`, `eircode code` |
+| `ValidAddress` | `The :attribute field must be an address.`, `The :attribute field is not a valid address: :problems.` |
+| `:problems` | `:field is required`, `:field must be empty`, `:field is invalid`, `the country is invalid` |
+| `:field` | the address field in words, such as `postal code` or `given name` |
+
 ### Routes
 
 Unless `ADDRESSING_ROUTES=false`, the provider registers the PHP package's JSON endpoints for
@@ -141,10 +166,19 @@ GET /galahad/addressing/countries/US/administrative-areas
 
 | Setting | Environment | Default | PHP |
 |---|---|---|---|
-| `locale` | `ADDRESSING_LOCALE`, then `APP_LOCALE` | `en` | `app.locale` |
-| `fallback_locale` | `APP_FALLBACK_LOCALE` | `en` | `app.fallback_locale` |
+| `locale` | `ADDRESSING_LOCALE` | `None`: the current language | `app.locale` |
 | `routes` | `ADDRESSING_ROUTES` | `true` | `addressing.routes.enabled` |
 | `prefix` | `ADDRESSING_PREFIX` | `galahad/addressing` | `addressing.routes.prefix` |
+
+A locale without country names uses the application's `APP_FALLBACK_LOCALE`.
+
+### Upgrading from 0.4
+
+- Update the application to laravel-rust 0.5 first.
+- `AddressingConfig::locale` is an `Option<String>`; `None` follows the current language, which
+  starts as `APP_LOCALE`. `AddressingConfig::fallback_locale` is gone: the fallback is the
+  application's own `config.app.fallback_locale`.
+- `Addressing::current_locale()` is no longer a `const fn`.
 
 ## Comparison with the PHP package
 
@@ -175,7 +209,7 @@ GET /galahad/addressing/countries/US/administrative-areas
 | — (commerceguys `Address`) | `Address` (serde, `snake_case` and `camelCase`) |
 | `/galahad/addressing/countries[/{code}/administrative-areas]` | same routes, same JSON |
 | `config/addressing.php` | `AddressingConfig` |
-| Translations (`laravel-addressing::validation.*`) | English messages; replace one with the framework's `.message("…")` |
+| Translations (`laravel-addressing::validation.*`, `en` and `pt-br`) | The application's `lang/*.json`, by the English text; `pt_BR` included |
 | `Macroable` entities | — (use extension traits) |
 
 ### Differences
@@ -199,7 +233,11 @@ GET /galahad/addressing/countries/US/administrative-areas
   laravel-rust's default `ConvertEmptyStringsToNull` sends as `null`) pass. RON reads an
   `Address` back only with its `IMPLICIT_SOME` extension
   (`ron::Options::default().with_default_extension(ron::extensions::Extensions::IMPLICIT_SOME)`).
-- Messages are in English. Replace one with the framework's `.message("…")`, chained in the
+- **Messages are translated by their English text**, not by a `validation.*` key, and the words
+  they fill in (`state`, `zip code`) are translated too; PHP leaves those in English. The included
+  Portuguese postal code message corrects a typo of the PHP package's (`para não ter`). The JSON
+  routes' labels stay in English, as in PHP.
+- Replace a message with the framework's `.message("…")`, chained in the
   derive (`#[validate(Country.message("…"))]`) or on `Rule::custom(PostalCode::new())`; the rule
   types themselves have no such method.
 - `Country::getTimezones()` isn't ported (it needs ICU).

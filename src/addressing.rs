@@ -3,13 +3,16 @@
 use crate::{
     Address, AddressFormat, AddressValidator, Country, Error, Formatter, Violation, locale,
 };
+use laravel::context::Context;
+use laravel::lang;
 
 /// Looks up countries and their names in a locale, as the PHP package's `LaravelAddressing`.
 ///
-/// The [service provider](crate::service_provider) registers one in the container, in the
-/// configured locale; take it as `Inject<Addressing>` in a handler, or call [`addressing`] from
-/// anywhere in the application. Outside an application, build one with [`Addressing::new`]. It
-/// is cheap to clone: the data it reads is embedded and shared.
+/// The [service provider](crate::service_provider) registers one in the container, which follows
+/// the application's current language unless the configuration fixes a locale; take it as
+/// `Inject<Addressing>` in a handler, or call [`addressing`] from anywhere in the application.
+/// Outside an application, build one with [`Addressing::new`]. It is cheap to clone: the data it
+/// reads is embedded and shared.
 ///
 /// ```
 /// use laravel_addressing::Addressing;
@@ -22,8 +25,18 @@ use crate::{
 /// ```
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Addressing {
-    locale: &'static str,
+    locale: Locale,
     fallback_locale: String,
+}
+
+/// The locale a service names countries in.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum Locale {
+    /// Always this one, already resolved to a locale with names.
+    Fixed(&'static str),
+    /// The application's current language, read on every lookup: the container shares one service
+    /// between requests, and each request may choose its own language.
+    Application,
 }
 
 impl Default for Addressing {
@@ -37,8 +50,16 @@ impl Addressing {
     #[must_use]
     pub fn new() -> Self {
         Self {
-            locale: "en",
+            locale: Locale::Fixed("en"),
             fallback_locale: "en".to_owned(),
+        }
+    }
+
+    /// Country names in the application's current language, or else in `fallback`.
+    pub(crate) fn in_application_locale(fallback: &str) -> Self {
+        Self {
+            locale: Locale::Application,
+            fallback_locale: fallback.to_owned(),
         }
     }
 
@@ -47,7 +68,7 @@ impl Addressing {
     /// [fallback](Self::fallback_locale).
     #[must_use]
     pub fn locale(mut self, locale: &str) -> Self {
-        self.locale = locale::resolve(locale, &self.fallback_locale).unwrap_or("en");
+        self.locale = Locale::Fixed(self.names_in(locale));
         self
     }
 
@@ -59,28 +80,39 @@ impl Addressing {
         self
     }
 
-    /// The locale country names are in, as resolved (so `es-ES` reads `es`).
+    /// The locale country names are in, as resolved (so `es-ES` reads `es`). For the application's
+    /// service, that's the current language's, which may change from one request to the next.
     #[must_use]
-    pub const fn current_locale(&self) -> &'static str {
-        self.locale
+    pub fn current_locale(&self) -> &'static str {
+        match self.locale {
+            Locale::Fixed(locale) => locale,
+            // `lang::locale` panics outside the application, where there is no current language.
+            Locale::Application if Context::current().is_none() => {
+                self.names_in(&self.fallback_locale)
+            }
+            Locale::Application => self.names_in(&lang::locale()),
+        }
     }
 
-    fn resolve(&self, locale: Option<&str>) -> &'static str {
-        locale
-            .and_then(|locale| locale::resolve(locale, &self.fallback_locale))
-            .unwrap_or(self.locale)
+    /// The locale with names that `locale` resolves to, through its parents and the fallback.
+    fn names_in(&self, locale: &str) -> &'static str {
+        locale::resolve(locale, &self.fallback_locale).unwrap_or("en")
+    }
+
+    fn resolve(&self, locale: &str) -> &'static str {
+        locale::resolve(locale, &self.fallback_locale).unwrap_or_else(|| self.current_locale())
     }
 
     /// The country with the two-letter `code`, in any letter case.
     #[must_use]
     pub fn country(&self, code: &str) -> Option<Country> {
-        Country::load(&code.to_uppercase(), self.locale)
+        Country::load(&code.to_uppercase(), self.current_locale())
     }
 
     /// The country with `code`, named in `locale` instead of the service's locale.
     #[must_use]
     pub fn country_in(&self, code: &str, locale: &str) -> Option<Country> {
-        Country::load(&code.to_uppercase(), self.resolve(Some(locale)))
+        Country::load(&code.to_uppercase(), self.resolve(locale))
     }
 
     /// The country with `code`.
@@ -96,13 +128,13 @@ impl Addressing {
     /// Every country, sorted by name in the service's locale.
     #[must_use]
     pub fn countries(&self) -> Vec<Country> {
-        Country::all(self.locale)
+        Country::all(self.current_locale())
     }
 
     /// Every country, sorted by name in `locale`.
     #[must_use]
     pub fn countries_in(&self, locale: &str) -> Vec<Country> {
-        Country::all(self.resolve(Some(locale)))
+        Country::all(self.resolve(locale))
     }
 
     /// Every country as `(code, name)` pairs, sorted by name, for a `<select>`, as
@@ -146,7 +178,7 @@ impl Addressing {
     /// A [`Formatter`] that names countries in the service's locale.
     #[must_use]
     pub fn formatter(&self) -> Formatter {
-        Formatter::new().locale(self.locale)
+        Formatter::new().locale(self.current_locale())
     }
 
     /// Formats `address` as plain text, with the country named in the service's locale.
@@ -159,10 +191,10 @@ impl Addressing {
 /// The application's [`Addressing`] service, as the PHP `Addressing` facade resolves it.
 ///
 /// Inside the application (a request, a command, a validation rule), this is the service the
-/// [provider](crate::service_provider) registered, in the configured locale. Outside it, or when
+/// [provider](crate::service_provider) registered, in the current language. Outside it, or when
 /// the provider isn't registered, it's [`Addressing::new`].
 pub async fn addressing() -> Addressing {
-    if laravel::context::Context::current().is_none() {
+    if Context::current().is_none() {
         return Addressing::new();
     }
     match laravel::resolve::<Addressing>().await {

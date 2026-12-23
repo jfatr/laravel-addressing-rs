@@ -1,0 +1,17 @@
+{
+    ":field is invalid": ":field no es válido",
+    ":field is required": "falta :field",
+    ":field must be empty": ":field debe estar vacío",
+    "The :attribute field does not seem to be a valid :type.": "El campo :attribute no parece un :type válido.",
+    "The :attribute field is not a valid :type code.": "El campo :attribute no es un código de :type válido.",
+    "The :attribute field is not a valid address: :problems.": "El campo :attribute no es una dirección válida: :problems.",
+    "The :attribute field is not a valid country.": "El campo :attribute no es un país válido.",
+    "country": "país",
+    "locality": "localidad",
+    "postal code": "código postal",
+    "shipping": "envío",
+    "sorting code": "código de clasificación",
+    "state": "estado",
+    "the country is invalid": "el país no es válido",
+    "zip code": "código ZIP"
+}

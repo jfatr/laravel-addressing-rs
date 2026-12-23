@@ -30,8 +30,9 @@
 //! );
 //! ```
 //!
-//! In an application, add [`service_provider`] to register the [`Addressing`] service in the
-//! configured locale and the JSON routes, and validate input with the [`rules`].
+//! In an application, add [`service_provider`] to register the [`Addressing`] service, which
+//! names countries in the application's current language, and the JSON routes, and validate input
+//! with the [`rules`].
 
 mod address;
 mod addressing;
