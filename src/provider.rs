@@ -10,8 +10,9 @@ use laravel::str::Str;
 use serde::Serialize;
 use serde::ser::Serializer;
 
-/// Registers the [`Addressing`] service in the configured locale and, unless the configuration
-/// turns them off, the JSON routes for country and administrative area dropdowns:
+/// Registers the [`Addressing`] service, the translations of the [`rules`](crate::rules)' messages
+/// and, unless the configuration turns them off, the JSON routes for country and administrative
+/// area dropdowns:
 ///
 /// - `GET /galahad/addressing/countries` answers
 ///   `{"label": "Countries", "options": {"AF": "Afghanistan", …}}`.
@@ -19,7 +20,12 @@ use serde::ser::Serializer;
 ///   `{"label": "States", "country_code": "US", "options": {"AL": "Alabama", …}}`, or `404`
 ///   for an unknown country.
 ///
-/// Both take an optional `?locale=` and keep the options in the data's order.
+/// Both take an optional `?locale=` and keep the options in the data's order. The labels are in
+/// English, as the PHP package's.
+///
+/// The service names countries in the application's current language (`APP_LOCALE`, or the one
+/// [`lang::set_locale`](laravel::lang::set_locale) chose for the request), unless
+/// [`AddressingConfig::locale`] fixes one.
 ///
 /// Add it with
 /// `Application::configure().with_providers(|providers| { providers.add(laravel_addressing::service_provider()); })`.
@@ -39,11 +45,12 @@ impl ServiceProvider for AddressingServiceProvider {
 
     fn register(&self, app: &mut Registrar) {
         let config = app.config().section::<AddressingConfig>().clone();
-        app.instance(
-            Addressing::new()
-                .fallback_locale(&config.fallback_locale)
-                .locale(&config.locale),
-        );
+        let addressing = Addressing::in_application_locale(&app.config().app.fallback_locale);
+        app.instance(match &config.locale {
+            Some(locale) => addressing.locale(locale),
+            None => addressing,
+        });
+        app.translations(laravel::embed!("lang"));
         if config.routes {
             let prefix = config.prefix;
             app.routing().routes(move |router| routes(router, &prefix));

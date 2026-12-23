@@ -31,10 +31,16 @@
 //!
 //! Like every custom rule, they skip a missing or blank field: add `required` where the field
 //! must be filled. Names are compared in the locale of the application's [`Addressing`]
-//! service (see [`addressing`](crate::addressing)).
+//! service (see [`addressing`](crate::addressing)): the request's current language, unless the
+//! configuration fixes one.
+//!
+//! The messages are translated by their English text, as any laravel-rust message, and so are the
+//! words they fill in, such as `state` or `zip code` for `:type`.
 
 use crate::validator::{matches_fully, matches_start};
 use crate::{Address, AddressField, AddressValidator, Addressing, FieldOverrides, PatternType};
+use laravel::context::Context;
+use laravel::lang;
 use laravel::validation::{Field, InputValue, Message, RuleError, ValidationRule};
 use std::future::{Future, ready};
 
@@ -53,11 +59,22 @@ async fn country_of(field: &Field<'_>, name: &str) -> Option<crate::Country> {
     crate::addressing().await.find_country(&value)
 }
 
+/// `text` in the current language, or as written outside the application, where `lang::get!`
+/// panics. A rejected message's own template is translated by the framework, but not the words it
+/// fills in.
+fn translate(text: &str) -> String {
+    if Context::current().is_some() {
+        lang::get!(text)
+    } else {
+        text.to_owned()
+    }
+}
+
 fn area_type(country: Option<&crate::Country>) -> String {
-    country
+    let kind = country
         .and_then(crate::Country::administrative_area_label)
-        .unwrap_or("administrative area")
-        .replace('_', " ")
+        .unwrap_or("administrative area");
+    translate(&kind.replace('_', " "))
 }
 
 /// The value is a country's two-letter code, in any letter case, as `country_code`.
@@ -237,6 +254,7 @@ impl ValidationRule for PostalCode {
             .as_ref()
             .and_then(|country| country.address_format().postal_code_type())
             .map_or_else(|| "postal code".to_owned(), |kind| format!("{kind} code"));
+        let kind = translate(&kind);
         let reject = || {
             field.reject(
                 Message::new("The :attribute field does not seem to be a valid :type.")
@@ -330,10 +348,10 @@ impl ValidAddress {
         let problems = violations
             .iter()
             .map(|violation| match violation {
-                crate::Violation::Required(field) => format!("{} is required", words(*field)),
-                crate::Violation::Unused(field) => format!("{} must be empty", words(*field)),
-                crate::Violation::Invalid(field) => format!("{} is invalid", words(*field)),
-                _ => "the country is invalid".to_owned(),
+                crate::Violation::Required(field) => problem(":field is required", *field),
+                crate::Violation::Unused(field) => problem(":field must be empty", *field),
+                crate::Violation::Invalid(field) => problem(":field is invalid", *field),
+                _ => translate("the country is invalid"),
             })
             .collect::<Vec<_>>()
             .join(", ");
@@ -344,8 +362,14 @@ impl ValidAddress {
     }
 }
 
-fn words(field: AddressField) -> String {
-    field.snake_case().replace('_', " ")
+/// `template` in the current language, with the field's translated name for `:field`.
+fn problem(template: &str, field: AddressField) -> String {
+    let field = translate(&field.snake_case().replace('_', " "));
+    if Context::current().is_some() {
+        lang::get!(template, field = field)
+    } else {
+        template.replace(":field", &field)
+    }
 }
 
 #[cfg(test)]

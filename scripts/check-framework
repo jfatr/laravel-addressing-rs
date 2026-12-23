@@ -6,12 +6,12 @@ set -eu
 cd "$(dirname "$0")/.."
 export RUSTFLAGS="${RUSTFLAGS:--D warnings}"
 repo=https://github.com/laravel/rust-framework.git
-rev="${LARAVEL_RUST_REV:-6a5aa12d314c9ed8d2b3d9cba9419de6f3fa9357}"
+rev="${LARAVEL_RUST_REV:-ac035c530bb977de38472b7b6e6c49aa22f03337}"
 root=$(pwd)
 copy=$(mktemp -d)
 trap 'rm -rf "$copy"' EXIT
 trap 'exit 130' INT TERM
-cp -R Cargo.toml Cargo.lock rust-toolchain.toml src data tests "$copy"
+cp -R Cargo.toml Cargo.lock rust-toolchain.toml src data lang tests "$copy"
 cd "$copy"
 git="patch.crates-io.laravel-rust.git=\"$repo\""
 at="patch.crates-io.laravel-rust.rev=\"$rev\""

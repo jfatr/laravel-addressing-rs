@@ -1,0 +1,9 @@
+{
+    "The :attribute field does not seem to be a valid :type.": "O campo :attribute parece não ter um código postal válido.",
+    "The :attribute field is not a valid :type code.": "O campo :attribute não possui um código válido de área administrativa.",
+    "The :attribute field is not a valid :type name.": "O campo :attribute não possui um nome válido de área administrativa.",
+    "The :attribute field is not a valid :type.": "O campo :attribute não possui uma área administrativa válida.",
+    "The :attribute field is not a valid country code.": "O campo :attribute não possui um código de país válido.",
+    "The :attribute field is not a valid country name.": "O campo :attribute não possui um nome de país válido.",
+    "The :attribute field is not a valid country.": "O campo :attribute não possui um nome de país válido."
+}
