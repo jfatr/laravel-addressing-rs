@@ -6,7 +6,7 @@ set -eu
 cd "$(dirname "$0")/.."
 export RUSTFLAGS="${RUSTFLAGS:--D warnings}"
 repo=https://github.com/laravel/rust-framework.git
-rev="${LARAVEL_RUST_REV:-ac035c530bb977de38472b7b6e6c49aa22f03337}"
+rev="${LARAVEL_RUST_REV:-2074a9e93bd467fcc943d51dcbee6545efd9dbc8}"
 root=$(pwd)
 copy=$(mktemp -d)
 trap 'rm -rf "$copy"' EXIT
